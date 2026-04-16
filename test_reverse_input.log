@@ -1,0 +1,533 @@
+nohup: ignoring input
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+torch.compile is not available in Python 3.10, using identity decorator instead
+2026-01-19 15:53:07,490: Using device: cuda:1
+2026-01-19 15:53:15,852: Using torch.compile
+2026-01-19 15:53:15,865: Initialized RNN decoding model
+2026-01-19 15:53:15,873: OptimizedModule(
+  (_orig_mod): GRUDecoder(
+    (day_layer_activation): Softsign()
+    (day_weights): ParameterList(
+        (0): Parameter containing: [torch.float32 of size 512x512]
+        (1): Parameter containing: [torch.float32 of size 512x512]
+        (2): Parameter containing: [torch.float32 of size 512x512]
+        (3): Parameter containing: [torch.float32 of size 512x512]
+        (4): Parameter containing: [torch.float32 of size 512x512]
+        (5): Parameter containing: [torch.float32 of size 512x512]
+        (6): Parameter containing: [torch.float32 of size 512x512]
+        (7): Parameter containing: [torch.float32 of size 512x512]
+        (8): Parameter containing: [torch.float32 of size 512x512]
+        (9): Parameter containing: [torch.float32 of size 512x512]
+        (10): Parameter containing: [torch.float32 of size 512x512]
+        (11): Parameter containing: [torch.float32 of size 512x512]
+        (12): Parameter containing: [torch.float32 of size 512x512]
+        (13): Parameter containing: [torch.float32 of size 512x512]
+        (14): Parameter containing: [torch.float32 of size 512x512]
+        (15): Parameter containing: [torch.float32 of size 512x512]
+        (16): Parameter containing: [torch.float32 of size 512x512]
+        (17): Parameter containing: [torch.float32 of size 512x512]
+        (18): Parameter containing: [torch.float32 of size 512x512]
+        (19): Parameter containing: [torch.float32 of size 512x512]
+        (20): Parameter containing: [torch.float32 of size 512x512]
+        (21): Parameter containing: [torch.float32 of size 512x512]
+        (22): Parameter containing: [torch.float32 of size 512x512]
+        (23): Parameter containing: [torch.float32 of size 512x512]
+        (24): Parameter containing: [torch.float32 of size 512x512]
+        (25): Parameter containing: [torch.float32 of size 512x512]
+        (26): Parameter containing: [torch.float32 of size 512x512]
+        (27): Parameter containing: [torch.float32 of size 512x512]
+        (28): Parameter containing: [torch.float32 of size 512x512]
+        (29): Parameter containing: [torch.float32 of size 512x512]
+        (30): Parameter containing: [torch.float32 of size 512x512]
+        (31): Parameter containing: [torch.float32 of size 512x512]
+        (32): Parameter containing: [torch.float32 of size 512x512]
+        (33): Parameter containing: [torch.float32 of size 512x512]
+        (34): Parameter containing: [torch.float32 of size 512x512]
+        (35): Parameter containing: [torch.float32 of size 512x512]
+        (36): Parameter containing: [torch.float32 of size 512x512]
+        (37): Parameter containing: [torch.float32 of size 512x512]
+        (38): Parameter containing: [torch.float32 of size 512x512]
+        (39): Parameter containing: [torch.float32 of size 512x512]
+        (40): Parameter containing: [torch.float32 of size 512x512]
+        (41): Parameter containing: [torch.float32 of size 512x512]
+        (42): Parameter containing: [torch.float32 of size 512x512]
+        (43): Parameter containing: [torch.float32 of size 512x512]
+        (44): Parameter containing: [torch.float32 of size 512x512]
+    )
+    (day_biases): ParameterList(
+        (0): Parameter containing: [torch.float32 of size 1x512]
+        (1): Parameter containing: [torch.float32 of size 1x512]
+        (2): Parameter containing: [torch.float32 of size 1x512]
+        (3): Parameter containing: [torch.float32 of size 1x512]
+        (4): Parameter containing: [torch.float32 of size 1x512]
+        (5): Parameter containing: [torch.float32 of size 1x512]
+        (6): Parameter containing: [torch.float32 of size 1x512]
+        (7): Parameter containing: [torch.float32 of size 1x512]
+        (8): Parameter containing: [torch.float32 of size 1x512]
+        (9): Parameter containing: [torch.float32 of size 1x512]
+        (10): Parameter containing: [torch.float32 of size 1x512]
+        (11): Parameter containing: [torch.float32 of size 1x512]
+        (12): Parameter containing: [torch.float32 of size 1x512]
+        (13): Parameter containing: [torch.float32 of size 1x512]
+        (14): Parameter containing: [torch.float32 of size 1x512]
+        (15): Parameter containing: [torch.float32 of size 1x512]
+        (16): Parameter containing: [torch.float32 of size 1x512]
+        (17): Parameter containing: [torch.float32 of size 1x512]
+        (18): Parameter containing: [torch.float32 of size 1x512]
+        (19): Parameter containing: [torch.float32 of size 1x512]
+        (20): Parameter containing: [torch.float32 of size 1x512]
+        (21): Parameter containing: [torch.float32 of size 1x512]
+        (22): Parameter containing: [torch.float32 of size 1x512]
+        (23): Parameter containing: [torch.float32 of size 1x512]
+        (24): Parameter containing: [torch.float32 of size 1x512]
+        (25): Parameter containing: [torch.float32 of size 1x512]
+        (26): Parameter containing: [torch.float32 of size 1x512]
+        (27): Parameter containing: [torch.float32 of size 1x512]
+        (28): Parameter containing: [torch.float32 of size 1x512]
+        (29): Parameter containing: [torch.float32 of size 1x512]
+        (30): Parameter containing: [torch.float32 of size 1x512]
+        (31): Parameter containing: [torch.float32 of size 1x512]
+        (32): Parameter containing: [torch.float32 of size 1x512]
+        (33): Parameter containing: [torch.float32 of size 1x512]
+        (34): Parameter containing: [torch.float32 of size 1x512]
+        (35): Parameter containing: [torch.float32 of size 1x512]
+        (36): Parameter containing: [torch.float32 of size 1x512]
+        (37): Parameter containing: [torch.float32 of size 1x512]
+        (38): Parameter containing: [torch.float32 of size 1x512]
+        (39): Parameter containing: [torch.float32 of size 1x512]
+        (40): Parameter containing: [torch.float32 of size 1x512]
+        (41): Parameter containing: [torch.float32 of size 1x512]
+        (42): Parameter containing: [torch.float32 of size 1x512]
+        (43): Parameter containing: [torch.float32 of size 1x512]
+        (44): Parameter containing: [torch.float32 of size 1x512]
+    )
+    (day_layer_dropout): Dropout(p=0.2, inplace=False)
+    (gru): GRU(7168, 768, num_layers=5, batch_first=True, dropout=0.4)
+    (out): Linear(in_features=768, out_features=41, bias=True)
+  )
+)
+2026-01-19 15:53:15,875: Model has 44,314,409 parameters
+2026-01-19 15:53:15,875: Model has 11,819,520 day-specific parameters | 26.67% of total parameters
+2026-01-19 15:53:18,298: Successfully initialized datasets
+2026-01-19 15:53:23,799: Train batch 0: loss: 754.78 grad norm: 301.28 time: 3.423
+2026-01-19 15:53:23,800: Running test after training batch: 0
+W0119 15:53:24.931000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:25.388000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/1_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:27.808000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/2] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:28.085000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/2_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:29.915000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/3] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:30.171000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/3_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:31.341000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/4] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:31.602000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/4_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:34.593000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/5] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:34.847000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/5_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:39.336000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/6] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:39.590000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/6_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:41.088000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/7] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:41.346000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/7_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:42.377000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/8] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:42.627000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/8_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:45.514000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/9] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:45.767000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/9_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:47.150000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/10] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:47.406000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/10_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:49.283000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/11] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:49.536000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/11_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:50.770000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/12] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:51.024000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/12_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:52.664000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/13] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:52.908000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/13_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:57.818000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/14] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:53:58.066000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/14_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:00.194000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/15] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:00.451000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/15_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:01.885000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/16] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:02.131000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/16_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:08.357000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/17] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:08.618000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/17_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:12.048000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/18] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:12.304000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/18_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+2026-01-19 15:54:15,058: Val batch 0: PER (avg): 1.2155 CTC Loss (avg): 715.1489 time: 51.258
+2026-01-19 15:54:15,059: t15.2023.08.13 val PER: 1.1112
+2026-01-19 15:54:15,059: t15.2023.08.18 val PER: 1.1316
+2026-01-19 15:54:15,059: t15.2023.08.20 val PER: 1.1136
+2026-01-19 15:54:15,059: t15.2023.08.25 val PER: 1.2063
+2026-01-19 15:54:15,059: t15.2023.08.27 val PER: 1.0643
+2026-01-19 15:54:15,059: t15.2023.09.01 val PER: 1.2102
+2026-01-19 15:54:15,059: t15.2023.09.03 val PER: 1.1627
+2026-01-19 15:54:15,059: t15.2023.09.24 val PER: 1.2949
+2026-01-19 15:54:15,059: t15.2023.09.29 val PER: 1.2310
+2026-01-19 15:54:15,059: t15.2023.10.01 val PER: 1.0476
+2026-01-19 15:54:15,059: t15.2023.10.06 val PER: 1.2853
+2026-01-19 15:54:15,059: t15.2023.10.08 val PER: 1.0027
+2026-01-19 15:54:15,060: t15.2023.10.13 val PER: 1.1490
+2026-01-19 15:54:15,060: t15.2023.10.15 val PER: 1.2235
+2026-01-19 15:54:15,060: t15.2023.10.20 val PER: 1.2315
+2026-01-19 15:54:15,060: t15.2023.10.22 val PER: 1.2405
+2026-01-19 15:54:15,060: t15.2023.11.03 val PER: 1.2944
+2026-01-19 15:54:15,060: t15.2023.11.04 val PER: 1.4027
+2026-01-19 15:54:15,060: t15.2023.11.17 val PER: 1.5490
+2026-01-19 15:54:15,060: t15.2023.11.19 val PER: 1.4431
+2026-01-19 15:54:15,060: t15.2023.11.26 val PER: 1.2942
+2026-01-19 15:54:15,060: t15.2023.12.03 val PER: 1.2038
+2026-01-19 15:54:15,060: t15.2023.12.08 val PER: 1.3096
+2026-01-19 15:54:15,060: t15.2023.12.10 val PER: 1.3811
+2026-01-19 15:54:15,061: t15.2023.12.17 val PER: 1.1143
+2026-01-19 15:54:15,061: t15.2023.12.29 val PER: 1.1723
+2026-01-19 15:54:15,061: t15.2024.02.25 val PER: 1.1756
+2026-01-19 15:54:15,061: t15.2024.03.08 val PER: 1.1479
+2026-01-19 15:54:15,061: t15.2024.03.15 val PER: 1.1701
+2026-01-19 15:54:15,061: t15.2024.03.17 val PER: 1.2183
+2026-01-19 15:54:15,061: t15.2024.05.10 val PER: 1.1664
+2026-01-19 15:54:15,061: t15.2024.06.14 val PER: 1.3454
+2026-01-19 15:54:15,061: t15.2024.07.19 val PER: 0.9829
+2026-01-19 15:54:15,061: t15.2024.07.21 val PER: 1.3779
+2026-01-19 15:54:15,061: t15.2024.07.28 val PER: 1.4507
+2026-01-19 15:54:15,061: t15.2025.01.10 val PER: 0.9532
+2026-01-19 15:54:15,062: t15.2025.01.12 val PER: 1.4519
+2026-01-19 15:54:15,062: t15.2025.03.14 val PER: 1.0222
+2026-01-19 15:54:15,062: t15.2025.03.16 val PER: 1.3495
+2026-01-19 15:54:15,062: t15.2025.03.30 val PER: 1.0655
+2026-01-19 15:54:15,062: t15.2025.04.13 val PER: 1.2340
+2026-01-19 15:54:15,062: New best test PER inf --> 1.2155
+2026-01-19 15:54:15,062: Checkpointing model
+2026-01-19 15:54:15,605: Saved model to checkpoint: trained_models/baseline_rnn_test_reverse/checkpoint/best_checkpoint
+W0119 15:54:15.810000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/19] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0119 15:54:16.078000 348502 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/19_1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+2026-01-19 15:54:43,497: Train batch 200: loss: 93.31 grad norm: 17.65 time: 0.086
+2026-01-19 15:55:08,696: Train batch 400: loss: 72.18 grad norm: 51.54 time: 0.103
+2026-01-19 15:55:33,874: Train batch 600: loss: 58.81 grad norm: 50.58 time: 0.075
+2026-01-19 15:55:58,727: Train batch 800: loss: 51.47 grad norm: 50.81 time: 0.104
+2026-01-19 15:56:23,941: Train batch 1000: loss: 44.27 grad norm: 46.55 time: 0.090
+2026-01-19 15:56:48,823: Train batch 1200: loss: 28.84 grad norm: 46.32 time: 0.108
+2026-01-19 15:57:13,394: Train batch 1400: loss: 17.89 grad norm: 38.43 time: 0.091
+2026-01-19 15:57:38,325: Train batch 1600: loss: 29.55 grad norm: 41.91 time: 0.086
+2026-01-19 15:58:03,255: Train batch 1800: loss: 26.22 grad norm: 43.08 time: 0.065
+2026-01-19 15:58:28,599: Train batch 2000: loss: 12.76 grad norm: 28.21 time: 0.082
+2026-01-19 15:58:28,600: Running test after training batch: 2000
+2026-01-19 15:58:59,007: Val batch 2000: PER (avg): 0.2321 CTC Loss (avg): 23.4947 time: 30.407
+2026-01-19 15:58:59,007: t15.2023.08.13 val PER: 0.2100
+2026-01-19 15:58:59,007: t15.2023.08.18 val PER: 0.1936
+2026-01-19 15:58:59,007: t15.2023.08.20 val PER: 0.1890
+2026-01-19 15:58:59,007: t15.2023.08.25 val PER: 0.1611
+2026-01-19 15:58:59,007: t15.2023.08.27 val PER: 0.2572
+2026-01-19 15:58:59,008: t15.2023.09.01 val PER: 0.1502
+2026-01-19 15:58:59,008: t15.2023.09.03 val PER: 0.2375
+2026-01-19 15:58:59,008: t15.2023.09.24 val PER: 0.1857
+2026-01-19 15:58:59,008: t15.2023.09.29 val PER: 0.2017
+2026-01-19 15:58:59,008: t15.2023.10.01 val PER: 0.2517
+2026-01-19 15:58:59,008: t15.2023.10.06 val PER: 0.1733
+2026-01-19 15:58:59,008: t15.2023.10.08 val PER: 0.3166
+2026-01-19 15:58:59,008: t15.2023.10.13 val PER: 0.2925
+2026-01-19 15:58:59,008: t15.2023.10.15 val PER: 0.2248
+2026-01-19 15:58:59,008: t15.2023.10.20 val PER: 0.2483
+2026-01-19 15:58:59,008: t15.2023.10.22 val PER: 0.1860
+2026-01-19 15:58:59,008: t15.2023.11.03 val PER: 0.2341
+2026-01-19 15:58:59,009: t15.2023.11.04 val PER: 0.0546
+2026-01-19 15:58:59,009: t15.2023.11.17 val PER: 0.1026
+2026-01-19 15:58:59,009: t15.2023.11.19 val PER: 0.1198
+2026-01-19 15:58:59,009: t15.2023.11.26 val PER: 0.2551
+2026-01-19 15:58:59,009: t15.2023.12.03 val PER: 0.1922
+2026-01-19 15:58:59,009: t15.2023.12.08 val PER: 0.2157
+2026-01-19 15:58:59,009: t15.2023.12.10 val PER: 0.1840
+2026-01-19 15:58:59,009: t15.2023.12.17 val PER: 0.2391
+2026-01-19 15:58:59,009: t15.2023.12.29 val PER: 0.2279
+2026-01-19 15:58:59,009: t15.2024.02.25 val PER: 0.1742
+2026-01-19 15:58:59,009: t15.2024.03.08 val PER: 0.3016
+2026-01-19 15:58:59,009: t15.2024.03.15 val PER: 0.2927
+2026-01-19 15:58:59,010: t15.2024.03.17 val PER: 0.2287
+2026-01-19 15:58:59,010: t15.2024.05.10 val PER: 0.2392
+2026-01-19 15:58:59,010: t15.2024.06.14 val PER: 0.2539
+2026-01-19 15:58:59,010: t15.2024.07.19 val PER: 0.3045
+2026-01-19 15:58:59,010: t15.2024.07.21 val PER: 0.1903
+2026-01-19 15:58:59,010: t15.2024.07.28 val PER: 0.2176
+2026-01-19 15:58:59,010: t15.2025.01.10 val PER: 0.3884
+2026-01-19 15:58:59,010: t15.2025.01.12 val PER: 0.2363
+2026-01-19 15:58:59,010: t15.2025.03.14 val PER: 0.3817
+2026-01-19 15:58:59,010: t15.2025.03.16 val PER: 0.2709
+2026-01-19 15:58:59,010: t15.2025.03.30 val PER: 0.3276
+2026-01-19 15:58:59,010: t15.2025.04.13 val PER: 0.2953
+2026-01-19 15:58:59,010: New best test PER 1.2155 --> 0.2321
+2026-01-19 15:58:59,010: Checkpointing model
+2026-01-19 15:58:59,830: Saved model to checkpoint: trained_models/baseline_rnn_test_reverse/checkpoint/best_checkpoint
+2026-01-19 15:59:24,347: Train batch 2200: loss: 18.66 grad norm: 41.70 time: 0.097
+2026-01-19 15:59:49,598: Train batch 2400: loss: 15.38 grad norm: 35.56 time: 0.095
+2026-01-19 16:00:14,560: Train batch 2600: loss: 10.42 grad norm: 25.97 time: 0.073
+2026-01-19 16:00:39,832: Train batch 2800: loss: 11.05 grad norm: 32.31 time: 0.107
+2026-01-19 16:01:04,969: Train batch 3000: loss: 12.69 grad norm: 37.37 time: 0.092
+2026-01-19 16:01:29,378: Train batch 3200: loss: 10.55 grad norm: 28.61 time: 0.072
+2026-01-19 16:01:54,130: Train batch 3400: loss: 7.10 grad norm: 25.25 time: 0.093
+2026-01-19 16:02:19,332: Train batch 3600: loss: 7.35 grad norm: 25.20 time: 0.101
+2026-01-19 16:02:44,337: Train batch 3800: loss: 7.52 grad norm: 35.78 time: 0.090
+2026-01-19 16:03:09,479: Train batch 4000: loss: 4.76 grad norm: 20.56 time: 0.081
+2026-01-19 16:03:09,479: Running test after training batch: 4000
+2026-01-19 16:03:38,856: Val batch 4000: PER (avg): 0.1611 CTC Loss (avg): 17.8590 time: 29.377
+2026-01-19 16:03:38,856: t15.2023.08.13 val PER: 0.1268
+2026-01-19 16:03:38,856: t15.2023.08.18 val PER: 0.1182
+2026-01-19 16:03:38,856: t15.2023.08.20 val PER: 0.0977
+2026-01-19 16:03:38,857: t15.2023.08.25 val PER: 0.1099
+2026-01-19 16:03:38,857: t15.2023.08.27 val PER: 0.1849
+2026-01-19 16:03:38,857: t15.2023.09.01 val PER: 0.0860
+2026-01-19 16:03:38,857: t15.2023.09.03 val PER: 0.1473
+2026-01-19 16:03:38,857: t15.2023.09.24 val PER: 0.1214
+2026-01-19 16:03:38,857: t15.2023.09.29 val PER: 0.1410
+2026-01-19 16:03:38,857: t15.2023.10.01 val PER: 0.1737
+2026-01-19 16:03:38,857: t15.2023.10.06 val PER: 0.1055
+2026-01-19 16:03:38,857: t15.2023.10.08 val PER: 0.2436
+2026-01-19 16:03:38,857: t15.2023.10.13 val PER: 0.2056
+2026-01-19 16:03:38,857: t15.2023.10.15 val PER: 0.1635
+2026-01-19 16:03:38,857: t15.2023.10.20 val PER: 0.1980
+2026-01-19 16:03:38,858: t15.2023.10.22 val PER: 0.1325
+2026-01-19 16:03:38,858: t15.2023.11.03 val PER: 0.1730
+2026-01-19 16:03:38,858: t15.2023.11.04 val PER: 0.0375
+2026-01-19 16:03:38,858: t15.2023.11.17 val PER: 0.0389
+2026-01-19 16:03:38,858: t15.2023.11.19 val PER: 0.0719
+2026-01-19 16:03:38,858: t15.2023.11.26 val PER: 0.1355
+2026-01-19 16:03:38,858: t15.2023.12.03 val PER: 0.0987
+2026-01-19 16:03:38,858: t15.2023.12.08 val PER: 0.1039
+2026-01-19 16:03:38,858: t15.2023.12.10 val PER: 0.1130
+2026-01-19 16:03:38,858: t15.2023.12.17 val PER: 0.1632
+2026-01-19 16:03:38,858: t15.2023.12.29 val PER: 0.1441
+2026-01-19 16:03:38,858: t15.2024.02.25 val PER: 0.1236
+2026-01-19 16:03:38,858: t15.2024.03.08 val PER: 0.2304
+2026-01-19 16:03:38,859: t15.2024.03.15 val PER: 0.2383
+2026-01-19 16:03:38,859: t15.2024.03.17 val PER: 0.1562
+2026-01-19 16:03:38,859: t15.2024.05.10 val PER: 0.1649
+2026-01-19 16:03:38,859: t15.2024.06.14 val PER: 0.2082
+2026-01-19 16:03:38,859: t15.2024.07.19 val PER: 0.2156
+2026-01-19 16:03:38,859: t15.2024.07.21 val PER: 0.1124
+2026-01-19 16:03:38,859: t15.2024.07.28 val PER: 0.1618
+2026-01-19 16:03:38,859: t15.2025.01.10 val PER: 0.3251
+2026-01-19 16:03:38,859: t15.2025.01.12 val PER: 0.1763
+2026-01-19 16:03:38,859: t15.2025.03.14 val PER: 0.3639
+2026-01-19 16:03:38,859: t15.2025.03.16 val PER: 0.2055
+2026-01-19 16:03:38,859: t15.2025.03.30 val PER: 0.2839
+2026-01-19 16:03:38,860: t15.2025.04.13 val PER: 0.2454
+2026-01-19 16:03:38,860: New best test PER 0.2321 --> 0.1611
+2026-01-19 16:03:38,860: Checkpointing model
+2026-01-19 16:03:39,693: Saved model to checkpoint: trained_models/baseline_rnn_test_reverse/checkpoint/best_checkpoint
+2026-01-19 16:04:04,292: Train batch 4200: loss: 5.62 grad norm: 23.04 time: 0.107
+2026-01-19 16:04:29,365: Train batch 4400: loss: 6.83 grad norm: 28.57 time: 0.100
+2026-01-19 16:04:53,933: Train batch 4600: loss: 4.15 grad norm: 21.47 time: 0.090
+2026-01-19 16:05:19,508: Train batch 4800: loss: 7.44 grad norm: 29.36 time: 0.102
+2026-01-19 16:05:44,736: Train batch 5000: loss: 6.00 grad norm: 27.27 time: 0.083
+2026-01-19 16:06:09,979: Train batch 5200: loss: 8.40 grad norm: 35.47 time: 0.095
+2026-01-19 16:06:34,921: Train batch 5400: loss: 2.32 grad norm: 15.75 time: 0.106
+2026-01-19 16:06:59,495: Train batch 5600: loss: 5.18 grad norm: 26.46 time: 0.101
+2026-01-19 16:07:24,823: Train batch 5800: loss: 4.37 grad norm: 26.64 time: 0.095
+2026-01-19 16:07:49,845: Train batch 6000: loss: 4.21 grad norm: 20.73 time: 0.100
+2026-01-19 16:07:49,845: Running test after training batch: 6000
+2026-01-19 16:08:16,677: Val batch 6000: PER (avg): 0.1431 CTC Loss (avg): 17.3924 time: 26.832
+2026-01-19 16:08:16,678: t15.2023.08.13 val PER: 0.0967
+2026-01-19 16:08:16,678: t15.2023.08.18 val PER: 0.1014
+2026-01-19 16:08:16,678: t15.2023.08.20 val PER: 0.0778
+2026-01-19 16:08:16,678: t15.2023.08.25 val PER: 0.0843
+2026-01-19 16:08:16,678: t15.2023.08.27 val PER: 0.1704
+2026-01-19 16:08:16,679: t15.2023.09.01 val PER: 0.0666
+2026-01-19 16:08:16,679: t15.2023.09.03 val PER: 0.1390
+2026-01-19 16:08:16,679: t15.2023.09.24 val PER: 0.1092
+2026-01-19 16:08:16,679: t15.2023.09.29 val PER: 0.1168
+2026-01-19 16:08:16,679: t15.2023.10.01 val PER: 0.1684
+2026-01-19 16:08:16,679: t15.2023.10.06 val PER: 0.1023
+2026-01-19 16:08:16,679: t15.2023.10.08 val PER: 0.2246
+2026-01-19 16:08:16,680: t15.2023.10.13 val PER: 0.1971
+2026-01-19 16:08:16,680: t15.2023.10.15 val PER: 0.1510
+2026-01-19 16:08:16,680: t15.2023.10.20 val PER: 0.1745
+2026-01-19 16:08:16,680: t15.2023.10.22 val PER: 0.1013
+2026-01-19 16:08:16,680: t15.2023.11.03 val PER: 0.1730
+2026-01-19 16:08:16,680: t15.2023.11.04 val PER: 0.0341
+2026-01-19 16:08:16,680: t15.2023.11.17 val PER: 0.0264
+2026-01-19 16:08:16,681: t15.2023.11.19 val PER: 0.0599
+2026-01-19 16:08:16,681: t15.2023.11.26 val PER: 0.1072
+2026-01-19 16:08:16,681: t15.2023.12.03 val PER: 0.0893
+2026-01-19 16:08:16,681: t15.2023.12.08 val PER: 0.0879
+2026-01-19 16:08:16,681: t15.2023.12.10 val PER: 0.0867
+2026-01-19 16:08:16,682: t15.2023.12.17 val PER: 0.1351
+2026-01-19 16:08:16,682: t15.2023.12.29 val PER: 0.1311
+2026-01-19 16:08:16,682: t15.2024.02.25 val PER: 0.1025
+2026-01-19 16:08:16,682: t15.2024.03.08 val PER: 0.2006
+2026-01-19 16:08:16,682: t15.2024.03.15 val PER: 0.2089
+2026-01-19 16:08:16,682: t15.2024.03.17 val PER: 0.1318
+2026-01-19 16:08:16,683: t15.2024.05.10 val PER: 0.1605
+2026-01-19 16:08:16,683: t15.2024.06.14 val PER: 0.1577
+2026-01-19 16:08:16,683: t15.2024.07.19 val PER: 0.2057
+2026-01-19 16:08:16,683: t15.2024.07.21 val PER: 0.0959
+2026-01-19 16:08:16,683: t15.2024.07.28 val PER: 0.1265
+2026-01-19 16:08:16,683: t15.2025.01.10 val PER: 0.2948
+2026-01-19 16:08:16,683: t15.2025.01.12 val PER: 0.1555
+2026-01-19 16:08:16,683: t15.2025.03.14 val PER: 0.3521
+2026-01-19 16:08:16,683: t15.2025.03.16 val PER: 0.1898
+2026-01-19 16:08:16,683: t15.2025.03.30 val PER: 0.2747
+2026-01-19 16:08:16,683: t15.2025.04.13 val PER: 0.2340
+2026-01-19 16:08:16,683: New best test PER 0.1611 --> 0.1431
+2026-01-19 16:08:16,683: Checkpointing model
+2026-01-19 16:08:17,503: Saved model to checkpoint: trained_models/baseline_rnn_test_reverse/checkpoint/best_checkpoint
+2026-01-19 16:08:42,036: Train batch 6200: loss: 4.90 grad norm: 26.64 time: 0.122
+2026-01-19 16:09:06,846: Train batch 6400: loss: 5.81 grad norm: 24.67 time: 0.101
+2026-01-19 16:09:31,805: Train batch 6600: loss: 6.09 grad norm: 34.51 time: 0.104
+2026-01-19 16:09:56,328: Train batch 6800: loss: 2.63 grad norm: 19.51 time: 0.074
+2026-01-19 16:10:20,811: Train batch 7000: loss: 4.75 grad norm: 29.49 time: 0.097
+2026-01-19 16:10:45,548: Train batch 7200: loss: 2.48 grad norm: 20.80 time: 0.104
+2026-01-19 16:11:10,356: Train batch 7400: loss: 4.88 grad norm: 29.70 time: 0.128
+2026-01-19 16:11:35,179: Train batch 7600: loss: 2.42 grad norm: 17.78 time: 0.105
+2026-01-19 16:12:00,171: Train batch 7800: loss: 3.37 grad norm: 22.56 time: 0.109
+2026-01-19 16:12:24,755: Train batch 8000: loss: 2.09 grad norm: 15.60 time: 0.069
+2026-01-19 16:12:24,756: Running test after training batch: 8000
+2026-01-19 16:12:52,010: Val batch 8000: PER (avg): 0.1365 CTC Loss (avg): 17.6043 time: 27.254
+2026-01-19 16:12:52,010: t15.2023.08.13 val PER: 0.1029
+2026-01-19 16:12:52,010: t15.2023.08.18 val PER: 0.0930
+2026-01-19 16:12:52,010: t15.2023.08.20 val PER: 0.0755
+2026-01-19 16:12:52,010: t15.2023.08.25 val PER: 0.0738
+2026-01-19 16:12:52,010: t15.2023.08.27 val PER: 0.1576
+2026-01-19 16:12:52,010: t15.2023.09.01 val PER: 0.0593
+2026-01-19 16:12:52,010: t15.2023.09.03 val PER: 0.1295
+2026-01-19 16:12:52,010: t15.2023.09.24 val PER: 0.0934
+2026-01-19 16:12:52,011: t15.2023.09.29 val PER: 0.1091
+2026-01-19 16:12:52,011: t15.2023.10.01 val PER: 0.1684
+2026-01-19 16:12:52,011: t15.2023.10.06 val PER: 0.0840
+2026-01-19 16:12:52,011: t15.2023.10.08 val PER: 0.2138
+2026-01-19 16:12:52,011: t15.2023.10.13 val PER: 0.1901
+2026-01-19 16:12:52,011: t15.2023.10.15 val PER: 0.1411
+2026-01-19 16:12:52,011: t15.2023.10.20 val PER: 0.1644
+2026-01-19 16:12:52,011: t15.2023.10.22 val PER: 0.1091
+2026-01-19 16:12:52,011: t15.2023.11.03 val PER: 0.1649
+2026-01-19 16:12:52,011: t15.2023.11.04 val PER: 0.0239
+2026-01-19 16:12:52,011: t15.2023.11.17 val PER: 0.0218
+2026-01-19 16:12:52,011: t15.2023.11.19 val PER: 0.0579
+2026-01-19 16:12:52,012: t15.2023.11.26 val PER: 0.1145
+2026-01-19 16:12:52,012: t15.2023.12.03 val PER: 0.0725
+2026-01-19 16:12:52,012: t15.2023.12.08 val PER: 0.0786
+2026-01-19 16:12:52,012: t15.2023.12.10 val PER: 0.0788
+2026-01-19 16:12:52,012: t15.2023.12.17 val PER: 0.1299
+2026-01-19 16:12:52,012: t15.2023.12.29 val PER: 0.1263
+2026-01-19 16:12:52,012: t15.2024.02.25 val PER: 0.0857
+2026-01-19 16:12:52,012: t15.2024.03.08 val PER: 0.2048
+2026-01-19 16:12:52,012: t15.2024.03.15 val PER: 0.2101
+2026-01-19 16:12:52,012: t15.2024.03.17 val PER: 0.1283
+2026-01-19 16:12:52,012: t15.2024.05.10 val PER: 0.1471
+2026-01-19 16:12:52,012: t15.2024.06.14 val PER: 0.1514
+2026-01-19 16:12:52,013: t15.2024.07.19 val PER: 0.1925
+2026-01-19 16:12:52,013: t15.2024.07.21 val PER: 0.0869
+2026-01-19 16:12:52,013: t15.2024.07.28 val PER: 0.1228
+2026-01-19 16:12:52,013: t15.2025.01.10 val PER: 0.2934
+2026-01-19 16:12:52,013: t15.2025.01.12 val PER: 0.1493
+2026-01-19 16:12:52,013: t15.2025.03.14 val PER: 0.3580
+2026-01-19 16:12:52,013: t15.2025.03.16 val PER: 0.1728
+2026-01-19 16:12:52,013: t15.2025.03.30 val PER: 0.2563
+2026-01-19 16:12:52,013: t15.2025.04.13 val PER: 0.2183
+2026-01-19 16:12:52,013: New best test PER 0.1431 --> 0.1365
+2026-01-19 16:12:52,013: Checkpointing model
+2026-01-19 16:12:52,838: Saved model to checkpoint: trained_models/baseline_rnn_test_reverse/checkpoint/best_checkpoint
+2026-01-19 16:13:17,523: Train batch 8200: loss: 3.23 grad norm: 27.83 time: 0.101
+2026-01-19 16:13:42,419: Train batch 8400: loss: 4.64 grad norm: 27.58 time: 0.106
+2026-01-19 16:14:07,285: Train batch 8600: loss: 3.27 grad norm: 22.90 time: 0.091
+2026-01-19 16:14:31,933: Train batch 8800: loss: 3.45 grad norm: 24.39 time: 0.076
+2026-01-19 16:14:56,842: Train batch 9000: loss: 2.59 grad norm: 23.99 time: 0.081
+2026-01-19 16:15:22,532: Train batch 9200: loss: 1.77 grad norm: 16.16 time: 0.083
+2026-01-19 16:15:48,034: Train batch 9400: loss: 2.11 grad norm: 29.18 time: 0.107
+2026-01-19 16:16:13,756: Train batch 9600: loss: 1.67 grad norm: 14.05 time: 0.085
+2026-01-19 16:16:38,814: Train batch 9800: loss: 1.71 grad norm: 16.34 time: 0.082
+2026-01-19 16:17:03,946: Train batch 10000: loss: 4.14 grad norm: 22.43 time: 0.091
+2026-01-19 16:17:03,946: Running test after training batch: 10000
+2026-01-19 16:17:30,793: Val batch 10000: PER (avg): 0.1297 CTC Loss (avg): 17.4536 time: 26.847
+2026-01-19 16:17:30,794: t15.2023.08.13 val PER: 0.0956
+2026-01-19 16:17:30,794: t15.2023.08.18 val PER: 0.0905
+2026-01-19 16:17:30,794: t15.2023.08.20 val PER: 0.0739
+2026-01-19 16:17:30,794: t15.2023.08.25 val PER: 0.0723
+2026-01-19 16:17:30,794: t15.2023.08.27 val PER: 0.1527
+2026-01-19 16:17:30,794: t15.2023.09.01 val PER: 0.0560
+2026-01-19 16:17:30,794: t15.2023.09.03 val PER: 0.1259
+2026-01-19 16:17:30,794: t15.2023.09.24 val PER: 0.0983
+2026-01-19 16:17:30,794: t15.2023.09.29 val PER: 0.1110
+2026-01-19 16:17:30,794: t15.2023.10.01 val PER: 0.1519
+2026-01-19 16:17:30,794: t15.2023.10.06 val PER: 0.0840
+2026-01-19 16:17:30,795: t15.2023.10.08 val PER: 0.2030
+2026-01-19 16:17:30,795: t15.2023.10.13 val PER: 0.1784
+2026-01-19 16:17:30,795: t15.2023.10.15 val PER: 0.1371
+2026-01-19 16:17:30,795: t15.2023.10.20 val PER: 0.1678
+2026-01-19 16:17:30,795: t15.2023.10.22 val PER: 0.1024
+2026-01-19 16:17:30,795: t15.2023.11.03 val PER: 0.1567
+2026-01-19 16:17:30,795: t15.2023.11.04 val PER: 0.0273
+2026-01-19 16:17:30,795: t15.2023.11.17 val PER: 0.0233
+2026-01-19 16:17:30,795: t15.2023.11.19 val PER: 0.0479
+2026-01-19 16:17:30,795: t15.2023.11.26 val PER: 0.0993
+2026-01-19 16:17:30,795: t15.2023.12.03 val PER: 0.0683
+2026-01-19 16:17:30,795: t15.2023.12.08 val PER: 0.0746
+2026-01-19 16:17:30,795: t15.2023.12.10 val PER: 0.0670
+2026-01-19 16:17:30,796: t15.2023.12.17 val PER: 0.1143
+2026-01-19 16:17:30,796: t15.2023.12.29 val PER: 0.1139
+2026-01-19 16:17:30,796: t15.2024.02.25 val PER: 0.0885
+2026-01-19 16:17:30,796: t15.2024.03.08 val PER: 0.1977
+2026-01-19 16:17:30,796: t15.2024.03.15 val PER: 0.1995
+2026-01-19 16:17:30,796: t15.2024.03.17 val PER: 0.1213
+2026-01-19 16:17:30,796: t15.2024.05.10 val PER: 0.1382
+2026-01-19 16:17:30,796: t15.2024.06.14 val PER: 0.1609
+2026-01-19 16:17:30,796: t15.2024.07.19 val PER: 0.1813
+2026-01-19 16:17:30,796: t15.2024.07.21 val PER: 0.0766
+2026-01-19 16:17:30,796: t15.2024.07.28 val PER: 0.1125
+2026-01-19 16:17:30,796: t15.2025.01.10 val PER: 0.2769
+2026-01-19 16:17:30,797: t15.2025.01.12 val PER: 0.1378
+2026-01-19 16:17:30,797: t15.2025.03.14 val PER: 0.3506
+2026-01-19 16:17:30,797: t15.2025.03.16 val PER: 0.1702
+2026-01-19 16:17:30,797: t15.2025.03.30 val PER: 0.2506
+2026-01-19 16:17:30,797: t15.2025.04.13 val PER: 0.2168
+2026-01-19 16:17:30,797: New best test PER 0.1365 --> 0.1297
+2026-01-19 16:17:30,797: Checkpointing model
+2026-01-19 16:17:31,622: Saved model to checkpoint: trained_models/baseline_rnn_test_reverse/checkpoint/best_checkpoint
+2026-01-19 16:17:56,309: Train batch 10200: loss: 1.54 grad norm: 15.33 time: 0.094
+2026-01-19 16:18:21,364: Train batch 10400: loss: 1.52 grad norm: 18.50 time: 0.104
+2026-01-19 16:18:46,404: Train batch 10600: loss: 1.99 grad norm: 19.60 time: 0.091
+2026-01-19 16:19:11,147: Train batch 10800: loss: 2.78 grad norm: 22.45 time: 0.095
+2026-01-19 16:19:36,351: Train batch 11000: loss: 1.59 grad norm: 17.76 time: 0.105
+2026-01-19 16:20:00,969: Train batch 11200: loss: 3.86 grad norm: 25.78 time: 0.088
+2026-01-19 16:20:25,709: Train batch 11400: loss: 3.04 grad norm: 24.17 time: 0.066
+2026-01-19 16:20:50,658: Train batch 11600: loss: 3.26 grad norm: 26.12 time: 0.069
+2026-01-19 16:21:15,786: Train batch 11800: loss: 2.11 grad norm: 20.81 time: 0.109
+2026-01-19 16:21:40,376: Running test after training batch: 11999
+2026-01-19 16:22:07,762: Val batch 11999: PER (avg): 0.1289 CTC Loss (avg): 17.3518 time: 27.386
+2026-01-19 16:22:07,763: t15.2023.08.13 val PER: 0.0904
+2026-01-19 16:22:07,763: t15.2023.08.18 val PER: 0.0855
+2026-01-19 16:22:07,763: t15.2023.08.20 val PER: 0.0770
+2026-01-19 16:22:07,763: t15.2023.08.25 val PER: 0.0738
+2026-01-19 16:22:07,763: t15.2023.08.27 val PER: 0.1527
+2026-01-19 16:22:07,763: t15.2023.09.01 val PER: 0.0584
+2026-01-19 16:22:07,763: t15.2023.09.03 val PER: 0.1318
+2026-01-19 16:22:07,763: t15.2023.09.24 val PER: 0.0947
+2026-01-19 16:22:07,763: t15.2023.09.29 val PER: 0.1091
+2026-01-19 16:22:07,763: t15.2023.10.01 val PER: 0.1526
+2026-01-19 16:22:07,763: t15.2023.10.06 val PER: 0.0840
+2026-01-19 16:22:07,763: t15.2023.10.08 val PER: 0.2043
+2026-01-19 16:22:07,764: t15.2023.10.13 val PER: 0.1839
+2026-01-19 16:22:07,764: t15.2023.10.15 val PER: 0.1378
+2026-01-19 16:22:07,764: t15.2023.10.20 val PER: 0.1644
+2026-01-19 16:22:07,764: t15.2023.10.22 val PER: 0.0991
+2026-01-19 16:22:07,764: t15.2023.11.03 val PER: 0.1554
+2026-01-19 16:22:07,764: t15.2023.11.04 val PER: 0.0273
+2026-01-19 16:22:07,764: t15.2023.11.17 val PER: 0.0249
+2026-01-19 16:22:07,764: t15.2023.11.19 val PER: 0.0419
+2026-01-19 16:22:07,764: t15.2023.11.26 val PER: 0.0986
+2026-01-19 16:22:07,765: t15.2023.12.03 val PER: 0.0693
+2026-01-19 16:22:07,765: t15.2023.12.08 val PER: 0.0732
+2026-01-19 16:22:07,765: t15.2023.12.10 val PER: 0.0696
+2026-01-19 16:22:07,765: t15.2023.12.17 val PER: 0.1112
+2026-01-19 16:22:07,765: t15.2023.12.29 val PER: 0.1105
+2026-01-19 16:22:07,765: t15.2024.02.25 val PER: 0.0744
+2026-01-19 16:22:07,765: t15.2024.03.08 val PER: 0.1935
+2026-01-19 16:22:07,765: t15.2024.03.15 val PER: 0.1951
+2026-01-19 16:22:07,765: t15.2024.03.17 val PER: 0.1213
+2026-01-19 16:22:07,766: t15.2024.05.10 val PER: 0.1397
+2026-01-19 16:22:07,766: t15.2024.06.14 val PER: 0.1467
+2026-01-19 16:22:07,766: t15.2024.07.19 val PER: 0.1800
+2026-01-19 16:22:07,766: t15.2024.07.21 val PER: 0.0710
+2026-01-19 16:22:07,766: t15.2024.07.28 val PER: 0.1110
+2026-01-19 16:22:07,766: t15.2025.01.10 val PER: 0.2893
+2026-01-19 16:22:07,766: t15.2025.01.12 val PER: 0.1386
+2026-01-19 16:22:07,766: t15.2025.03.14 val PER: 0.3462
+2026-01-19 16:22:07,767: t15.2025.03.16 val PER: 0.1702
+2026-01-19 16:22:07,767: t15.2025.03.30 val PER: 0.2563
+2026-01-19 16:22:07,767: t15.2025.04.13 val PER: 0.2211
+2026-01-19 16:22:07,767: New best test PER 0.1297 --> 0.1289
+2026-01-19 16:22:07,767: Checkpointing model
+2026-01-19 16:22:08,602: Saved model to checkpoint: trained_models/baseline_rnn_test_reverse/checkpoint/best_checkpoint
+2026-01-19 16:22:08,814: Best avg val PER achieved: 0.12887
+2026-01-19 16:22:08,814: Total training time: 28.84 minutes

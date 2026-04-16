@@ -1,0 +1,6 @@
+figs/
+gru_baseline/
+gru_baseline_reverse/
+liq_ssm/
+nbest_output/
+trained_models/

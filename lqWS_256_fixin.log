@@ -1,0 +1,1831 @@
+nohup: ignoring input
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+torch.compile is not available in Python 3.10, using identity decorator instead
+2026-01-30 21:49:02,712: Using device: cuda:1
+2026-01-30 21:49:04,101: Using torch.compile
+2026-01-30 21:49:04,105: Initialized RNN decoding model
+2026-01-30 21:49:04,105: OptimizedModule(
+  (_orig_mod): SSMDecoder(
+    (day_layer_activation): Softsign()
+    (day_weights): ParameterList(
+        (0): Parameter containing: [torch.float32 of size 512x512]
+        (1): Parameter containing: [torch.float32 of size 512x512]
+        (2): Parameter containing: [torch.float32 of size 512x512]
+        (3): Parameter containing: [torch.float32 of size 512x512]
+        (4): Parameter containing: [torch.float32 of size 512x512]
+        (5): Parameter containing: [torch.float32 of size 512x512]
+        (6): Parameter containing: [torch.float32 of size 512x512]
+        (7): Parameter containing: [torch.float32 of size 512x512]
+        (8): Parameter containing: [torch.float32 of size 512x512]
+        (9): Parameter containing: [torch.float32 of size 512x512]
+        (10): Parameter containing: [torch.float32 of size 512x512]
+        (11): Parameter containing: [torch.float32 of size 512x512]
+        (12): Parameter containing: [torch.float32 of size 512x512]
+        (13): Parameter containing: [torch.float32 of size 512x512]
+        (14): Parameter containing: [torch.float32 of size 512x512]
+        (15): Parameter containing: [torch.float32 of size 512x512]
+        (16): Parameter containing: [torch.float32 of size 512x512]
+        (17): Parameter containing: [torch.float32 of size 512x512]
+        (18): Parameter containing: [torch.float32 of size 512x512]
+        (19): Parameter containing: [torch.float32 of size 512x512]
+        (20): Parameter containing: [torch.float32 of size 512x512]
+        (21): Parameter containing: [torch.float32 of size 512x512]
+        (22): Parameter containing: [torch.float32 of size 512x512]
+        (23): Parameter containing: [torch.float32 of size 512x512]
+        (24): Parameter containing: [torch.float32 of size 512x512]
+        (25): Parameter containing: [torch.float32 of size 512x512]
+        (26): Parameter containing: [torch.float32 of size 512x512]
+        (27): Parameter containing: [torch.float32 of size 512x512]
+        (28): Parameter containing: [torch.float32 of size 512x512]
+        (29): Parameter containing: [torch.float32 of size 512x512]
+        (30): Parameter containing: [torch.float32 of size 512x512]
+        (31): Parameter containing: [torch.float32 of size 512x512]
+        (32): Parameter containing: [torch.float32 of size 512x512]
+        (33): Parameter containing: [torch.float32 of size 512x512]
+        (34): Parameter containing: [torch.float32 of size 512x512]
+        (35): Parameter containing: [torch.float32 of size 512x512]
+        (36): Parameter containing: [torch.float32 of size 512x512]
+        (37): Parameter containing: [torch.float32 of size 512x512]
+        (38): Parameter containing: [torch.float32 of size 512x512]
+        (39): Parameter containing: [torch.float32 of size 512x512]
+        (40): Parameter containing: [torch.float32 of size 512x512]
+        (41): Parameter containing: [torch.float32 of size 512x512]
+        (42): Parameter containing: [torch.float32 of size 512x512]
+        (43): Parameter containing: [torch.float32 of size 512x512]
+        (44): Parameter containing: [torch.float32 of size 512x512]
+    )
+    (day_biases): ParameterList(
+        (0): Parameter containing: [torch.float32 of size 1x512]
+        (1): Parameter containing: [torch.float32 of size 1x512]
+        (2): Parameter containing: [torch.float32 of size 1x512]
+        (3): Parameter containing: [torch.float32 of size 1x512]
+        (4): Parameter containing: [torch.float32 of size 1x512]
+        (5): Parameter containing: [torch.float32 of size 1x512]
+        (6): Parameter containing: [torch.float32 of size 1x512]
+        (7): Parameter containing: [torch.float32 of size 1x512]
+        (8): Parameter containing: [torch.float32 of size 1x512]
+        (9): Parameter containing: [torch.float32 of size 1x512]
+        (10): Parameter containing: [torch.float32 of size 1x512]
+        (11): Parameter containing: [torch.float32 of size 1x512]
+        (12): Parameter containing: [torch.float32 of size 1x512]
+        (13): Parameter containing: [torch.float32 of size 1x512]
+        (14): Parameter containing: [torch.float32 of size 1x512]
+        (15): Parameter containing: [torch.float32 of size 1x512]
+        (16): Parameter containing: [torch.float32 of size 1x512]
+        (17): Parameter containing: [torch.float32 of size 1x512]
+        (18): Parameter containing: [torch.float32 of size 1x512]
+        (19): Parameter containing: [torch.float32 of size 1x512]
+        (20): Parameter containing: [torch.float32 of size 1x512]
+        (21): Parameter containing: [torch.float32 of size 1x512]
+        (22): Parameter containing: [torch.float32 of size 1x512]
+        (23): Parameter containing: [torch.float32 of size 1x512]
+        (24): Parameter containing: [torch.float32 of size 1x512]
+        (25): Parameter containing: [torch.float32 of size 1x512]
+        (26): Parameter containing: [torch.float32 of size 1x512]
+        (27): Parameter containing: [torch.float32 of size 1x512]
+        (28): Parameter containing: [torch.float32 of size 1x512]
+        (29): Parameter containing: [torch.float32 of size 1x512]
+        (30): Parameter containing: [torch.float32 of size 1x512]
+        (31): Parameter containing: [torch.float32 of size 1x512]
+        (32): Parameter containing: [torch.float32 of size 1x512]
+        (33): Parameter containing: [torch.float32 of size 1x512]
+        (34): Parameter containing: [torch.float32 of size 1x512]
+        (35): Parameter containing: [torch.float32 of size 1x512]
+        (36): Parameter containing: [torch.float32 of size 1x512]
+        (37): Parameter containing: [torch.float32 of size 1x512]
+        (38): Parameter containing: [torch.float32 of size 1x512]
+        (39): Parameter containing: [torch.float32 of size 1x512]
+        (40): Parameter containing: [torch.float32 of size 1x512]
+        (41): Parameter containing: [torch.float32 of size 1x512]
+        (42): Parameter containing: [torch.float32 of size 1x512]
+        (43): Parameter containing: [torch.float32 of size 1x512]
+        (44): Parameter containing: [torch.float32 of size 1x512]
+    )
+    (day_layer_dropout): Dropout(p=0.2, inplace=False)
+    (ssm): S4Model(
+      (encoder): Linear(in_features=7168, out_features=256, bias=True)
+      (s4_layers): ModuleList(
+        (0-4): 5 x S4D(
+          (kernel): LIFKernel()
+          (ks): S4DKernel()
+          (activation): GELU(approximate='none')
+          (output_linear): Sequential(
+            (0): Conv1d(256, 512, kernel_size=(1,), stride=(1,))
+            (1): GLU(dim=-2)
+          )
+        )
+      )
+      (norms): ModuleList(
+        (0-4): 5 x LayerNorm((256,), eps=1e-05, elementwise_affine=True)
+      )
+      (dropouts): ModuleList(
+        (0-4): 5 x Dropout1d(p=0.0, inplace=False)
+      )
+      (convs): ModuleList(
+        (0-4): 5 x Conv1d(512, 256, kernel_size=(1,), stride=(1,))
+      )
+    )
+    (out): Linear(in_features=256, out_features=41, bias=True)
+  )
+)
+2026-01-30 21:49:04,108: Model has 15,152,681 parameters
+2026-01-30 21:49:04,108: Model has 11,819,520 day-specific parameters | 78.00% of total parameters
+2026-01-30 21:49:11,078: Successfully initialized datasets
+
+=== Optimizer Groups ===
+[Group 0] bias | 17 tensors | LR=0.01 | WD=0.0
+[Group 1] day_layer | 45 tensors | LR=0.005 | WD=0
+[Group 2] other | 27 tensors | LR=0.01 | WD=0.01
+[Group 3] s4 | 30 tensors | LR=0.001 | WD=0.0
+/opt/conda/envs/b2txt25/lib/python3.10/site-packages/torch/_inductor/lowering.py:1988: UserWarning: Torchinductor does not support code generation for complex operators. Performance may be worse than eager.
+  warnings.warn(
+2026-01-30 21:49:44,019: Train batch 0: loss: 743.19 time: 30.532
+2026-01-30 21:49:44,020: Running test after training batch: 0
+W0130 21:49:45.818000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/1] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:50:10.333000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/2] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:50:33.484000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/3] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:50:56.656000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/4] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:51:21.560000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/5] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:51:49.030000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/6] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:52:11.965000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/7] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:52:33.393000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/8] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:53:01.217000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/9] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:53:25.718000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/10] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:53:49.414000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/11] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:54:12.036000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/12] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:54:36.140000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/13] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:55:05.977000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/14] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:55:32.268000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/15] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:55:55.290000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/16] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:56:29.059000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/17] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+W0130 21:56:56.143000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/18] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+2026-01-30 21:57:22,519: Val batch 0: PER (avg): 4.9946 CTC Loss (avg): 673.8717 time: 458.499
+2026-01-30 21:57:22,519: t15.2023.08.13 val PER: 4.1954
+2026-01-30 21:57:22,520: t15.2023.08.18 val PER: 4.6438
+2026-01-30 21:57:22,520: t15.2023.08.20 val PER: 4.4654
+2026-01-30 21:57:22,520: t15.2023.08.25 val PER: 4.5467
+2026-01-30 21:57:22,520: t15.2023.08.27 val PER: 4.1383
+2026-01-30 21:57:22,520: t15.2023.09.01 val PER: 4.5812
+2026-01-30 21:57:22,520: t15.2023.09.03 val PER: 4.5926
+2026-01-30 21:57:22,520: t15.2023.09.24 val PER: 5.1117
+2026-01-30 21:57:22,520: t15.2023.09.29 val PER: 5.1021
+2026-01-30 21:57:22,521: t15.2023.10.01 val PER: 3.8441
+2026-01-30 21:57:22,521: t15.2023.10.06 val PER: 4.9171
+2026-01-30 21:57:22,521: t15.2023.10.08 val PER: 3.6346
+2026-01-30 21:57:22,521: t15.2023.10.13 val PER: 4.5035
+2026-01-30 21:57:22,521: t15.2023.10.15 val PER: 4.7231
+2026-01-30 21:57:22,521: t15.2023.10.20 val PER: 5.2148
+2026-01-30 21:57:22,521: t15.2023.10.22 val PER: 5.1069
+2026-01-30 21:57:22,521: t15.2023.11.03 val PER: 5.6140
+2026-01-30 21:57:22,522: t15.2023.11.04 val PER: 6.8225
+2026-01-30 21:57:22,522: t15.2023.11.17 val PER: 7.3250
+2026-01-30 21:57:22,522: t15.2023.11.19 val PER: 6.0359
+2026-01-30 21:57:22,522: t15.2023.11.26 val PER: 5.4884
+2026-01-30 21:57:22,522: t15.2023.12.03 val PER: 5.1439
+2026-01-30 21:57:22,522: t15.2023.12.08 val PER: 5.4015
+2026-01-30 21:57:22,522: t15.2023.12.10 val PER: 6.0105
+2026-01-30 21:57:22,522: t15.2023.12.17 val PER: 4.8337
+2026-01-30 21:57:22,522: t15.2023.12.29 val PER: 4.9259
+2026-01-30 21:57:22,522: t15.2024.02.25 val PER: 5.1713
+2026-01-30 21:57:22,522: t15.2024.03.08 val PER: 4.7667
+2026-01-30 21:57:22,522: t15.2024.03.15 val PER: 4.7198
+2026-01-30 21:57:22,523: t15.2024.03.17 val PER: 4.9142
+2026-01-30 21:57:22,523: t15.2024.05.10 val PER: 4.9881
+2026-01-30 21:57:22,523: t15.2024.06.14 val PER: 5.5710
+2026-01-30 21:57:22,523: t15.2024.07.19 val PER: 3.6045
+2026-01-30 21:57:22,523: t15.2024.07.21 val PER: 5.7621
+2026-01-30 21:57:22,523: t15.2024.07.28 val PER: 5.8566
+2026-01-30 21:57:22,523: t15.2025.01.10 val PER: 3.8209
+2026-01-30 21:57:22,523: t15.2025.01.12 val PER: 6.3318
+2026-01-30 21:57:22,523: t15.2025.03.14 val PER: 3.8254
+2026-01-30 21:57:22,523: t15.2025.03.16 val PER: 6.3914
+2026-01-30 21:57:22,523: t15.2025.03.30 val PER: 5.1517
+2026-01-30 21:57:22,523: t15.2025.04.13 val PER: 5.4180
+2026-01-30 21:57:22,523: New best test PER inf --> 4.9946
+2026-01-30 21:57:22,524: Checkpointing model
+2026-01-30 21:57:22,639: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+W0130 21:57:22.883000 756237 site-packages/torch/fx/experimental/symbolic_shapes.py:6833] [4/19] _maybe_guard_rel() was called on non-relation expression Eq(s77, 1) | Eq(s77, s59)
+2026-01-30 21:59:13,389: Train batch 200: loss: 79.86 time: 0.039
+2026-01-30 21:59:46,956: Train batch 400: loss: 60.73 time: 0.057
+2026-01-30 22:00:16,820: Train batch 600: loss: 58.54 time: 0.035
+2026-01-30 22:00:45,206: Train batch 800: loss: 57.52 time: 0.058
+2026-01-30 22:01:17,390: Train batch 1000: loss: 56.58 time: 0.052
+2026-01-30 22:01:51,371: Train batch 1200: loss: 43.83 time: 0.050
+2026-01-30 22:02:27,536: Train batch 1400: loss: 32.08 time: 0.048
+2026-01-30 22:03:02,124: Train batch 1600: loss: 50.11 time: 0.060
+2026-01-30 22:03:37,457: Train batch 1800: loss: 51.67 time: 0.040
+2026-01-30 22:04:16,573: Train batch 2000: loss: 30.85 time: 0.063
+2026-01-30 22:04:16,573: Running test after training batch: 2000
+2026-01-30 22:05:30,282: Val batch 2000: PER (avg): 0.4376 CTC Loss (avg): 41.7475 time: 73.709
+2026-01-30 22:05:30,283: t15.2023.08.13 val PER: 0.4231
+2026-01-30 22:05:30,283: t15.2023.08.18 val PER: 0.3780
+2026-01-30 22:05:30,283: t15.2023.08.20 val PER: 0.3789
+2026-01-30 22:05:30,283: t15.2023.08.25 val PER: 0.3193
+2026-01-30 22:05:30,283: t15.2023.08.27 val PER: 0.4357
+2026-01-30 22:05:30,283: t15.2023.09.01 val PER: 0.3369
+2026-01-30 22:05:30,283: t15.2023.09.03 val PER: 0.4466
+2026-01-30 22:05:30,283: t15.2023.09.24 val PER: 0.3629
+2026-01-30 22:05:30,283: t15.2023.09.29 val PER: 0.3504
+2026-01-30 22:05:30,283: t15.2023.10.01 val PER: 0.4095
+2026-01-30 22:05:30,283: t15.2023.10.06 val PER: 0.3165
+2026-01-30 22:05:30,284: t15.2023.10.08 val PER: 0.4384
+2026-01-30 22:05:30,284: t15.2023.10.13 val PER: 0.4352
+2026-01-30 22:05:30,284: t15.2023.10.15 val PER: 0.3817
+2026-01-30 22:05:30,284: t15.2023.10.20 val PER: 0.3926
+2026-01-30 22:05:30,284: t15.2023.10.22 val PER: 0.3274
+2026-01-30 22:05:30,284: t15.2023.11.03 val PER: 0.4009
+2026-01-30 22:05:30,284: t15.2023.11.04 val PER: 0.2218
+2026-01-30 22:05:30,284: t15.2023.11.17 val PER: 0.2877
+2026-01-30 22:05:30,284: t15.2023.11.19 val PER: 0.2435
+2026-01-30 22:05:30,284: t15.2023.11.26 val PER: 0.4457
+2026-01-30 22:05:30,284: t15.2023.12.03 val PER: 0.4013
+2026-01-30 22:05:30,284: t15.2023.12.08 val PER: 0.3988
+2026-01-30 22:05:30,285: t15.2023.12.10 val PER: 0.3574
+2026-01-30 22:05:30,285: t15.2023.12.17 val PER: 0.5260
+2026-01-30 22:05:30,285: t15.2023.12.29 val PER: 0.4811
+2026-01-30 22:05:30,285: t15.2024.02.25 val PER: 0.3610
+2026-01-30 22:05:30,285: t15.2024.03.08 val PER: 0.5647
+2026-01-30 22:05:30,285: t15.2024.03.15 val PER: 0.4697
+2026-01-30 22:05:30,285: t15.2024.03.17 val PER: 0.4519
+2026-01-30 22:05:30,285: t15.2024.05.10 val PER: 0.4651
+2026-01-30 22:05:30,285: t15.2024.06.14 val PER: 0.4685
+2026-01-30 22:05:30,285: t15.2024.07.19 val PER: 0.6038
+2026-01-30 22:05:30,285: t15.2024.07.21 val PER: 0.4014
+2026-01-30 22:05:30,285: t15.2024.07.28 val PER: 0.4397
+2026-01-30 22:05:30,286: t15.2025.01.10 val PER: 0.7342
+2026-01-30 22:05:30,286: t15.2025.01.12 val PER: 0.5104
+2026-01-30 22:05:30,286: t15.2025.03.14 val PER: 0.6997
+2026-01-30 22:05:30,286: t15.2025.03.16 val PER: 0.5288
+2026-01-30 22:05:30,286: t15.2025.03.30 val PER: 0.7161
+2026-01-30 22:05:30,286: t15.2025.04.13 val PER: 0.5364
+2026-01-30 22:05:30,286: New best test PER 4.9946 --> 0.4376
+2026-01-30 22:05:30,286: Checkpointing model
+2026-01-30 22:05:30,466: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-30 22:06:06,521: Train batch 2200: loss: 42.92 time: 0.057
+2026-01-30 22:06:45,405: Train batch 2400: loss: 41.92 time: 0.042
+2026-01-30 22:07:34,431: Train batch 2600: loss: 28.15 time: 0.054
+2026-01-30 22:08:24,155: Train batch 2800: loss: 34.74 time: 0.065
+2026-01-30 22:09:10,448: Train batch 3000: loss: 37.65 time: 0.055
+2026-01-30 22:09:59,373: Train batch 3200: loss: 35.93 time: 0.039
+2026-01-30 22:10:43,673: Train batch 3400: loss: 33.23 time: 0.056
+2026-01-30 22:11:29,554: Train batch 3600: loss: 29.69 time: 0.055
+2026-01-30 22:12:10,561: Train batch 3800: loss: 35.16 time: 0.048
+2026-01-30 22:12:52,013: Train batch 4000: loss: 25.62 time: 0.049
+2026-01-30 22:12:52,014: Running test after training batch: 4000
+2026-01-30 22:14:11,087: Val batch 4000: PER (avg): 0.3744 CTC Loss (avg): 36.2534 time: 79.073
+2026-01-30 22:14:11,087: t15.2023.08.13 val PER: 0.3524
+2026-01-30 22:14:11,087: t15.2023.08.18 val PER: 0.3227
+2026-01-30 22:14:11,087: t15.2023.08.20 val PER: 0.3106
+2026-01-30 22:14:11,088: t15.2023.08.25 val PER: 0.2425
+2026-01-30 22:14:11,088: t15.2023.08.27 val PER: 0.3617
+2026-01-30 22:14:11,088: t15.2023.09.01 val PER: 0.2719
+2026-01-30 22:14:11,088: t15.2023.09.03 val PER: 0.3634
+2026-01-30 22:14:11,088: t15.2023.09.24 val PER: 0.2791
+2026-01-30 22:14:11,088: t15.2023.09.29 val PER: 0.3210
+2026-01-30 22:14:11,088: t15.2023.10.01 val PER: 0.3613
+2026-01-30 22:14:11,088: t15.2023.10.06 val PER: 0.2702
+2026-01-30 22:14:11,088: t15.2023.10.08 val PER: 0.3951
+2026-01-30 22:14:11,089: t15.2023.10.13 val PER: 0.3871
+2026-01-30 22:14:11,089: t15.2023.10.15 val PER: 0.3461
+2026-01-30 22:14:11,089: t15.2023.10.20 val PER: 0.3423
+2026-01-30 22:14:11,089: t15.2023.10.22 val PER: 0.3029
+2026-01-30 22:14:11,089: t15.2023.11.03 val PER: 0.3528
+2026-01-30 22:14:11,089: t15.2023.11.04 val PER: 0.1160
+2026-01-30 22:14:11,089: t15.2023.11.17 val PER: 0.2255
+2026-01-30 22:14:11,089: t15.2023.11.19 val PER: 0.1976
+2026-01-30 22:14:11,089: t15.2023.11.26 val PER: 0.3848
+2026-01-30 22:14:11,090: t15.2023.12.03 val PER: 0.3288
+2026-01-30 22:14:11,090: t15.2023.12.08 val PER: 0.3462
+2026-01-30 22:14:11,090: t15.2023.12.10 val PER: 0.2878
+2026-01-30 22:14:11,090: t15.2023.12.17 val PER: 0.4376
+2026-01-30 22:14:11,090: t15.2023.12.29 val PER: 0.4091
+2026-01-30 22:14:11,090: t15.2024.02.25 val PER: 0.3020
+2026-01-30 22:14:11,090: t15.2024.03.08 val PER: 0.4893
+2026-01-30 22:14:11,090: t15.2024.03.15 val PER: 0.4246
+2026-01-30 22:14:11,090: t15.2024.03.17 val PER: 0.3884
+2026-01-30 22:14:11,090: t15.2024.05.10 val PER: 0.3938
+2026-01-30 22:14:11,091: t15.2024.06.14 val PER: 0.3849
+2026-01-30 22:14:11,091: t15.2024.07.19 val PER: 0.5478
+2026-01-30 22:14:11,091: t15.2024.07.21 val PER: 0.3317
+2026-01-30 22:14:11,091: t15.2024.07.28 val PER: 0.3676
+2026-01-30 22:14:11,091: t15.2025.01.10 val PER: 0.6267
+2026-01-30 22:14:11,091: t15.2025.01.12 val PER: 0.4288
+2026-01-30 22:14:11,097: t15.2025.03.14 val PER: 0.6139
+2026-01-30 22:14:11,097: t15.2025.03.16 val PER: 0.4385
+2026-01-30 22:14:11,097: t15.2025.03.30 val PER: 0.6126
+2026-01-30 22:14:11,097: t15.2025.04.13 val PER: 0.4622
+2026-01-30 22:14:11,097: New best test PER 0.4376 --> 0.3744
+2026-01-30 22:14:11,097: Checkpointing model
+2026-01-30 22:14:11,313: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-30 22:15:05,592: Train batch 4200: loss: 27.02 time: 0.071
+2026-01-30 22:16:02,893: Train batch 4400: loss: 36.67 time: 0.064
+2026-01-30 22:16:59,064: Train batch 4600: loss: 25.01 time: 0.039
+2026-01-30 22:17:57,839: Train batch 4800: loss: 37.22 time: 0.069
+2026-01-30 22:18:53,603: Train batch 5000: loss: 36.81 time: 0.051
+2026-01-30 22:19:50,636: Train batch 5200: loss: 42.44 time: 0.058
+2026-01-30 22:20:48,966: Train batch 5400: loss: 27.83 time: 0.048
+2026-01-30 22:21:46,628: Train batch 5600: loss: 31.42 time: 0.060
+2026-01-30 22:22:46,372: Train batch 5800: loss: 29.60 time: 0.074
+2026-01-30 22:23:45,347: Train batch 6000: loss: 34.35 time: 0.055
+2026-01-30 22:23:45,347: Running test after training batch: 6000
+2026-01-30 22:25:50,694: Val batch 6000: PER (avg): 0.3537 CTC Loss (avg): 34.1189 time: 125.347
+2026-01-30 22:25:50,695: t15.2023.08.13 val PER: 0.3306
+2026-01-30 22:25:50,695: t15.2023.08.18 val PER: 0.2934
+2026-01-30 22:25:50,695: t15.2023.08.20 val PER: 0.3050
+2026-01-30 22:25:50,695: t15.2023.08.25 val PER: 0.2515
+2026-01-30 22:25:50,695: t15.2023.08.27 val PER: 0.3730
+2026-01-30 22:25:50,695: t15.2023.09.01 val PER: 0.2524
+2026-01-30 22:25:50,695: t15.2023.09.03 val PER: 0.3456
+2026-01-30 22:25:50,696: t15.2023.09.24 val PER: 0.2706
+2026-01-30 22:25:50,696: t15.2023.09.29 val PER: 0.2833
+2026-01-30 22:25:50,696: t15.2023.10.01 val PER: 0.3388
+2026-01-30 22:25:50,696: t15.2023.10.06 val PER: 0.2411
+2026-01-30 22:25:50,696: t15.2023.10.08 val PER: 0.3748
+2026-01-30 22:25:50,696: t15.2023.10.13 val PER: 0.3902
+2026-01-30 22:25:50,696: t15.2023.10.15 val PER: 0.3329
+2026-01-30 22:25:50,696: t15.2023.10.20 val PER: 0.3221
+2026-01-30 22:25:50,696: t15.2023.10.22 val PER: 0.2739
+2026-01-30 22:25:50,696: t15.2023.11.03 val PER: 0.3440
+2026-01-30 22:25:50,696: t15.2023.11.04 val PER: 0.1195
+2026-01-30 22:25:50,696: t15.2023.11.17 val PER: 0.2022
+2026-01-30 22:25:50,696: t15.2023.11.19 val PER: 0.1697
+2026-01-30 22:25:50,697: t15.2023.11.26 val PER: 0.3703
+2026-01-30 22:25:50,697: t15.2023.12.03 val PER: 0.3172
+2026-01-30 22:25:50,697: t15.2023.12.08 val PER: 0.3375
+2026-01-30 22:25:50,697: t15.2023.12.10 val PER: 0.2865
+2026-01-30 22:25:50,697: t15.2023.12.17 val PER: 0.3929
+2026-01-30 22:25:50,697: t15.2023.12.29 val PER: 0.3775
+2026-01-30 22:25:50,697: t15.2024.02.25 val PER: 0.2865
+2026-01-30 22:25:50,697: t15.2024.03.08 val PER: 0.4623
+2026-01-30 22:25:50,697: t15.2024.03.15 val PER: 0.3909
+2026-01-30 22:25:50,707: t15.2024.03.17 val PER: 0.3717
+2026-01-30 22:25:50,707: t15.2024.05.10 val PER: 0.3789
+2026-01-30 22:25:50,707: t15.2024.06.14 val PER: 0.3880
+2026-01-30 22:25:50,707: t15.2024.07.19 val PER: 0.5056
+2026-01-30 22:25:50,707: t15.2024.07.21 val PER: 0.3166
+2026-01-30 22:25:50,707: t15.2024.07.28 val PER: 0.3471
+2026-01-30 22:25:50,707: t15.2025.01.10 val PER: 0.5882
+2026-01-30 22:25:50,707: t15.2025.01.12 val PER: 0.4011
+2026-01-30 22:25:50,707: t15.2025.03.14 val PER: 0.5799
+2026-01-30 22:25:50,708: t15.2025.03.16 val PER: 0.4228
+2026-01-30 22:25:50,708: t15.2025.03.30 val PER: 0.5667
+2026-01-30 22:25:50,708: t15.2025.04.13 val PER: 0.4165
+2026-01-30 22:25:50,708: New best test PER 0.3744 --> 0.3537
+2026-01-30 22:25:50,708: Checkpointing model
+2026-01-30 22:25:51,022: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-30 22:26:53,666: Train batch 6200: loss: 34.20 time: 0.084
+2026-01-30 22:27:53,357: Train batch 6400: loss: 31.97 time: 0.048
+2026-01-30 22:28:48,674: Train batch 6600: loss: 43.45 time: 0.044
+2026-01-30 22:29:45,980: Train batch 6800: loss: 27.03 time: 0.068
+2026-01-30 22:30:45,302: Train batch 7000: loss: 28.60 time: 0.083
+2026-01-30 22:31:40,151: Train batch 7200: loss: 26.07 time: 0.089
+2026-01-30 22:32:38,800: Train batch 7400: loss: 31.47 time: 0.057
+2026-01-30 22:33:35,722: Train batch 7600: loss: 26.54 time: 0.057
+2026-01-30 22:34:32,450: Train batch 7800: loss: 29.20 time: 0.057
+2026-01-30 22:35:29,561: Train batch 8000: loss: 21.51 time: 0.126
+2026-01-30 22:35:29,562: Running test after training batch: 8000
+2026-01-30 22:37:26,143: Val batch 8000: PER (avg): 0.3366 CTC Loss (avg): 33.1846 time: 116.581
+2026-01-30 22:37:26,144: t15.2023.08.13 val PER: 0.3025
+2026-01-30 22:37:26,144: t15.2023.08.18 val PER: 0.2900
+2026-01-30 22:37:26,144: t15.2023.08.20 val PER: 0.2780
+2026-01-30 22:37:26,144: t15.2023.08.25 val PER: 0.2229
+2026-01-30 22:37:26,144: t15.2023.08.27 val PER: 0.3633
+2026-01-30 22:37:26,144: t15.2023.09.01 val PER: 0.2459
+2026-01-30 22:37:26,144: t15.2023.09.03 val PER: 0.3112
+2026-01-30 22:37:26,144: t15.2023.09.24 val PER: 0.2427
+2026-01-30 22:37:26,144: t15.2023.09.29 val PER: 0.2750
+2026-01-30 22:37:26,144: t15.2023.10.01 val PER: 0.3104
+2026-01-30 22:37:26,144: t15.2023.10.06 val PER: 0.2314
+2026-01-30 22:37:26,144: t15.2023.10.08 val PER: 0.3816
+2026-01-30 22:37:26,145: t15.2023.10.13 val PER: 0.3677
+2026-01-30 22:37:26,145: t15.2023.10.15 val PER: 0.3065
+2026-01-30 22:37:26,145: t15.2023.10.20 val PER: 0.3188
+2026-01-30 22:37:26,145: t15.2023.10.22 val PER: 0.2784
+2026-01-30 22:37:26,145: t15.2023.11.03 val PER: 0.3175
+2026-01-30 22:37:26,145: t15.2023.11.04 val PER: 0.1399
+2026-01-30 22:37:26,145: t15.2023.11.17 val PER: 0.1788
+2026-01-30 22:37:26,145: t15.2023.11.19 val PER: 0.1557
+2026-01-30 22:37:26,145: t15.2023.11.26 val PER: 0.3428
+2026-01-30 22:37:26,145: t15.2023.12.03 val PER: 0.3109
+2026-01-30 22:37:26,145: t15.2023.12.08 val PER: 0.3189
+2026-01-30 22:37:26,165: t15.2023.12.10 val PER: 0.2694
+2026-01-30 22:37:26,165: t15.2023.12.17 val PER: 0.3534
+2026-01-30 22:37:26,165: t15.2023.12.29 val PER: 0.3548
+2026-01-30 22:37:26,165: t15.2024.02.25 val PER: 0.2851
+2026-01-30 22:37:26,165: t15.2024.03.08 val PER: 0.4580
+2026-01-30 22:37:26,166: t15.2024.03.15 val PER: 0.3765
+2026-01-30 22:37:26,166: t15.2024.03.17 val PER: 0.3536
+2026-01-30 22:37:26,166: t15.2024.05.10 val PER: 0.3700
+2026-01-30 22:37:26,166: t15.2024.06.14 val PER: 0.3486
+2026-01-30 22:37:26,166: t15.2024.07.19 val PER: 0.4687
+2026-01-30 22:37:26,166: t15.2024.07.21 val PER: 0.2993
+2026-01-30 22:37:26,166: t15.2024.07.28 val PER: 0.3360
+2026-01-30 22:37:26,166: t15.2025.01.10 val PER: 0.5523
+2026-01-30 22:37:26,166: t15.2025.01.12 val PER: 0.4072
+2026-01-30 22:37:26,166: t15.2025.03.14 val PER: 0.5340
+2026-01-30 22:37:26,166: t15.2025.03.16 val PER: 0.4162
+2026-01-30 22:37:26,166: t15.2025.03.30 val PER: 0.5460
+2026-01-30 22:37:26,167: t15.2025.04.13 val PER: 0.4622
+2026-01-30 22:37:26,167: New best test PER 0.3537 --> 0.3366
+2026-01-30 22:37:26,167: Checkpointing model
+2026-01-30 22:37:26,572: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-30 22:38:32,398: Train batch 8200: loss: 32.70 time: 0.071
+2026-01-30 22:39:31,639: Train batch 8400: loss: 36.43 time: 0.055
+2026-01-30 22:40:31,042: Train batch 8600: loss: 32.39 time: 0.036
+2026-01-30 22:41:28,597: Train batch 8800: loss: 34.60 time: 0.088
+2026-01-30 22:42:28,914: Train batch 9000: loss: 27.85 time: 0.054
+2026-01-30 22:43:28,082: Train batch 9200: loss: 26.75 time: 0.055
+2026-01-30 22:44:22,872: Train batch 9400: loss: 31.33 time: 0.048
+2026-01-30 22:45:20,053: Train batch 9600: loss: 31.21 time: 0.043
+2026-01-30 22:46:16,434: Train batch 9800: loss: 27.95 time: 0.058
+2026-01-30 22:47:14,408: Train batch 10000: loss: 43.24 time: 0.043
+2026-01-30 22:47:14,409: Running test after training batch: 10000
+2026-01-30 22:48:56,641: Val batch 10000: PER (avg): 0.3522 CTC Loss (avg): 33.4818 time: 102.232
+2026-01-30 22:48:56,641: t15.2023.08.13 val PER: 0.3524
+2026-01-30 22:48:56,641: t15.2023.08.18 val PER: 0.3143
+2026-01-30 22:48:56,641: t15.2023.08.20 val PER: 0.2931
+2026-01-30 22:48:56,641: t15.2023.08.25 val PER: 0.2455
+2026-01-30 22:48:56,641: t15.2023.08.27 val PER: 0.3859
+2026-01-30 22:48:56,641: t15.2023.09.01 val PER: 0.2606
+2026-01-30 22:48:56,642: t15.2023.09.03 val PER: 0.3420
+2026-01-30 22:48:56,642: t15.2023.09.24 val PER: 0.2646
+2026-01-30 22:48:56,642: t15.2023.09.29 val PER: 0.2872
+2026-01-30 22:48:56,642: t15.2023.10.01 val PER: 0.3269
+2026-01-30 22:48:56,642: t15.2023.10.06 val PER: 0.2443
+2026-01-30 22:48:56,642: t15.2023.10.08 val PER: 0.3735
+2026-01-30 22:48:56,642: t15.2023.10.13 val PER: 0.3732
+2026-01-30 22:48:56,642: t15.2023.10.15 val PER: 0.3276
+2026-01-30 22:48:56,642: t15.2023.10.20 val PER: 0.3221
+2026-01-30 22:48:56,642: t15.2023.10.22 val PER: 0.3007
+2026-01-30 22:48:56,642: t15.2023.11.03 val PER: 0.3243
+2026-01-30 22:48:56,642: t15.2023.11.04 val PER: 0.1911
+2026-01-30 22:48:56,643: t15.2023.11.17 val PER: 0.2317
+2026-01-30 22:48:56,643: t15.2023.11.19 val PER: 0.1896
+2026-01-30 22:48:56,643: t15.2023.11.26 val PER: 0.3746
+2026-01-30 22:48:56,643: t15.2023.12.03 val PER: 0.3193
+2026-01-30 22:48:56,643: t15.2023.12.08 val PER: 0.3256
+2026-01-30 22:48:56,643: t15.2023.12.10 val PER: 0.2917
+2026-01-30 22:48:56,643: t15.2023.12.17 val PER: 0.4044
+2026-01-30 22:48:56,643: t15.2023.12.29 val PER: 0.3844
+2026-01-30 22:48:56,643: t15.2024.02.25 val PER: 0.3006
+2026-01-30 22:48:56,643: t15.2024.03.08 val PER: 0.4851
+2026-01-30 22:48:56,643: t15.2024.03.15 val PER: 0.4140
+2026-01-30 22:48:56,643: t15.2024.03.17 val PER: 0.3529
+2026-01-30 22:48:56,644: t15.2024.05.10 val PER: 0.3596
+2026-01-30 22:48:56,644: t15.2024.06.14 val PER: 0.3675
+2026-01-30 22:48:56,644: t15.2024.07.19 val PER: 0.4713
+2026-01-30 22:48:56,644: t15.2024.07.21 val PER: 0.3152
+2026-01-30 22:48:56,644: t15.2024.07.28 val PER: 0.3537
+2026-01-30 22:48:56,644: t15.2025.01.10 val PER: 0.5565
+2026-01-30 22:48:56,644: t15.2025.01.12 val PER: 0.4049
+2026-01-30 22:48:56,644: t15.2025.03.14 val PER: 0.5399
+2026-01-30 22:48:56,644: t15.2025.03.16 val PER: 0.4175
+2026-01-30 22:48:56,644: t15.2025.03.30 val PER: 0.5253
+2026-01-30 22:48:56,644: t15.2025.04.13 val PER: 0.4165
+2026-01-30 22:49:50,199: Train batch 10200: loss: 24.99 time: 0.042
+2026-01-30 22:50:50,737: Train batch 10400: loss: 25.60 time: 0.095
+2026-01-30 22:51:54,572: Train batch 10600: loss: 32.55 time: 0.047
+2026-01-30 22:52:54,150: Train batch 10800: loss: 31.18 time: 0.049
+2026-01-30 22:53:53,656: Train batch 11000: loss: 33.21 time: 0.050
+2026-01-30 22:54:53,404: Train batch 11200: loss: 40.50 time: 0.068
+2026-01-30 22:55:48,126: Train batch 11400: loss: 24.18 time: 0.065
+2026-01-30 22:56:45,107: Train batch 11600: loss: 32.02 time: 0.049
+2026-01-30 22:57:43,466: Train batch 11800: loss: 28.01 time: 0.058
+2026-01-30 22:58:42,046: Train batch 12000: loss: 26.54 time: 0.074
+2026-01-30 22:58:42,046: Running test after training batch: 12000
+2026-01-30 23:00:07,767: Val batch 12000: PER (avg): 0.3310 CTC Loss (avg): 31.3587 time: 85.720
+2026-01-30 23:00:07,768: t15.2023.08.13 val PER: 0.3399
+2026-01-30 23:00:07,768: t15.2023.08.18 val PER: 0.2976
+2026-01-30 23:00:07,768: t15.2023.08.20 val PER: 0.2788
+2026-01-30 23:00:07,768: t15.2023.08.25 val PER: 0.2259
+2026-01-30 23:00:07,768: t15.2023.08.27 val PER: 0.3633
+2026-01-30 23:00:07,768: t15.2023.09.01 val PER: 0.2297
+2026-01-30 23:00:07,769: t15.2023.09.03 val PER: 0.3242
+2026-01-30 23:00:07,769: t15.2023.09.24 val PER: 0.2403
+2026-01-30 23:00:07,769: t15.2023.09.29 val PER: 0.2693
+2026-01-30 23:00:07,769: t15.2023.10.01 val PER: 0.3025
+2026-01-30 23:00:07,769: t15.2023.10.06 val PER: 0.2260
+2026-01-30 23:00:07,769: t15.2023.10.08 val PER: 0.3586
+2026-01-30 23:00:07,777: t15.2023.10.13 val PER: 0.3429
+2026-01-30 23:00:07,778: t15.2023.10.15 val PER: 0.3191
+2026-01-30 23:00:07,778: t15.2023.10.20 val PER: 0.2919
+2026-01-30 23:00:07,778: t15.2023.10.22 val PER: 0.2661
+2026-01-30 23:00:07,778: t15.2023.11.03 val PER: 0.3087
+2026-01-30 23:00:07,778: t15.2023.11.04 val PER: 0.1433
+2026-01-30 23:00:07,778: t15.2023.11.17 val PER: 0.1742
+2026-01-30 23:00:07,778: t15.2023.11.19 val PER: 0.1836
+2026-01-30 23:00:07,778: t15.2023.11.26 val PER: 0.3551
+2026-01-30 23:00:07,778: t15.2023.12.03 val PER: 0.2931
+2026-01-30 23:00:07,778: t15.2023.12.08 val PER: 0.2996
+2026-01-30 23:00:07,778: t15.2023.12.10 val PER: 0.2668
+2026-01-30 23:00:07,778: t15.2023.12.17 val PER: 0.3659
+2026-01-30 23:00:07,779: t15.2023.12.29 val PER: 0.3480
+2026-01-30 23:00:07,779: t15.2024.02.25 val PER: 0.2739
+2026-01-30 23:00:07,779: t15.2024.03.08 val PER: 0.4367
+2026-01-30 23:00:07,779: t15.2024.03.15 val PER: 0.3909
+2026-01-30 23:00:07,779: t15.2024.03.17 val PER: 0.3438
+2026-01-30 23:00:07,779: t15.2024.05.10 val PER: 0.3358
+2026-01-30 23:00:07,779: t15.2024.06.14 val PER: 0.3691
+2026-01-30 23:00:07,779: t15.2024.07.19 val PER: 0.4608
+2026-01-30 23:00:07,779: t15.2024.07.21 val PER: 0.3041
+2026-01-30 23:00:07,779: t15.2024.07.28 val PER: 0.3463
+2026-01-30 23:00:07,779: t15.2025.01.10 val PER: 0.5193
+2026-01-30 23:00:07,779: t15.2025.01.12 val PER: 0.3749
+2026-01-30 23:00:07,779: t15.2025.03.14 val PER: 0.5133
+2026-01-30 23:00:07,780: t15.2025.03.16 val PER: 0.4215
+2026-01-30 23:00:07,780: t15.2025.03.30 val PER: 0.4943
+2026-01-30 23:00:07,780: t15.2025.04.13 val PER: 0.4180
+2026-01-30 23:00:07,780: New best test PER 0.3366 --> 0.3310
+2026-01-30 23:00:07,780: Checkpointing model
+2026-01-30 23:00:08,030: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-30 23:01:05,890: Train batch 12200: loss: 31.40 time: 0.073
+2026-01-30 23:02:04,455: Train batch 12400: loss: 21.10 time: 0.075
+2026-01-30 23:03:09,321: Train batch 12600: loss: 34.86 time: 0.061
+2026-01-30 23:04:12,307: Train batch 12800: loss: 25.98 time: 0.048
+2026-01-30 23:05:12,067: Train batch 13000: loss: 33.22 time: 0.099
+2026-01-30 23:06:10,236: Train batch 13200: loss: 32.05 time: 0.057
+2026-01-30 23:07:07,866: Train batch 13400: loss: 28.56 time: 0.072
+2026-01-30 23:08:03,950: Train batch 13600: loss: 29.67 time: 0.096
+2026-01-30 23:09:02,763: Train batch 13800: loss: 20.80 time: 0.062
+2026-01-30 23:10:01,337: Train batch 14000: loss: 27.64 time: 0.067
+2026-01-30 23:10:01,342: Running test after training batch: 14000
+2026-01-30 23:11:29,516: Val batch 14000: PER (avg): 0.3187 CTC Loss (avg): 30.6591 time: 88.174
+2026-01-30 23:11:29,517: t15.2023.08.13 val PER: 0.2994
+2026-01-30 23:11:29,517: t15.2023.08.18 val PER: 0.2758
+2026-01-30 23:11:29,517: t15.2023.08.20 val PER: 0.2581
+2026-01-30 23:11:29,517: t15.2023.08.25 val PER: 0.2123
+2026-01-30 23:11:29,517: t15.2023.08.27 val PER: 0.3473
+2026-01-30 23:11:29,517: t15.2023.09.01 val PER: 0.2208
+2026-01-30 23:11:29,517: t15.2023.09.03 val PER: 0.3029
+2026-01-30 23:11:29,517: t15.2023.09.24 val PER: 0.2561
+2026-01-30 23:11:29,517: t15.2023.09.29 val PER: 0.2668
+2026-01-30 23:11:29,517: t15.2023.10.01 val PER: 0.2952
+2026-01-30 23:11:29,517: t15.2023.10.06 val PER: 0.2239
+2026-01-30 23:11:29,518: t15.2023.10.08 val PER: 0.3843
+2026-01-30 23:11:29,518: t15.2023.10.13 val PER: 0.3413
+2026-01-30 23:11:29,518: t15.2023.10.15 val PER: 0.3118
+2026-01-30 23:11:29,518: t15.2023.10.20 val PER: 0.3054
+2026-01-30 23:11:29,518: t15.2023.10.22 val PER: 0.2684
+2026-01-30 23:11:29,518: t15.2023.11.03 val PER: 0.3121
+2026-01-30 23:11:29,518: t15.2023.11.04 val PER: 0.1160
+2026-01-30 23:11:29,518: t15.2023.11.17 val PER: 0.1757
+2026-01-30 23:11:29,518: t15.2023.11.19 val PER: 0.1457
+2026-01-30 23:11:29,518: t15.2023.11.26 val PER: 0.3478
+2026-01-30 23:11:29,518: t15.2023.12.03 val PER: 0.2626
+2026-01-30 23:11:29,518: t15.2023.12.08 val PER: 0.2903
+2026-01-30 23:11:29,519: t15.2023.12.10 val PER: 0.2589
+2026-01-30 23:11:29,519: t15.2023.12.17 val PER: 0.3597
+2026-01-30 23:11:29,519: t15.2023.12.29 val PER: 0.3342
+2026-01-30 23:11:29,519: t15.2024.02.25 val PER: 0.2556
+2026-01-30 23:11:29,519: t15.2024.03.08 val PER: 0.4196
+2026-01-30 23:11:29,519: t15.2024.03.15 val PER: 0.3577
+2026-01-30 23:11:29,519: t15.2024.03.17 val PER: 0.3194
+2026-01-30 23:11:29,519: t15.2024.05.10 val PER: 0.3150
+2026-01-30 23:11:29,519: t15.2024.06.14 val PER: 0.3486
+2026-01-30 23:11:29,519: t15.2024.07.19 val PER: 0.4285
+2026-01-30 23:11:29,519: t15.2024.07.21 val PER: 0.3000
+2026-01-30 23:11:29,519: t15.2024.07.28 val PER: 0.3382
+2026-01-30 23:11:29,520: t15.2025.01.10 val PER: 0.5041
+2026-01-30 23:11:29,520: t15.2025.01.12 val PER: 0.3818
+2026-01-30 23:11:29,520: t15.2025.03.14 val PER: 0.4793
+2026-01-30 23:11:29,520: t15.2025.03.16 val PER: 0.3914
+2026-01-30 23:11:29,520: t15.2025.03.30 val PER: 0.4874
+2026-01-30 23:11:29,520: t15.2025.04.13 val PER: 0.4023
+2026-01-30 23:11:29,520: New best test PER 0.3310 --> 0.3187
+2026-01-30 23:11:29,520: Checkpointing model
+2026-01-30 23:11:29,721: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-30 23:12:25,294: Train batch 14200: loss: 20.10 time: 0.050
+2026-01-30 23:13:23,096: Train batch 14400: loss: 18.17 time: 0.115
+2026-01-30 23:14:32,481: Train batch 14600: loss: 23.56 time: 0.075
+2026-01-30 23:15:35,647: Train batch 14800: loss: 24.82 time: 0.039
+2026-01-30 23:16:32,409: Train batch 15000: loss: 24.23 time: 0.057
+2026-01-30 23:17:30,646: Train batch 15200: loss: 27.22 time: 0.044
+2026-01-30 23:18:28,467: Train batch 15400: loss: 21.14 time: 0.052
+2026-01-30 23:19:24,812: Train batch 15600: loss: 31.43 time: 0.042
+2026-01-30 23:20:19,713: Train batch 15800: loss: 24.87 time: 0.042
+2026-01-30 23:21:18,911: Train batch 16000: loss: 33.75 time: 0.044
+2026-01-30 23:21:18,912: Running test after training batch: 16000
+2026-01-30 23:22:45,733: Val batch 16000: PER (avg): 0.3127 CTC Loss (avg): 30.3879 time: 86.821
+2026-01-30 23:22:45,733: t15.2023.08.13 val PER: 0.2879
+2026-01-30 23:22:45,733: t15.2023.08.18 val PER: 0.2657
+2026-01-30 23:22:45,733: t15.2023.08.20 val PER: 0.2431
+2026-01-30 23:22:45,733: t15.2023.08.25 val PER: 0.2093
+2026-01-30 23:22:45,737: t15.2023.08.27 val PER: 0.3424
+2026-01-30 23:22:45,738: t15.2023.09.01 val PER: 0.2110
+2026-01-30 23:22:45,738: t15.2023.09.03 val PER: 0.3064
+2026-01-30 23:22:45,738: t15.2023.09.24 val PER: 0.2439
+2026-01-30 23:22:45,738: t15.2023.09.29 val PER: 0.2553
+2026-01-30 23:22:45,738: t15.2023.10.01 val PER: 0.2840
+2026-01-30 23:22:45,738: t15.2023.10.06 val PER: 0.2099
+2026-01-30 23:22:45,738: t15.2023.10.08 val PER: 0.3667
+2026-01-30 23:22:45,738: t15.2023.10.13 val PER: 0.3445
+2026-01-30 23:22:45,738: t15.2023.10.15 val PER: 0.3032
+2026-01-30 23:22:45,738: t15.2023.10.20 val PER: 0.3020
+2026-01-30 23:22:45,738: t15.2023.10.22 val PER: 0.2617
+2026-01-30 23:22:45,738: t15.2023.11.03 val PER: 0.3073
+2026-01-30 23:22:45,739: t15.2023.11.04 val PER: 0.1229
+2026-01-30 23:22:45,739: t15.2023.11.17 val PER: 0.1617
+2026-01-30 23:22:45,739: t15.2023.11.19 val PER: 0.1677
+2026-01-30 23:22:45,739: t15.2023.11.26 val PER: 0.3275
+2026-01-30 23:22:45,739: t15.2023.12.03 val PER: 0.2700
+2026-01-30 23:22:45,739: t15.2023.12.08 val PER: 0.2876
+2026-01-30 23:22:45,739: t15.2023.12.10 val PER: 0.2444
+2026-01-30 23:22:45,739: t15.2023.12.17 val PER: 0.3576
+2026-01-30 23:22:45,739: t15.2023.12.29 val PER: 0.3137
+2026-01-30 23:22:45,739: t15.2024.02.25 val PER: 0.2753
+2026-01-30 23:22:45,739: t15.2024.03.08 val PER: 0.3898
+2026-01-30 23:22:45,739: t15.2024.03.15 val PER: 0.3502
+2026-01-30 23:22:45,739: t15.2024.03.17 val PER: 0.3159
+2026-01-30 23:22:45,740: t15.2024.05.10 val PER: 0.3254
+2026-01-30 23:22:45,740: t15.2024.06.14 val PER: 0.3644
+2026-01-30 23:22:45,740: t15.2024.07.19 val PER: 0.4403
+2026-01-30 23:22:45,740: t15.2024.07.21 val PER: 0.2793
+2026-01-30 23:22:45,740: t15.2024.07.28 val PER: 0.3228
+2026-01-30 23:22:45,740: t15.2025.01.10 val PER: 0.5207
+2026-01-30 23:22:45,740: t15.2025.01.12 val PER: 0.3749
+2026-01-30 23:22:45,740: t15.2025.03.14 val PER: 0.4689
+2026-01-30 23:22:45,740: t15.2025.03.16 val PER: 0.3940
+2026-01-30 23:22:45,740: t15.2025.03.30 val PER: 0.5011
+2026-01-30 23:22:45,740: t15.2025.04.13 val PER: 0.3994
+2026-01-30 23:22:45,740: New best test PER 0.3187 --> 0.3127
+2026-01-30 23:22:45,740: Checkpointing model
+2026-01-30 23:22:45,966: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-30 23:23:40,301: Train batch 16200: loss: 19.81 time: 0.050
+2026-01-30 23:24:35,362: Train batch 16400: loss: 24.67 time: 0.056
+2026-01-30 23:25:26,231: Train batch 16600: loss: 19.34 time: 0.086
+2026-01-30 23:26:13,747: Train batch 16800: loss: 23.22 time: 0.067
+2026-01-30 23:26:58,378: Train batch 17000: loss: 20.19 time: 0.042
+2026-01-30 23:27:45,116: Train batch 17200: loss: 31.91 time: 0.063
+2026-01-30 23:28:37,495: Train batch 17400: loss: 20.10 time: 0.068
+2026-01-30 23:29:33,817: Train batch 17600: loss: 31.72 time: 0.055
+2026-01-30 23:30:25,474: Train batch 17800: loss: 26.92 time: 0.083
+2026-01-30 23:31:23,439: Train batch 18000: loss: 28.20 time: 0.067
+2026-01-30 23:31:23,440: Running test after training batch: 18000
+2026-01-30 23:32:43,426: Val batch 18000: PER (avg): 0.3015 CTC Loss (avg): 29.2830 time: 79.986
+2026-01-30 23:32:43,427: t15.2023.08.13 val PER: 0.2921
+2026-01-30 23:32:43,427: t15.2023.08.18 val PER: 0.2523
+2026-01-30 23:32:43,427: t15.2023.08.20 val PER: 0.2621
+2026-01-30 23:32:43,427: t15.2023.08.25 val PER: 0.2003
+2026-01-30 23:32:43,427: t15.2023.08.27 val PER: 0.3071
+2026-01-30 23:32:43,427: t15.2023.09.01 val PER: 0.1972
+2026-01-30 23:32:43,428: t15.2023.09.03 val PER: 0.2945
+2026-01-30 23:32:43,428: t15.2023.09.24 val PER: 0.2318
+2026-01-30 23:32:43,428: t15.2023.09.29 val PER: 0.2265
+2026-01-30 23:32:43,428: t15.2023.10.01 val PER: 0.2715
+2026-01-30 23:32:43,428: t15.2023.10.06 val PER: 0.1927
+2026-01-30 23:32:43,428: t15.2023.10.08 val PER: 0.3681
+2026-01-30 23:32:43,428: t15.2023.10.13 val PER: 0.3320
+2026-01-30 23:32:43,428: t15.2023.10.15 val PER: 0.2821
+2026-01-30 23:32:43,428: t15.2023.10.20 val PER: 0.2987
+2026-01-30 23:32:43,428: t15.2023.10.22 val PER: 0.2416
+2026-01-30 23:32:43,428: t15.2023.11.03 val PER: 0.3094
+2026-01-30 23:32:43,433: t15.2023.11.04 val PER: 0.0990
+2026-01-30 23:32:43,434: t15.2023.11.17 val PER: 0.1571
+2026-01-30 23:32:43,434: t15.2023.11.19 val PER: 0.1537
+2026-01-30 23:32:43,434: t15.2023.11.26 val PER: 0.3036
+2026-01-30 23:32:43,434: t15.2023.12.03 val PER: 0.2668
+2026-01-30 23:32:43,434: t15.2023.12.08 val PER: 0.2730
+2026-01-30 23:32:43,434: t15.2023.12.10 val PER: 0.2497
+2026-01-30 23:32:43,434: t15.2023.12.17 val PER: 0.3399
+2026-01-30 23:32:43,434: t15.2023.12.29 val PER: 0.3089
+2026-01-30 23:32:43,434: t15.2024.02.25 val PER: 0.2388
+2026-01-30 23:32:43,434: t15.2024.03.08 val PER: 0.4068
+2026-01-30 23:32:43,434: t15.2024.03.15 val PER: 0.3415
+2026-01-30 23:32:43,434: t15.2024.03.17 val PER: 0.3054
+2026-01-30 23:32:43,435: t15.2024.05.10 val PER: 0.3165
+2026-01-30 23:32:43,435: t15.2024.06.14 val PER: 0.3360
+2026-01-30 23:32:43,435: t15.2024.07.19 val PER: 0.4239
+2026-01-30 23:32:43,435: t15.2024.07.21 val PER: 0.2800
+2026-01-30 23:32:43,435: t15.2024.07.28 val PER: 0.3154
+2026-01-30 23:32:43,435: t15.2025.01.10 val PER: 0.4931
+2026-01-30 23:32:43,435: t15.2025.01.12 val PER: 0.3587
+2026-01-30 23:32:43,435: t15.2025.03.14 val PER: 0.4660
+2026-01-30 23:32:43,435: t15.2025.03.16 val PER: 0.3848
+2026-01-30 23:32:43,435: t15.2025.03.30 val PER: 0.4851
+2026-01-30 23:32:43,435: t15.2025.04.13 val PER: 0.3866
+2026-01-30 23:32:43,435: New best test PER 0.3127 --> 0.3015
+2026-01-30 23:32:43,435: Checkpointing model
+2026-01-30 23:32:43,744: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-30 23:33:35,258: Train batch 18200: loss: 29.54 time: 0.059
+2026-01-30 23:34:31,950: Train batch 18400: loss: 20.60 time: 0.071
+2026-01-30 23:35:33,818: Train batch 18600: loss: 31.50 time: 0.063
+2026-01-30 23:36:33,110: Train batch 18800: loss: 21.05 time: 0.063
+2026-01-30 23:37:27,633: Train batch 19000: loss: 27.51 time: 0.106
+2026-01-30 23:38:25,384: Train batch 19200: loss: 18.59 time: 0.059
+2026-01-30 23:39:43,330: Train batch 19400: loss: 21.99 time: 0.204
+2026-01-30 23:40:46,404: Train batch 19600: loss: 21.25 time: 0.095
+2026-01-30 23:41:52,321: Train batch 19800: loss: 15.56 time: 0.120
+2026-01-30 23:42:50,307: Train batch 20000: loss: 27.45 time: 0.100
+2026-01-30 23:42:50,310: Running test after training batch: 20000
+2026-01-30 23:44:44,823: Val batch 20000: PER (avg): 0.3089 CTC Loss (avg): 30.0987 time: 114.513
+2026-01-30 23:44:44,824: t15.2023.08.13 val PER: 0.2890
+2026-01-30 23:44:44,824: t15.2023.08.18 val PER: 0.2548
+2026-01-30 23:44:44,824: t15.2023.08.20 val PER: 0.2708
+2026-01-30 23:44:44,824: t15.2023.08.25 val PER: 0.2048
+2026-01-30 23:44:44,824: t15.2023.08.27 val PER: 0.3328
+2026-01-30 23:44:44,824: t15.2023.09.01 val PER: 0.2054
+2026-01-30 23:44:44,824: t15.2023.09.03 val PER: 0.3159
+2026-01-30 23:44:44,824: t15.2023.09.24 val PER: 0.2282
+2026-01-30 23:44:44,824: t15.2023.09.29 val PER: 0.2329
+2026-01-30 23:44:44,824: t15.2023.10.01 val PER: 0.2906
+2026-01-30 23:44:44,825: t15.2023.10.06 val PER: 0.1959
+2026-01-30 23:44:44,825: t15.2023.10.08 val PER: 0.3505
+2026-01-30 23:44:44,825: t15.2023.10.13 val PER: 0.3289
+2026-01-30 23:44:44,825: t15.2023.10.15 val PER: 0.2848
+2026-01-30 23:44:44,825: t15.2023.10.20 val PER: 0.2785
+2026-01-30 23:44:44,825: t15.2023.10.22 val PER: 0.2339
+2026-01-30 23:44:44,825: t15.2023.11.03 val PER: 0.2951
+2026-01-30 23:44:44,825: t15.2023.11.04 val PER: 0.1229
+2026-01-30 23:44:44,825: t15.2023.11.17 val PER: 0.1555
+2026-01-30 23:44:44,835: t15.2023.11.19 val PER: 0.1517
+2026-01-30 23:44:44,835: t15.2023.11.26 val PER: 0.3254
+2026-01-30 23:44:44,835: t15.2023.12.03 val PER: 0.2752
+2026-01-30 23:44:44,835: t15.2023.12.08 val PER: 0.3016
+2026-01-30 23:44:44,835: t15.2023.12.10 val PER: 0.2326
+2026-01-30 23:44:44,835: t15.2023.12.17 val PER: 0.3628
+2026-01-30 23:44:44,835: t15.2023.12.29 val PER: 0.3391
+2026-01-30 23:44:44,835: t15.2024.02.25 val PER: 0.2542
+2026-01-30 23:44:44,835: t15.2024.03.08 val PER: 0.3826
+2026-01-30 23:44:44,835: t15.2024.03.15 val PER: 0.3502
+2026-01-30 23:44:44,836: t15.2024.03.17 val PER: 0.3138
+2026-01-30 23:44:44,836: t15.2024.05.10 val PER: 0.3358
+2026-01-30 23:44:44,836: t15.2024.06.14 val PER: 0.3549
+2026-01-30 23:44:44,836: t15.2024.07.19 val PER: 0.4450
+2026-01-30 23:44:44,836: t15.2024.07.21 val PER: 0.2855
+2026-01-30 23:44:44,836: t15.2024.07.28 val PER: 0.3228
+2026-01-30 23:44:44,836: t15.2025.01.10 val PER: 0.4835
+2026-01-30 23:44:44,836: t15.2025.01.12 val PER: 0.3834
+2026-01-30 23:44:44,836: t15.2025.03.14 val PER: 0.4778
+2026-01-30 23:44:44,836: t15.2025.03.16 val PER: 0.3665
+2026-01-30 23:44:44,836: t15.2025.03.30 val PER: 0.4885
+2026-01-30 23:44:44,837: t15.2025.04.13 val PER: 0.3837
+2026-01-30 23:45:48,050: Train batch 20200: loss: 21.81 time: 0.042
+2026-01-30 23:46:42,462: Train batch 20400: loss: 20.39 time: 0.120
+2026-01-30 23:47:37,711: Train batch 20600: loss: 26.81 time: 0.107
+2026-01-30 23:48:33,872: Train batch 20800: loss: 28.23 time: 0.160
+2026-01-30 23:49:37,895: Train batch 21000: loss: 16.09 time: 0.126
+2026-01-30 23:50:37,282: Train batch 21200: loss: 20.87 time: 0.125
+2026-01-30 23:51:46,454: Train batch 21400: loss: 23.03 time: 0.130
+2026-01-30 23:52:54,618: Train batch 21600: loss: 25.28 time: 0.089
+2026-01-30 23:54:05,203: Train batch 21800: loss: 21.25 time: 0.095
+2026-01-30 23:55:06,675: Train batch 22000: loss: 31.70 time: 0.109
+2026-01-30 23:55:06,675: Running test after training batch: 22000
+2026-01-30 23:56:59,818: Val batch 22000: PER (avg): 0.3092 CTC Loss (avg): 30.1966 time: 113.143
+2026-01-30 23:56:59,819: t15.2023.08.13 val PER: 0.3004
+2026-01-30 23:56:59,819: t15.2023.08.18 val PER: 0.2733
+2026-01-30 23:56:59,819: t15.2023.08.20 val PER: 0.2375
+2026-01-30 23:56:59,819: t15.2023.08.25 val PER: 0.2078
+2026-01-30 23:56:59,819: t15.2023.08.27 val PER: 0.3006
+2026-01-30 23:56:59,819: t15.2023.09.01 val PER: 0.2070
+2026-01-30 23:56:59,819: t15.2023.09.03 val PER: 0.2850
+2026-01-30 23:56:59,820: t15.2023.09.24 val PER: 0.2403
+2026-01-30 23:56:59,820: t15.2023.09.29 val PER: 0.2342
+2026-01-30 23:56:59,820: t15.2023.10.01 val PER: 0.2827
+2026-01-30 23:56:59,820: t15.2023.10.06 val PER: 0.2067
+2026-01-30 23:56:59,820: t15.2023.10.08 val PER: 0.3613
+2026-01-30 23:56:59,820: t15.2023.10.13 val PER: 0.3266
+2026-01-30 23:56:59,820: t15.2023.10.15 val PER: 0.2881
+2026-01-30 23:56:59,820: t15.2023.10.20 val PER: 0.2987
+2026-01-30 23:56:59,820: t15.2023.10.22 val PER: 0.2506
+2026-01-30 23:56:59,821: t15.2023.11.03 val PER: 0.2992
+2026-01-30 23:56:59,821: t15.2023.11.04 val PER: 0.1399
+2026-01-30 23:56:59,821: t15.2023.11.17 val PER: 0.1680
+2026-01-30 23:56:59,821: t15.2023.11.19 val PER: 0.1457
+2026-01-30 23:56:59,821: t15.2023.11.26 val PER: 0.3399
+2026-01-30 23:56:59,821: t15.2023.12.03 val PER: 0.2595
+2026-01-30 23:56:59,821: t15.2023.12.08 val PER: 0.2783
+2026-01-30 23:56:59,821: t15.2023.12.10 val PER: 0.2352
+2026-01-30 23:56:59,823: t15.2023.12.17 val PER: 0.3545
+2026-01-30 23:56:59,823: t15.2023.12.29 val PER: 0.3212
+2026-01-30 23:56:59,823: t15.2024.02.25 val PER: 0.2781
+2026-01-30 23:56:59,823: t15.2024.03.08 val PER: 0.4083
+2026-01-30 23:56:59,823: t15.2024.03.15 val PER: 0.3577
+2026-01-30 23:56:59,823: t15.2024.03.17 val PER: 0.3215
+2026-01-30 23:56:59,823: t15.2024.05.10 val PER: 0.3477
+2026-01-30 23:56:59,823: t15.2024.06.14 val PER: 0.3754
+2026-01-30 23:56:59,823: t15.2024.07.19 val PER: 0.4423
+2026-01-30 23:56:59,823: t15.2024.07.21 val PER: 0.2952
+2026-01-30 23:56:59,823: t15.2024.07.28 val PER: 0.3265
+2026-01-30 23:56:59,824: t15.2025.01.10 val PER: 0.4821
+2026-01-30 23:56:59,824: t15.2025.01.12 val PER: 0.3610
+2026-01-30 23:56:59,824: t15.2025.03.14 val PER: 0.4704
+2026-01-30 23:56:59,824: t15.2025.03.16 val PER: 0.3770
+2026-01-30 23:56:59,824: t15.2025.03.30 val PER: 0.4724
+2026-01-30 23:56:59,824: t15.2025.04.13 val PER: 0.4094
+2026-01-30 23:58:04,439: Train batch 22200: loss: 13.02 time: 0.123
+2026-01-30 23:59:02,892: Train batch 22400: loss: 21.27 time: 0.100
+2026-01-31 00:00:02,092: Train batch 22600: loss: 20.26 time: 0.102
+2026-01-31 00:00:57,963: Train batch 22800: loss: 17.89 time: 0.112
+2026-01-31 00:01:49,600: Train batch 23000: loss: 24.11 time: 0.102
+2026-01-31 00:02:41,785: Train batch 23200: loss: 18.82 time: 0.129
+2026-01-31 00:03:39,579: Train batch 23400: loss: 22.43 time: 0.119
+2026-01-31 00:04:36,447: Train batch 23600: loss: 24.68 time: 0.095
+2026-01-31 00:05:33,442: Train batch 23800: loss: 35.12 time: 0.092
+2026-01-31 00:06:33,346: Train batch 24000: loss: 19.05 time: 0.106
+2026-01-31 00:06:33,377: Running test after training batch: 24000
+2026-01-31 00:08:26,529: Val batch 24000: PER (avg): 0.2976 CTC Loss (avg): 28.7910 time: 113.152
+2026-01-31 00:08:26,530: t15.2023.08.13 val PER: 0.2703
+2026-01-31 00:08:26,530: t15.2023.08.18 val PER: 0.2414
+2026-01-31 00:08:26,530: t15.2023.08.20 val PER: 0.2526
+2026-01-31 00:08:26,530: t15.2023.08.25 val PER: 0.2123
+2026-01-31 00:08:26,530: t15.2023.08.27 val PER: 0.2990
+2026-01-31 00:08:26,530: t15.2023.09.01 val PER: 0.2094
+2026-01-31 00:08:26,530: t15.2023.09.03 val PER: 0.2779
+2026-01-31 00:08:26,530: t15.2023.09.24 val PER: 0.2112
+2026-01-31 00:08:26,530: t15.2023.09.29 val PER: 0.2336
+2026-01-31 00:08:26,530: t15.2023.10.01 val PER: 0.2801
+2026-01-31 00:08:26,530: t15.2023.10.06 val PER: 0.1841
+2026-01-31 00:08:26,531: t15.2023.10.08 val PER: 0.3234
+2026-01-31 00:08:26,531: t15.2023.10.13 val PER: 0.3220
+2026-01-31 00:08:26,531: t15.2023.10.15 val PER: 0.2854
+2026-01-31 00:08:26,531: t15.2023.10.20 val PER: 0.2584
+2026-01-31 00:08:26,531: t15.2023.10.22 val PER: 0.2294
+2026-01-31 00:08:26,531: t15.2023.11.03 val PER: 0.2856
+2026-01-31 00:08:26,531: t15.2023.11.04 val PER: 0.1092
+2026-01-31 00:08:26,531: t15.2023.11.17 val PER: 0.1680
+2026-01-31 00:08:26,531: t15.2023.11.19 val PER: 0.1277
+2026-01-31 00:08:26,531: t15.2023.11.26 val PER: 0.3029
+2026-01-31 00:08:26,531: t15.2023.12.03 val PER: 0.2584
+2026-01-31 00:08:26,531: t15.2023.12.08 val PER: 0.2703
+2026-01-31 00:08:26,532: t15.2023.12.10 val PER: 0.2129
+2026-01-31 00:08:26,532: t15.2023.12.17 val PER: 0.3378
+2026-01-31 00:08:26,532: t15.2023.12.29 val PER: 0.3137
+2026-01-31 00:08:26,532: t15.2024.02.25 val PER: 0.2556
+2026-01-31 00:08:26,532: t15.2024.03.08 val PER: 0.3883
+2026-01-31 00:08:26,532: t15.2024.03.15 val PER: 0.3452
+2026-01-31 00:08:26,532: t15.2024.03.17 val PER: 0.3124
+2026-01-31 00:08:26,532: t15.2024.05.10 val PER: 0.3165
+2026-01-31 00:08:26,532: t15.2024.06.14 val PER: 0.3628
+2026-01-31 00:08:26,532: t15.2024.07.19 val PER: 0.4377
+2026-01-31 00:08:26,532: t15.2024.07.21 val PER: 0.2883
+2026-01-31 00:08:26,532: t15.2024.07.28 val PER: 0.3096
+2026-01-31 00:08:26,533: t15.2025.01.10 val PER: 0.4807
+2026-01-31 00:08:26,533: t15.2025.01.12 val PER: 0.3649
+2026-01-31 00:08:26,533: t15.2025.03.14 val PER: 0.4453
+2026-01-31 00:08:26,533: t15.2025.03.16 val PER: 0.3521
+2026-01-31 00:08:26,533: t15.2025.03.30 val PER: 0.4736
+2026-01-31 00:08:26,533: t15.2025.04.13 val PER: 0.4051
+2026-01-31 00:08:26,533: New best test PER 0.3015 --> 0.2976
+2026-01-31 00:08:26,533: Checkpointing model
+2026-01-31 00:08:26,698: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-31 00:09:08,918: Train batch 24200: loss: 25.56 time: 0.082
+2026-01-31 00:09:55,179: Train batch 24400: loss: 27.03 time: 0.051
+2026-01-31 00:10:40,619: Train batch 24600: loss: 32.26 time: 0.054
+2026-01-31 00:11:24,809: Train batch 24800: loss: 20.06 time: 0.051
+2026-01-31 00:12:09,053: Train batch 25000: loss: 27.43 time: 0.060
+2026-01-31 00:12:51,596: Train batch 25200: loss: 17.61 time: 0.070
+2026-01-31 00:13:33,961: Train batch 25400: loss: 18.78 time: 0.041
+2026-01-31 00:14:18,998: Train batch 25600: loss: 21.72 time: 0.043
+2026-01-31 00:15:05,178: Train batch 25800: loss: 25.69 time: 0.048
+2026-01-31 00:15:54,853: Train batch 26000: loss: 24.37 time: 0.072
+2026-01-31 00:15:54,853: Running test after training batch: 26000
+2026-01-31 00:18:12,693: Val batch 26000: PER (avg): 0.3109 CTC Loss (avg): 30.3336 time: 137.840
+2026-01-31 00:18:12,694: t15.2023.08.13 val PER: 0.3035
+2026-01-31 00:18:12,694: t15.2023.08.18 val PER: 0.2733
+2026-01-31 00:18:12,694: t15.2023.08.20 val PER: 0.2621
+2026-01-31 00:18:12,694: t15.2023.08.25 val PER: 0.2123
+2026-01-31 00:18:12,694: t15.2023.08.27 val PER: 0.3215
+2026-01-31 00:18:12,694: t15.2023.09.01 val PER: 0.2200
+2026-01-31 00:18:12,694: t15.2023.09.03 val PER: 0.2862
+2026-01-31 00:18:12,694: t15.2023.09.24 val PER: 0.2415
+2026-01-31 00:18:12,694: t15.2023.09.29 val PER: 0.2406
+2026-01-31 00:18:12,694: t15.2023.10.01 val PER: 0.2754
+2026-01-31 00:18:12,694: t15.2023.10.06 val PER: 0.2067
+2026-01-31 00:18:12,695: t15.2023.10.08 val PER: 0.3518
+2026-01-31 00:18:12,695: t15.2023.10.13 val PER: 0.3064
+2026-01-31 00:18:12,695: t15.2023.10.15 val PER: 0.2874
+2026-01-31 00:18:12,695: t15.2023.10.20 val PER: 0.2852
+2026-01-31 00:18:12,695: t15.2023.10.22 val PER: 0.2283
+2026-01-31 00:18:12,695: t15.2023.11.03 val PER: 0.3053
+2026-01-31 00:18:12,695: t15.2023.11.04 val PER: 0.1160
+2026-01-31 00:18:12,695: t15.2023.11.17 val PER: 0.1711
+2026-01-31 00:18:12,695: t15.2023.11.19 val PER: 0.1617
+2026-01-31 00:18:12,695: t15.2023.11.26 val PER: 0.3384
+2026-01-31 00:18:12,695: t15.2023.12.03 val PER: 0.2668
+2026-01-31 00:18:12,695: t15.2023.12.08 val PER: 0.2796
+2026-01-31 00:18:12,696: t15.2023.12.10 val PER: 0.2326
+2026-01-31 00:18:12,696: t15.2023.12.17 val PER: 0.3597
+2026-01-31 00:18:12,696: t15.2023.12.29 val PER: 0.3329
+2026-01-31 00:18:12,696: t15.2024.02.25 val PER: 0.2767
+2026-01-31 00:18:12,696: t15.2024.03.08 val PER: 0.4054
+2026-01-31 00:18:12,696: t15.2024.03.15 val PER: 0.3696
+2026-01-31 00:18:12,696: t15.2024.03.17 val PER: 0.3215
+2026-01-31 00:18:12,696: t15.2024.05.10 val PER: 0.3343
+2026-01-31 00:18:12,696: t15.2024.06.14 val PER: 0.3722
+2026-01-31 00:18:12,696: t15.2024.07.19 val PER: 0.4450
+2026-01-31 00:18:12,696: t15.2024.07.21 val PER: 0.3041
+2026-01-31 00:18:12,696: t15.2024.07.28 val PER: 0.3360
+2026-01-31 00:18:12,696: t15.2025.01.10 val PER: 0.4876
+2026-01-31 00:18:12,697: t15.2025.01.12 val PER: 0.3603
+2026-01-31 00:18:12,697: t15.2025.03.14 val PER: 0.4556
+2026-01-31 00:18:12,697: t15.2025.03.16 val PER: 0.3783
+2026-01-31 00:18:12,697: t15.2025.03.30 val PER: 0.4724
+2026-01-31 00:18:12,697: t15.2025.04.13 val PER: 0.3966
+2026-01-31 00:19:13,334: Train batch 26200: loss: 27.13 time: 0.134
+2026-01-31 00:20:07,998: Train batch 26400: loss: 19.61 time: 0.116
+2026-01-31 00:20:56,585: Train batch 26600: loss: 22.99 time: 0.058
+2026-01-31 00:21:46,919: Train batch 26800: loss: 15.74 time: 0.102
+2026-01-31 00:22:36,526: Train batch 27000: loss: 24.32 time: 0.081
+2026-01-31 00:23:25,189: Train batch 27200: loss: 22.51 time: 0.088
+2026-01-31 00:24:14,658: Train batch 27400: loss: 25.86 time: 0.080
+2026-01-31 00:25:04,537: Train batch 27600: loss: 21.77 time: 0.108
+2026-01-31 00:26:01,303: Train batch 27800: loss: 22.96 time: 0.130
+2026-01-31 00:26:53,170: Train batch 28000: loss: 26.26 time: 0.093
+2026-01-31 00:26:53,171: Running test after training batch: 28000
+2026-01-31 00:29:26,723: Val batch 28000: PER (avg): 0.3077 CTC Loss (avg): 30.0340 time: 153.551
+2026-01-31 00:29:26,723: t15.2023.08.13 val PER: 0.2900
+2026-01-31 00:29:26,723: t15.2023.08.18 val PER: 0.2657
+2026-01-31 00:29:26,723: t15.2023.08.20 val PER: 0.2581
+2026-01-31 00:29:26,723: t15.2023.08.25 val PER: 0.2018
+2026-01-31 00:29:26,723: t15.2023.08.27 val PER: 0.3264
+2026-01-31 00:29:26,723: t15.2023.09.01 val PER: 0.2256
+2026-01-31 00:29:26,724: t15.2023.09.03 val PER: 0.2886
+2026-01-31 00:29:26,724: t15.2023.09.24 val PER: 0.2330
+2026-01-31 00:29:26,724: t15.2023.09.29 val PER: 0.2444
+2026-01-31 00:29:26,724: t15.2023.10.01 val PER: 0.2853
+2026-01-31 00:29:26,724: t15.2023.10.06 val PER: 0.2088
+2026-01-31 00:29:26,724: t15.2023.10.08 val PER: 0.3559
+2026-01-31 00:29:26,724: t15.2023.10.13 val PER: 0.3126
+2026-01-31 00:29:26,724: t15.2023.10.15 val PER: 0.2788
+2026-01-31 00:29:26,724: t15.2023.10.20 val PER: 0.2819
+2026-01-31 00:29:26,724: t15.2023.10.22 val PER: 0.2350
+2026-01-31 00:29:26,724: t15.2023.11.03 val PER: 0.2904
+2026-01-31 00:29:26,724: t15.2023.11.04 val PER: 0.1195
+2026-01-31 00:29:26,724: t15.2023.11.17 val PER: 0.1695
+2026-01-31 00:29:26,725: t15.2023.11.19 val PER: 0.1277
+2026-01-31 00:29:26,725: t15.2023.11.26 val PER: 0.3297
+2026-01-31 00:29:26,725: t15.2023.12.03 val PER: 0.2658
+2026-01-31 00:29:26,725: t15.2023.12.08 val PER: 0.2856
+2026-01-31 00:29:26,725: t15.2023.12.10 val PER: 0.2497
+2026-01-31 00:29:26,725: t15.2023.12.17 val PER: 0.3399
+2026-01-31 00:29:26,725: t15.2023.12.29 val PER: 0.3233
+2026-01-31 00:29:26,725: t15.2024.02.25 val PER: 0.2640
+2026-01-31 00:29:26,725: t15.2024.03.08 val PER: 0.4139
+2026-01-31 00:29:26,725: t15.2024.03.15 val PER: 0.3583
+2026-01-31 00:29:26,745: t15.2024.03.17 val PER: 0.3138
+2026-01-31 00:29:26,745: t15.2024.05.10 val PER: 0.3120
+2026-01-31 00:29:26,745: t15.2024.06.14 val PER: 0.3770
+2026-01-31 00:29:26,745: t15.2024.07.19 val PER: 0.4258
+2026-01-31 00:29:26,745: t15.2024.07.21 val PER: 0.3007
+2026-01-31 00:29:26,746: t15.2024.07.28 val PER: 0.3279
+2026-01-31 00:29:26,746: t15.2025.01.10 val PER: 0.4848
+2026-01-31 00:29:26,746: t15.2025.01.12 val PER: 0.3788
+2026-01-31 00:29:26,746: t15.2025.03.14 val PER: 0.4615
+2026-01-31 00:29:26,746: t15.2025.03.16 val PER: 0.3730
+2026-01-31 00:29:26,746: t15.2025.03.30 val PER: 0.4782
+2026-01-31 00:29:26,746: t15.2025.04.13 val PER: 0.3951
+2026-01-31 00:30:14,703: Train batch 28200: loss: 14.86 time: 0.074
+2026-01-31 00:31:02,933: Train batch 28400: loss: 23.69 time: 0.069
+2026-01-31 00:31:46,918: Train batch 28600: loss: 24.32 time: 0.124
+2026-01-31 00:32:36,098: Train batch 28800: loss: 26.29 time: 0.137
+2026-01-31 00:33:16,823: Train batch 29000: loss: 19.60 time: 0.084
+2026-01-31 00:33:57,684: Train batch 29200: loss: 23.46 time: 0.096
+2026-01-31 00:34:39,038: Train batch 29400: loss: 22.52 time: 0.085
+2026-01-31 00:35:25,566: Train batch 29600: loss: 17.76 time: 0.122
+2026-01-31 00:36:15,923: Train batch 29800: loss: 15.61 time: 0.120
+2026-01-31 00:37:04,324: Train batch 30000: loss: 27.57 time: 0.083
+2026-01-31 00:37:04,324: Running test after training batch: 30000
+2026-01-31 00:39:23,781: Val batch 30000: PER (avg): 0.2969 CTC Loss (avg): 28.7304 time: 139.456
+2026-01-31 00:39:23,781: t15.2023.08.13 val PER: 0.2796
+2026-01-31 00:39:23,781: t15.2023.08.18 val PER: 0.2397
+2026-01-31 00:39:23,782: t15.2023.08.20 val PER: 0.2423
+2026-01-31 00:39:23,782: t15.2023.08.25 val PER: 0.1988
+2026-01-31 00:39:23,782: t15.2023.08.27 val PER: 0.3023
+2026-01-31 00:39:23,782: t15.2023.09.01 val PER: 0.1932
+2026-01-31 00:39:23,782: t15.2023.09.03 val PER: 0.2791
+2026-01-31 00:39:23,782: t15.2023.09.24 val PER: 0.2330
+2026-01-31 00:39:23,782: t15.2023.09.29 val PER: 0.2304
+2026-01-31 00:39:23,782: t15.2023.10.01 val PER: 0.2642
+2026-01-31 00:39:23,782: t15.2023.10.06 val PER: 0.1991
+2026-01-31 00:39:23,782: t15.2023.10.08 val PER: 0.3153
+2026-01-31 00:39:23,782: t15.2023.10.13 val PER: 0.3126
+2026-01-31 00:39:23,783: t15.2023.10.15 val PER: 0.2498
+2026-01-31 00:39:23,783: t15.2023.10.20 val PER: 0.2785
+2026-01-31 00:39:23,783: t15.2023.10.22 val PER: 0.2149
+2026-01-31 00:39:23,783: t15.2023.11.03 val PER: 0.2910
+2026-01-31 00:39:23,783: t15.2023.11.04 val PER: 0.1058
+2026-01-31 00:39:23,783: t15.2023.11.17 val PER: 0.1524
+2026-01-31 00:39:23,783: t15.2023.11.19 val PER: 0.1417
+2026-01-31 00:39:23,783: t15.2023.11.26 val PER: 0.3094
+2026-01-31 00:39:23,783: t15.2023.12.03 val PER: 0.2584
+2026-01-31 00:39:23,783: t15.2023.12.08 val PER: 0.2763
+2026-01-31 00:39:23,783: t15.2023.12.10 val PER: 0.2129
+2026-01-31 00:39:23,783: t15.2023.12.17 val PER: 0.3451
+2026-01-31 00:39:23,784: t15.2023.12.29 val PER: 0.3288
+2026-01-31 00:39:23,784: t15.2024.02.25 val PER: 0.2809
+2026-01-31 00:39:23,784: t15.2024.03.08 val PER: 0.3940
+2026-01-31 00:39:23,784: t15.2024.03.15 val PER: 0.3471
+2026-01-31 00:39:23,784: t15.2024.03.17 val PER: 0.3131
+2026-01-31 00:39:23,784: t15.2024.05.10 val PER: 0.3314
+2026-01-31 00:39:23,784: t15.2024.06.14 val PER: 0.3691
+2026-01-31 00:39:23,784: t15.2024.07.19 val PER: 0.4370
+2026-01-31 00:39:23,784: t15.2024.07.21 val PER: 0.2979
+2026-01-31 00:39:23,784: t15.2024.07.28 val PER: 0.2912
+2026-01-31 00:39:23,784: t15.2025.01.10 val PER: 0.4890
+2026-01-31 00:39:23,784: t15.2025.01.12 val PER: 0.3610
+2026-01-31 00:39:23,785: t15.2025.03.14 val PER: 0.4689
+2026-01-31 00:39:23,785: t15.2025.03.16 val PER: 0.3521
+2026-01-31 00:39:23,785: t15.2025.03.30 val PER: 0.4724
+2026-01-31 00:39:23,785: t15.2025.04.13 val PER: 0.3795
+2026-01-31 00:39:23,785: New best test PER 0.2976 --> 0.2969
+2026-01-31 00:39:23,785: Checkpointing model
+2026-01-31 00:39:24,048: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-31 00:40:14,002: Train batch 30200: loss: 22.39 time: 0.110
+2026-01-31 00:41:02,755: Train batch 30400: loss: 21.65 time: 0.111
+2026-01-31 00:41:47,803: Train batch 30600: loss: 19.80 time: 0.049
+2026-01-31 00:42:35,825: Train batch 30800: loss: 23.09 time: 0.113
+2026-01-31 00:43:23,853: Train batch 31000: loss: 20.71 time: 0.132
+2026-01-31 00:44:08,322: Train batch 31200: loss: 24.37 time: 0.121
+2026-01-31 00:44:55,569: Train batch 31400: loss: 23.50 time: 0.060
+2026-01-31 00:45:43,991: Train batch 31600: loss: 25.99 time: 0.053
+2026-01-31 00:46:30,336: Train batch 31800: loss: 19.07 time: 0.039
+2026-01-31 00:47:12,540: Train batch 32000: loss: 24.39 time: 0.120
+2026-01-31 00:47:12,540: Running test after training batch: 32000
+2026-01-31 00:49:22,812: Val batch 32000: PER (avg): 0.2969 CTC Loss (avg): 29.3348 time: 130.272
+2026-01-31 00:49:22,812: t15.2023.08.13 val PER: 0.2786
+2026-01-31 00:49:22,813: t15.2023.08.18 val PER: 0.2607
+2026-01-31 00:49:22,813: t15.2023.08.20 val PER: 0.2589
+2026-01-31 00:49:22,813: t15.2023.08.25 val PER: 0.2093
+2026-01-31 00:49:22,813: t15.2023.08.27 val PER: 0.3135
+2026-01-31 00:49:22,813: t15.2023.09.01 val PER: 0.2159
+2026-01-31 00:49:22,813: t15.2023.09.03 val PER: 0.2898
+2026-01-31 00:49:22,813: t15.2023.09.24 val PER: 0.2330
+2026-01-31 00:49:22,813: t15.2023.09.29 val PER: 0.2227
+2026-01-31 00:49:22,813: t15.2023.10.01 val PER: 0.2675
+2026-01-31 00:49:22,813: t15.2023.10.06 val PER: 0.2002
+2026-01-31 00:49:22,813: t15.2023.10.08 val PER: 0.3099
+2026-01-31 00:49:22,814: t15.2023.10.13 val PER: 0.3134
+2026-01-31 00:49:22,814: t15.2023.10.15 val PER: 0.2617
+2026-01-31 00:49:22,814: t15.2023.10.20 val PER: 0.2852
+2026-01-31 00:49:22,814: t15.2023.10.22 val PER: 0.2249
+2026-01-31 00:49:22,814: t15.2023.11.03 val PER: 0.2843
+2026-01-31 00:49:22,814: t15.2023.11.04 val PER: 0.1160
+2026-01-31 00:49:22,814: t15.2023.11.17 val PER: 0.1555
+2026-01-31 00:49:22,814: t15.2023.11.19 val PER: 0.1277
+2026-01-31 00:49:22,814: t15.2023.11.26 val PER: 0.3065
+2026-01-31 00:49:22,814: t15.2023.12.03 val PER: 0.2489
+2026-01-31 00:49:22,814: t15.2023.12.08 val PER: 0.2776
+2026-01-31 00:49:22,815: t15.2023.12.10 val PER: 0.2247
+2026-01-31 00:49:22,815: t15.2023.12.17 val PER: 0.3545
+2026-01-31 00:49:22,815: t15.2023.12.29 val PER: 0.3143
+2026-01-31 00:49:22,815: t15.2024.02.25 val PER: 0.2626
+2026-01-31 00:49:22,815: t15.2024.03.08 val PER: 0.4168
+2026-01-31 00:49:22,815: t15.2024.03.15 val PER: 0.3552
+2026-01-31 00:49:22,815: t15.2024.03.17 val PER: 0.2999
+2026-01-31 00:49:22,815: t15.2024.05.10 val PER: 0.2972
+2026-01-31 00:49:22,815: t15.2024.06.14 val PER: 0.3486
+2026-01-31 00:49:22,815: t15.2024.07.19 val PER: 0.4219
+2026-01-31 00:49:22,815: t15.2024.07.21 val PER: 0.2924
+2026-01-31 00:49:22,815: t15.2024.07.28 val PER: 0.3044
+2026-01-31 00:49:22,816: t15.2025.01.10 val PER: 0.4862
+2026-01-31 00:49:22,816: t15.2025.01.12 val PER: 0.3510
+2026-01-31 00:49:22,816: t15.2025.03.14 val PER: 0.4497
+2026-01-31 00:49:22,816: t15.2025.03.16 val PER: 0.3573
+2026-01-31 00:49:22,816: t15.2025.03.30 val PER: 0.4575
+2026-01-31 00:49:22,816: t15.2025.04.13 val PER: 0.3823
+2026-01-31 00:50:19,793: Train batch 32200: loss: 18.28 time: 0.116
+2026-01-31 00:51:10,613: Train batch 32400: loss: 20.69 time: 0.080
+2026-01-31 00:52:00,755: Train batch 32600: loss: 21.58 time: 0.051
+2026-01-31 00:52:50,662: Train batch 32800: loss: 14.52 time: 0.095
+2026-01-31 00:53:42,946: Train batch 33000: loss: 20.11 time: 0.137
+2026-01-31 00:54:29,795: Train batch 33200: loss: 28.25 time: 0.044
+2026-01-31 00:55:26,244: Train batch 33400: loss: 19.24 time: 0.203
+2026-01-31 00:56:20,372: Train batch 33600: loss: 30.47 time: 0.079
+2026-01-31 00:57:07,049: Train batch 33800: loss: 21.55 time: 0.075
+2026-01-31 00:57:55,350: Train batch 34000: loss: 20.02 time: 0.108
+2026-01-31 00:57:55,351: Running test after training batch: 34000
+2026-01-31 01:00:16,088: Val batch 34000: PER (avg): 0.2992 CTC Loss (avg): 29.5898 time: 140.737
+2026-01-31 01:00:16,088: t15.2023.08.13 val PER: 0.2838
+2026-01-31 01:00:16,089: t15.2023.08.18 val PER: 0.2565
+2026-01-31 01:00:16,089: t15.2023.08.20 val PER: 0.2677
+2026-01-31 01:00:16,089: t15.2023.08.25 val PER: 0.2184
+2026-01-31 01:00:16,089: t15.2023.08.27 val PER: 0.2894
+2026-01-31 01:00:16,089: t15.2023.09.01 val PER: 0.1997
+2026-01-31 01:00:16,089: t15.2023.09.03 val PER: 0.2803
+2026-01-31 01:00:16,089: t15.2023.09.24 val PER: 0.2403
+2026-01-31 01:00:16,089: t15.2023.09.29 val PER: 0.2463
+2026-01-31 01:00:16,090: t15.2023.10.01 val PER: 0.2873
+2026-01-31 01:00:16,090: t15.2023.10.06 val PER: 0.2067
+2026-01-31 01:00:16,090: t15.2023.10.08 val PER: 0.3234
+2026-01-31 01:00:16,090: t15.2023.10.13 val PER: 0.3212
+2026-01-31 01:00:16,090: t15.2023.10.15 val PER: 0.2637
+2026-01-31 01:00:16,090: t15.2023.10.20 val PER: 0.2718
+2026-01-31 01:00:16,090: t15.2023.10.22 val PER: 0.2305
+2026-01-31 01:00:16,090: t15.2023.11.03 val PER: 0.2775
+2026-01-31 01:00:16,090: t15.2023.11.04 val PER: 0.1297
+2026-01-31 01:00:16,090: t15.2023.11.17 val PER: 0.1509
+2026-01-31 01:00:16,091: t15.2023.11.19 val PER: 0.1357
+2026-01-31 01:00:16,091: t15.2023.11.26 val PER: 0.3123
+2026-01-31 01:00:16,091: t15.2023.12.03 val PER: 0.2553
+2026-01-31 01:00:16,091: t15.2023.12.08 val PER: 0.2696
+2026-01-31 01:00:16,091: t15.2023.12.10 val PER: 0.2313
+2026-01-31 01:00:16,091: t15.2023.12.17 val PER: 0.3524
+2026-01-31 01:00:16,091: t15.2023.12.29 val PER: 0.3233
+2026-01-31 01:00:16,092: t15.2024.02.25 val PER: 0.2542
+2026-01-31 01:00:16,092: t15.2024.03.08 val PER: 0.3940
+2026-01-31 01:00:16,092: t15.2024.03.15 val PER: 0.3527
+2026-01-31 01:00:16,092: t15.2024.03.17 val PER: 0.3047
+2026-01-31 01:00:16,092: t15.2024.05.10 val PER: 0.3150
+2026-01-31 01:00:16,092: t15.2024.06.14 val PER: 0.3707
+2026-01-31 01:00:16,092: t15.2024.07.19 val PER: 0.4278
+2026-01-31 01:00:16,092: t15.2024.07.21 val PER: 0.2772
+2026-01-31 01:00:16,093: t15.2024.07.28 val PER: 0.3022
+2026-01-31 01:00:16,093: t15.2025.01.10 val PER: 0.4477
+2026-01-31 01:00:16,093: t15.2025.01.12 val PER: 0.3495
+2026-01-31 01:00:16,093: t15.2025.03.14 val PER: 0.4438
+2026-01-31 01:00:16,093: t15.2025.03.16 val PER: 0.3770
+2026-01-31 01:00:16,093: t15.2025.03.30 val PER: 0.4667
+2026-01-31 01:00:16,093: t15.2025.04.13 val PER: 0.4151
+2026-01-31 01:01:16,867: Train batch 34200: loss: 18.32 time: 0.168
+2026-01-31 01:02:09,583: Train batch 34400: loss: 18.61 time: 0.085
+2026-01-31 01:02:57,453: Train batch 34600: loss: 22.75 time: 0.091
+2026-01-31 01:03:45,516: Train batch 34800: loss: 17.77 time: 0.054
+2026-01-31 01:04:36,123: Train batch 35000: loss: 16.68 time: 0.054
+2026-01-31 01:05:31,998: Train batch 35200: loss: 23.89 time: 0.118
+2026-01-31 01:06:29,645: Train batch 35400: loss: 14.22 time: 0.136
+2026-01-31 01:07:23,894: Train batch 35600: loss: 19.62 time: 0.124
+2026-01-31 01:08:14,024: Train batch 35800: loss: 9.96 time: 0.133
+2026-01-31 01:09:05,207: Train batch 36000: loss: 13.76 time: 0.110
+2026-01-31 01:09:05,207: Running test after training batch: 36000
+2026-01-31 01:11:26,019: Val batch 36000: PER (avg): 0.2961 CTC Loss (avg): 29.4031 time: 140.811
+2026-01-31 01:11:26,019: t15.2023.08.13 val PER: 0.2588
+2026-01-31 01:11:26,020: t15.2023.08.18 val PER: 0.2439
+2026-01-31 01:11:26,020: t15.2023.08.20 val PER: 0.2367
+2026-01-31 01:11:26,020: t15.2023.08.25 val PER: 0.1898
+2026-01-31 01:11:26,020: t15.2023.08.27 val PER: 0.3119
+2026-01-31 01:11:26,020: t15.2023.09.01 val PER: 0.2119
+2026-01-31 01:11:26,020: t15.2023.09.03 val PER: 0.2850
+2026-01-31 01:11:26,020: t15.2023.09.24 val PER: 0.2379
+2026-01-31 01:11:26,020: t15.2023.09.29 val PER: 0.2323
+2026-01-31 01:11:26,020: t15.2023.10.01 val PER: 0.2774
+2026-01-31 01:11:26,020: t15.2023.10.06 val PER: 0.1991
+2026-01-31 01:11:26,021: t15.2023.10.08 val PER: 0.3275
+2026-01-31 01:11:26,021: t15.2023.10.13 val PER: 0.3235
+2026-01-31 01:11:26,021: t15.2023.10.15 val PER: 0.2670
+2026-01-31 01:11:26,021: t15.2023.10.20 val PER: 0.2886
+2026-01-31 01:11:26,021: t15.2023.10.22 val PER: 0.2272
+2026-01-31 01:11:26,021: t15.2023.11.03 val PER: 0.2870
+2026-01-31 01:11:26,021: t15.2023.11.04 val PER: 0.1160
+2026-01-31 01:11:26,021: t15.2023.11.17 val PER: 0.1617
+2026-01-31 01:11:26,021: t15.2023.11.19 val PER: 0.1317
+2026-01-31 01:11:26,021: t15.2023.11.26 val PER: 0.3094
+2026-01-31 01:11:26,021: t15.2023.12.03 val PER: 0.2374
+2026-01-31 01:11:26,021: t15.2023.12.08 val PER: 0.2696
+2026-01-31 01:11:26,022: t15.2023.12.10 val PER: 0.2300
+2026-01-31 01:11:26,022: t15.2023.12.17 val PER: 0.3482
+2026-01-31 01:11:26,022: t15.2023.12.29 val PER: 0.3068
+2026-01-31 01:11:26,022: t15.2024.02.25 val PER: 0.2472
+2026-01-31 01:11:26,022: t15.2024.03.08 val PER: 0.3912
+2026-01-31 01:11:26,022: t15.2024.03.15 val PER: 0.3421
+2026-01-31 01:11:26,022: t15.2024.03.17 val PER: 0.2985
+2026-01-31 01:11:26,022: t15.2024.05.10 val PER: 0.3269
+2026-01-31 01:11:26,022: t15.2024.06.14 val PER: 0.3391
+2026-01-31 01:11:26,022: t15.2024.07.19 val PER: 0.4192
+2026-01-31 01:11:26,022: t15.2024.07.21 val PER: 0.2800
+2026-01-31 01:11:26,023: t15.2024.07.28 val PER: 0.2963
+2026-01-31 01:11:26,023: t15.2025.01.10 val PER: 0.4848
+2026-01-31 01:11:26,023: t15.2025.01.12 val PER: 0.3510
+2026-01-31 01:11:26,023: t15.2025.03.14 val PER: 0.4615
+2026-01-31 01:11:26,023: t15.2025.03.16 val PER: 0.3770
+2026-01-31 01:11:26,023: t15.2025.03.30 val PER: 0.4977
+2026-01-31 01:11:26,023: t15.2025.04.13 val PER: 0.4137
+2026-01-31 01:11:26,023: New best test PER 0.2969 --> 0.2961
+2026-01-31 01:11:26,023: Checkpointing model
+2026-01-31 01:11:26,602: Saved model to checkpoint: trained_models/lqWS_256_noclip/checkpoint/best_checkpoint
+2026-01-31 01:12:27,060: Train batch 36200: loss: 19.53 time: 0.080
+2026-01-31 01:13:26,336: Train batch 36400: loss: 17.18 time: 0.163
+2026-01-31 01:14:18,213: Train batch 36600: loss: 24.77 time: 0.116
+2026-01-31 01:15:09,671: Train batch 36800: loss: 22.11 time: 0.117
+2026-01-31 01:15:56,654: Train batch 37000: loss: 17.71 time: 0.094
+2026-01-31 01:16:47,498: Train batch 37200: loss: 15.23 time: 0.096
+2026-01-31 01:17:38,663: Train batch 37400: loss: 22.36 time: 0.095
+2026-01-31 01:18:20,770: Train batch 37600: loss: 15.47 time: 0.112
+2026-01-31 01:19:06,780: Train batch 37800: loss: 21.93 time: 0.074
+2026-01-31 01:20:02,359: Train batch 38000: loss: 24.84 time: 0.189
+2026-01-31 01:20:02,359: Running test after training batch: 38000
+2026-01-31 01:22:06,000: Val batch 38000: PER (avg): 0.2996 CTC Loss (avg): 29.3834 time: 123.641
+2026-01-31 01:22:06,001: t15.2023.08.13 val PER: 0.2838
+2026-01-31 01:22:06,001: t15.2023.08.18 val PER: 0.2657
+2026-01-31 01:22:06,001: t15.2023.08.20 val PER: 0.2446
+2026-01-31 01:22:06,001: t15.2023.08.25 val PER: 0.2018
+2026-01-31 01:22:06,001: t15.2023.08.27 val PER: 0.3039
+2026-01-31 01:22:06,001: t15.2023.09.01 val PER: 0.2143
+2026-01-31 01:22:06,001: t15.2023.09.03 val PER: 0.2922
+2026-01-31 01:22:06,001: t15.2023.09.24 val PER: 0.2415
+2026-01-31 01:22:06,001: t15.2023.09.29 val PER: 0.2323
+2026-01-31 01:22:06,002: t15.2023.10.01 val PER: 0.2801
+2026-01-31 01:22:06,002: t15.2023.10.06 val PER: 0.1927
+2026-01-31 01:22:06,002: t15.2023.10.08 val PER: 0.3491
+2026-01-31 01:22:06,002: t15.2023.10.13 val PER: 0.3227
+2026-01-31 01:22:06,002: t15.2023.10.15 val PER: 0.2577
+2026-01-31 01:22:06,002: t15.2023.10.20 val PER: 0.2886
+2026-01-31 01:22:06,002: t15.2023.10.22 val PER: 0.2183
+2026-01-31 01:22:06,002: t15.2023.11.03 val PER: 0.2782
+2026-01-31 01:22:06,002: t15.2023.11.04 val PER: 0.1126
+2026-01-31 01:22:06,002: t15.2023.11.17 val PER: 0.1602
+2026-01-31 01:22:06,002: t15.2023.11.19 val PER: 0.1477
+2026-01-31 01:22:06,002: t15.2023.11.26 val PER: 0.3072
+2026-01-31 01:22:06,002: t15.2023.12.03 val PER: 0.2395
+2026-01-31 01:22:06,016: t15.2023.12.08 val PER: 0.2716
+2026-01-31 01:22:06,017: t15.2023.12.10 val PER: 0.2194
+2026-01-31 01:22:06,017: t15.2023.12.17 val PER: 0.3462
+2026-01-31 01:22:06,017: t15.2023.12.29 val PER: 0.3322
+2026-01-31 01:22:06,017: t15.2024.02.25 val PER: 0.2612
+2026-01-31 01:22:06,017: t15.2024.03.08 val PER: 0.4182
+2026-01-31 01:22:06,017: t15.2024.03.15 val PER: 0.3521
+2026-01-31 01:22:06,017: t15.2024.03.17 val PER: 0.3145
+2026-01-31 01:22:06,017: t15.2024.05.10 val PER: 0.3091
+2026-01-31 01:22:06,017: t15.2024.06.14 val PER: 0.3596
+2026-01-31 01:22:06,017: t15.2024.07.19 val PER: 0.4403
+2026-01-31 01:22:06,018: t15.2024.07.21 val PER: 0.2917
+2026-01-31 01:22:06,018: t15.2024.07.28 val PER: 0.2934
+2026-01-31 01:22:06,018: t15.2025.01.10 val PER: 0.4821
+2026-01-31 01:22:06,018: t15.2025.01.12 val PER: 0.3580
+2026-01-31 01:22:06,018: t15.2025.03.14 val PER: 0.4645
+2026-01-31 01:22:06,018: t15.2025.03.16 val PER: 0.3560
+2026-01-31 01:22:06,018: t15.2025.03.30 val PER: 0.4678
+2026-01-31 01:22:06,018: t15.2025.04.13 val PER: 0.3766
+2026-01-31 01:22:59,291: Train batch 38200: loss: 22.94 time: 0.243
+2026-01-31 01:23:49,624: Train batch 38400: loss: 19.89 time: 0.173
+2026-01-31 01:24:38,761: Train batch 38600: loss: 18.88 time: 0.131
+2026-01-31 01:25:29,266: Train batch 38800: loss: 15.86 time: 0.080
+2026-01-31 01:26:18,594: Train batch 39000: loss: 19.26 time: 0.157
+2026-01-31 01:27:13,484: Train batch 39200: loss: 23.00 time: 0.081
+2026-01-31 01:28:04,145: Train batch 39400: loss: 26.48 time: 0.051
+2026-01-31 01:28:53,238: Train batch 39600: loss: 22.88 time: 0.071
+2026-01-31 01:29:46,828: Train batch 39800: loss: 15.45 time: 0.134
+2026-01-31 01:30:41,658: Train batch 40000: loss: 25.05 time: 0.125
+2026-01-31 01:30:41,659: Running test after training batch: 40000
+2026-01-31 01:32:41,237: Val batch 40000: PER (avg): 0.3022 CTC Loss (avg): 29.7725 time: 119.578
+2026-01-31 01:32:41,237: t15.2023.08.13 val PER: 0.2963
+2026-01-31 01:32:41,237: t15.2023.08.18 val PER: 0.2649
+2026-01-31 01:32:41,237: t15.2023.08.20 val PER: 0.2669
+2026-01-31 01:32:41,238: t15.2023.08.25 val PER: 0.1988
+2026-01-31 01:32:41,238: t15.2023.08.27 val PER: 0.3344
+2026-01-31 01:32:41,238: t15.2023.09.01 val PER: 0.1972
+2026-01-31 01:32:41,238: t15.2023.09.03 val PER: 0.3135
+2026-01-31 01:32:41,238: t15.2023.09.24 val PER: 0.2342
+2026-01-31 01:32:41,238: t15.2023.09.29 val PER: 0.2368
+2026-01-31 01:32:41,238: t15.2023.10.01 val PER: 0.2728
+2026-01-31 01:32:41,238: t15.2023.10.06 val PER: 0.2013
+2026-01-31 01:32:41,238: t15.2023.10.08 val PER: 0.3329
+2026-01-31 01:32:41,239: t15.2023.10.13 val PER: 0.3111
+2026-01-31 01:32:41,239: t15.2023.10.15 val PER: 0.2828
+2026-01-31 01:32:41,239: t15.2023.10.20 val PER: 0.2685
+2026-01-31 01:32:41,239: t15.2023.10.22 val PER: 0.2305
+2026-01-31 01:32:41,239: t15.2023.11.03 val PER: 0.2802
+2026-01-31 01:32:41,239: t15.2023.11.04 val PER: 0.1058
+2026-01-31 01:32:41,239: t15.2023.11.17 val PER: 0.1509
+2026-01-31 01:32:41,239: t15.2023.11.19 val PER: 0.1377
+2026-01-31 01:32:41,239: t15.2023.11.26 val PER: 0.3036
+2026-01-31 01:32:41,239: t15.2023.12.03 val PER: 0.2563
+2026-01-31 01:32:41,240: t15.2023.12.08 val PER: 0.2683
+2026-01-31 01:32:41,240: t15.2023.12.10 val PER: 0.2286
+2026-01-31 01:32:41,240: t15.2023.12.17 val PER: 0.3565
+2026-01-31 01:32:41,240: t15.2023.12.29 val PER: 0.3150
+2026-01-31 01:32:41,240: t15.2024.02.25 val PER: 0.2570
+2026-01-31 01:32:41,240: t15.2024.03.08 val PER: 0.4011
+2026-01-31 01:32:41,240: t15.2024.03.15 val PER: 0.3408
+2026-01-31 01:32:41,240: t15.2024.03.17 val PER: 0.3208
+2026-01-31 01:32:41,240: t15.2024.05.10 val PER: 0.3328
+2026-01-31 01:32:41,240: t15.2024.06.14 val PER: 0.3517
+2026-01-31 01:32:41,241: t15.2024.07.19 val PER: 0.4417
+2026-01-31 01:32:41,241: t15.2024.07.21 val PER: 0.3014
+2026-01-31 01:32:41,241: t15.2024.07.28 val PER: 0.3066
+2026-01-31 01:32:41,241: t15.2025.01.10 val PER: 0.4848
+2026-01-31 01:32:41,241: t15.2025.01.12 val PER: 0.3572
+2026-01-31 01:32:41,241: t15.2025.03.14 val PER: 0.4719
+2026-01-31 01:32:41,241: t15.2025.03.16 val PER: 0.3691
+2026-01-31 01:32:41,241: t15.2025.03.30 val PER: 0.4736
+2026-01-31 01:32:41,242: t15.2025.04.13 val PER: 0.3923
+2026-01-31 01:33:37,194: Train batch 40200: loss: 22.33 time: 0.097
+2026-01-31 01:34:30,239: Train batch 40400: loss: 19.29 time: 0.093
+2026-01-31 01:35:26,907: Train batch 40600: loss: 20.75 time: 0.172
+2026-01-31 01:36:19,930: Train batch 40800: loss: 20.22 time: 0.118
+2026-01-31 01:37:11,010: Train batch 41000: loss: 24.74 time: 0.143
+2026-01-31 01:38:07,710: Train batch 41200: loss: 27.14 time: 0.133
+2026-01-31 01:38:57,614: Train batch 41400: loss: 17.18 time: 0.090
+2026-01-31 01:39:44,990: Train batch 41600: loss: 20.00 time: 0.043
+2026-01-31 01:40:42,853: Train batch 41800: loss: 24.67 time: 0.070
+2026-01-31 01:41:35,145: Train batch 42000: loss: 24.61 time: 0.069
+2026-01-31 01:41:35,145: Running test after training batch: 42000
+2026-01-31 01:43:14,817: Val batch 42000: PER (avg): 0.3027 CTC Loss (avg): 30.2596 time: 99.671
+2026-01-31 01:43:14,817: t15.2023.08.13 val PER: 0.2786
+2026-01-31 01:43:14,818: t15.2023.08.18 val PER: 0.2598
+2026-01-31 01:43:14,818: t15.2023.08.20 val PER: 0.2589
+2026-01-31 01:43:14,818: t15.2023.08.25 val PER: 0.2063
+2026-01-31 01:43:14,818: t15.2023.08.27 val PER: 0.3280
+2026-01-31 01:43:14,818: t15.2023.09.01 val PER: 0.2086
+2026-01-31 01:43:14,818: t15.2023.09.03 val PER: 0.2838
+2026-01-31 01:43:14,818: t15.2023.09.24 val PER: 0.2354
+2026-01-31 01:43:14,818: t15.2023.09.29 val PER: 0.2374
+2026-01-31 01:43:14,819: t15.2023.10.01 val PER: 0.2708
+2026-01-31 01:43:14,819: t15.2023.10.06 val PER: 0.2045
+2026-01-31 01:43:14,819: t15.2023.10.08 val PER: 0.3302
+2026-01-31 01:43:14,819: t15.2023.10.13 val PER: 0.3150
+2026-01-31 01:43:14,819: t15.2023.10.15 val PER: 0.2736
+2026-01-31 01:43:14,819: t15.2023.10.20 val PER: 0.2852
+2026-01-31 01:43:14,819: t15.2023.10.22 val PER: 0.2339
+2026-01-31 01:43:14,819: t15.2023.11.03 val PER: 0.3005
+2026-01-31 01:43:14,819: t15.2023.11.04 val PER: 0.1229
+2026-01-31 01:43:14,820: t15.2023.11.17 val PER: 0.1571
+2026-01-31 01:43:14,820: t15.2023.11.19 val PER: 0.1497
+2026-01-31 01:43:14,820: t15.2023.11.26 val PER: 0.3065
+2026-01-31 01:43:14,820: t15.2023.12.03 val PER: 0.2332
+2026-01-31 01:43:14,820: t15.2023.12.08 val PER: 0.2690
+2026-01-31 01:43:14,820: t15.2023.12.10 val PER: 0.2365
+2026-01-31 01:43:14,820: t15.2023.12.17 val PER: 0.3389
+2026-01-31 01:43:14,820: t15.2023.12.29 val PER: 0.3253
+2026-01-31 01:43:14,821: t15.2024.02.25 val PER: 0.2711
+2026-01-31 01:43:14,821: t15.2024.03.08 val PER: 0.4239
+2026-01-31 01:43:14,821: t15.2024.03.15 val PER: 0.3483
+2026-01-31 01:43:14,821: t15.2024.03.17 val PER: 0.3047
+2026-01-31 01:43:14,821: t15.2024.05.10 val PER: 0.3358
+2026-01-31 01:43:14,821: t15.2024.06.14 val PER: 0.3549
+2026-01-31 01:43:14,821: t15.2024.07.19 val PER: 0.4344
+2026-01-31 01:43:14,821: t15.2024.07.21 val PER: 0.2910
+2026-01-31 01:43:14,822: t15.2024.07.28 val PER: 0.3000
+2026-01-31 01:43:14,822: t15.2025.01.10 val PER: 0.5000
+2026-01-31 01:43:14,822: t15.2025.01.12 val PER: 0.3680
+2026-01-31 01:43:14,822: t15.2025.03.14 val PER: 0.4586
+2026-01-31 01:43:14,822: t15.2025.03.16 val PER: 0.3730
+2026-01-31 01:43:14,822: t15.2025.03.30 val PER: 0.4966
+2026-01-31 01:43:14,822: t15.2025.04.13 val PER: 0.4066
+2026-01-31 01:44:02,212: Train batch 42200: loss: 22.24 time: 0.042
+2026-01-31 01:44:50,156: Train batch 42400: loss: 26.20 time: 0.060
+2026-01-31 01:45:40,338: Train batch 42600: loss: 18.51 time: 0.059
+2026-01-31 01:46:29,270: Train batch 42800: loss: 14.87 time: 0.062
+2026-01-31 01:47:17,497: Train batch 43000: loss: 17.44 time: 0.068
+2026-01-31 01:48:08,813: Train batch 43200: loss: 26.00 time: 0.070
+2026-01-31 01:48:58,478: Train batch 43400: loss: 15.59 time: 0.077
+2026-01-31 01:49:48,525: Train batch 43600: loss: 18.83 time: 0.072
+2026-01-31 01:50:38,326: Train batch 43800: loss: 17.46 time: 0.075
+2026-01-31 01:51:27,688: Train batch 44000: loss: 19.60 time: 0.056
+2026-01-31 01:51:27,700: Running test after training batch: 44000
+2026-01-31 01:52:57,318: Val batch 44000: PER (avg): 0.3066 CTC Loss (avg): 30.4068 time: 89.618
+2026-01-31 01:52:57,319: t15.2023.08.13 val PER: 0.2859
+2026-01-31 01:52:57,319: t15.2023.08.18 val PER: 0.2666
+2026-01-31 01:52:57,319: t15.2023.08.20 val PER: 0.2613
+2026-01-31 01:52:57,319: t15.2023.08.25 val PER: 0.2033
+2026-01-31 01:52:57,319: t15.2023.08.27 val PER: 0.3183
+2026-01-31 01:52:57,319: t15.2023.09.01 val PER: 0.2102
+2026-01-31 01:52:57,319: t15.2023.09.03 val PER: 0.3040
+2026-01-31 01:52:57,319: t15.2023.09.24 val PER: 0.2415
+2026-01-31 01:52:57,319: t15.2023.09.29 val PER: 0.2431
+2026-01-31 01:52:57,320: t15.2023.10.01 val PER: 0.2807
+2026-01-31 01:52:57,320: t15.2023.10.06 val PER: 0.1970
+2026-01-31 01:52:57,320: t15.2023.10.08 val PER: 0.3329
+2026-01-31 01:52:57,320: t15.2023.10.13 val PER: 0.3150
+2026-01-31 01:52:57,320: t15.2023.10.15 val PER: 0.2894
+2026-01-31 01:52:57,320: t15.2023.10.20 val PER: 0.2617
+2026-01-31 01:52:57,320: t15.2023.10.22 val PER: 0.2483
+2026-01-31 01:52:57,320: t15.2023.11.03 val PER: 0.3121
+2026-01-31 01:52:57,320: t15.2023.11.04 val PER: 0.1024
+2026-01-31 01:52:57,320: t15.2023.11.17 val PER: 0.1757
+2026-01-31 01:52:57,320: t15.2023.11.19 val PER: 0.1397
+2026-01-31 01:52:57,320: t15.2023.11.26 val PER: 0.3304
+2026-01-31 01:52:57,320: t15.2023.12.03 val PER: 0.2500
+2026-01-31 01:52:57,321: t15.2023.12.08 val PER: 0.2683
+2026-01-31 01:52:57,321: t15.2023.12.10 val PER: 0.2365
+2026-01-31 01:52:57,321: t15.2023.12.17 val PER: 0.3441
+2026-01-31 01:52:57,321: t15.2023.12.29 val PER: 0.3342
+2026-01-31 01:52:57,321: t15.2024.02.25 val PER: 0.2697
+2026-01-31 01:52:57,321: t15.2024.03.08 val PER: 0.3926
+2026-01-31 01:52:57,321: t15.2024.03.15 val PER: 0.3590
+2026-01-31 01:52:57,321: t15.2024.03.17 val PER: 0.3075
+2026-01-31 01:52:57,321: t15.2024.05.10 val PER: 0.3105
+2026-01-31 01:52:57,321: t15.2024.06.14 val PER: 0.3612
+2026-01-31 01:52:57,326: t15.2024.07.19 val PER: 0.4390
+2026-01-31 01:52:57,326: t15.2024.07.21 val PER: 0.3000
+2026-01-31 01:52:57,326: t15.2024.07.28 val PER: 0.2949
+2026-01-31 01:52:57,326: t15.2025.01.10 val PER: 0.5028
+2026-01-31 01:52:57,326: t15.2025.01.12 val PER: 0.3672
+2026-01-31 01:52:57,326: t15.2025.03.14 val PER: 0.4660
+2026-01-31 01:52:57,326: t15.2025.03.16 val PER: 0.3796
+2026-01-31 01:52:57,326: t15.2025.03.30 val PER: 0.4770
+2026-01-31 01:52:57,327: t15.2025.04.13 val PER: 0.4080
+2026-01-31 01:53:47,723: Train batch 44200: loss: 28.87 time: 0.047
+2026-01-31 01:54:37,495: Train batch 44400: loss: 16.07 time: 0.062
+2026-01-31 01:55:28,598: Train batch 44600: loss: 24.25 time: 0.056
+2026-01-31 01:56:16,239: Train batch 44800: loss: 17.21 time: 0.039
+2026-01-31 01:57:00,471: Train batch 45000: loss: 19.90 time: 0.047
+2026-01-31 01:57:45,584: Train batch 45200: loss: 21.97 time: 0.049
+2026-01-31 01:58:31,042: Train batch 45400: loss: 17.81 time: 0.045
+2026-01-31 01:59:18,344: Train batch 45600: loss: 14.68 time: 0.059
+2026-01-31 02:00:08,107: Train batch 45800: loss: 23.79 time: 0.073
+2026-01-31 02:00:55,780: Train batch 46000: loss: 18.61 time: 0.048
+2026-01-31 02:00:55,781: Running test after training batch: 46000
+2026-01-31 02:02:20,042: Val batch 46000: PER (avg): 0.3001 CTC Loss (avg): 29.7876 time: 84.261
+2026-01-31 02:02:20,043: t15.2023.08.13 val PER: 0.2796
+2026-01-31 02:02:20,043: t15.2023.08.18 val PER: 0.2515
+2026-01-31 02:02:20,043: t15.2023.08.20 val PER: 0.2629
+2026-01-31 02:02:20,043: t15.2023.08.25 val PER: 0.2018
+2026-01-31 02:02:20,043: t15.2023.08.27 val PER: 0.2990
+2026-01-31 02:02:20,043: t15.2023.09.01 val PER: 0.2135
+2026-01-31 02:02:20,043: t15.2023.09.03 val PER: 0.2993
+2026-01-31 02:02:20,043: t15.2023.09.24 val PER: 0.2512
+2026-01-31 02:02:20,044: t15.2023.09.29 val PER: 0.2348
+2026-01-31 02:02:20,044: t15.2023.10.01 val PER: 0.2787
+2026-01-31 02:02:20,044: t15.2023.10.06 val PER: 0.2056
+2026-01-31 02:02:20,044: t15.2023.10.08 val PER: 0.3248
+2026-01-31 02:02:20,044: t15.2023.10.13 val PER: 0.3165
+2026-01-31 02:02:20,044: t15.2023.10.15 val PER: 0.2755
+2026-01-31 02:02:20,044: t15.2023.10.20 val PER: 0.2718
+2026-01-31 02:02:20,044: t15.2023.10.22 val PER: 0.2350
+2026-01-31 02:02:20,044: t15.2023.11.03 val PER: 0.3046
+2026-01-31 02:02:20,044: t15.2023.11.04 val PER: 0.1092
+2026-01-31 02:02:20,044: t15.2023.11.17 val PER: 0.1493
+2026-01-31 02:02:20,044: t15.2023.11.19 val PER: 0.1517
+2026-01-31 02:02:20,045: t15.2023.11.26 val PER: 0.3210
+2026-01-31 02:02:20,045: t15.2023.12.03 val PER: 0.2532
+2026-01-31 02:02:20,045: t15.2023.12.08 val PER: 0.2590
+2026-01-31 02:02:20,045: t15.2023.12.10 val PER: 0.2392
+2026-01-31 02:02:20,045: t15.2023.12.17 val PER: 0.3430
+2026-01-31 02:02:20,045: t15.2023.12.29 val PER: 0.3137
+2026-01-31 02:02:20,045: t15.2024.02.25 val PER: 0.2430
+2026-01-31 02:02:20,045: t15.2024.03.08 val PER: 0.3883
+2026-01-31 02:02:20,053: t15.2024.03.15 val PER: 0.3471
+2026-01-31 02:02:20,053: t15.2024.03.17 val PER: 0.3047
+2026-01-31 02:02:20,053: t15.2024.05.10 val PER: 0.3165
+2026-01-31 02:02:20,053: t15.2024.06.14 val PER: 0.3644
+2026-01-31 02:02:20,053: t15.2024.07.19 val PER: 0.4364
+2026-01-31 02:02:20,053: t15.2024.07.21 val PER: 0.2828
+2026-01-31 02:02:20,053: t15.2024.07.28 val PER: 0.2919
+2026-01-31 02:02:20,054: t15.2025.01.10 val PER: 0.4848
+2026-01-31 02:02:20,054: t15.2025.01.12 val PER: 0.3580
+2026-01-31 02:02:20,054: t15.2025.03.14 val PER: 0.4615
+2026-01-31 02:02:20,054: t15.2025.03.16 val PER: 0.3691
+2026-01-31 02:02:20,054: t15.2025.03.30 val PER: 0.4701
+2026-01-31 02:02:20,054: t15.2025.04.13 val PER: 0.3923
+2026-01-31 02:03:09,501: Train batch 46200: loss: 19.67 time: 0.060
+2026-01-31 02:04:03,623: Train batch 46400: loss: 13.58 time: 0.073
+2026-01-31 02:04:57,514: Train batch 46600: loss: 24.85 time: 0.059
+2026-01-31 02:05:50,360: Train batch 46800: loss: 21.25 time: 0.055
+2026-01-31 02:06:38,076: Train batch 47000: loss: 27.54 time: 0.057
+2026-01-31 02:07:28,270: Train batch 47200: loss: 16.91 time: 0.057
+2026-01-31 02:08:19,126: Train batch 47400: loss: 25.30 time: 0.078
+2026-01-31 02:09:05,997: Train batch 47600: loss: 24.21 time: 0.047
+2026-01-31 02:09:57,694: Train batch 47800: loss: 16.87 time: 0.106
+2026-01-31 02:10:45,055: Train batch 48000: loss: 18.67 time: 0.043
+2026-01-31 02:10:45,055: Running test after training batch: 48000
+2026-01-31 02:12:10,666: Val batch 48000: PER (avg): 0.3077 CTC Loss (avg): 30.4718 time: 85.611
+2026-01-31 02:12:10,667: t15.2023.08.13 val PER: 0.2734
+2026-01-31 02:12:10,667: t15.2023.08.18 val PER: 0.2816
+2026-01-31 02:12:10,667: t15.2023.08.20 val PER: 0.2566
+2026-01-31 02:12:10,667: t15.2023.08.25 val PER: 0.2289
+2026-01-31 02:12:10,667: t15.2023.08.27 val PER: 0.3248
+2026-01-31 02:12:10,667: t15.2023.09.01 val PER: 0.1932
+2026-01-31 02:12:10,667: t15.2023.09.03 val PER: 0.3052
+2026-01-31 02:12:10,667: t15.2023.09.24 val PER: 0.2549
+2026-01-31 02:12:10,667: t15.2023.09.29 val PER: 0.2502
+2026-01-31 02:12:10,667: t15.2023.10.01 val PER: 0.2906
+2026-01-31 02:12:10,668: t15.2023.10.06 val PER: 0.2196
+2026-01-31 02:12:10,668: t15.2023.10.08 val PER: 0.3342
+2026-01-31 02:12:10,668: t15.2023.10.13 val PER: 0.3212
+2026-01-31 02:12:10,668: t15.2023.10.15 val PER: 0.2821
+2026-01-31 02:12:10,668: t15.2023.10.20 val PER: 0.3020
+2026-01-31 02:12:10,668: t15.2023.10.22 val PER: 0.2439
+2026-01-31 02:12:10,668: t15.2023.11.03 val PER: 0.3209
+2026-01-31 02:12:10,668: t15.2023.11.04 val PER: 0.1331
+2026-01-31 02:12:10,668: t15.2023.11.17 val PER: 0.1586
+2026-01-31 02:12:10,668: t15.2023.11.19 val PER: 0.1417
+2026-01-31 02:12:10,668: t15.2023.11.26 val PER: 0.3196
+2026-01-31 02:12:10,668: t15.2023.12.03 val PER: 0.2605
+2026-01-31 02:12:10,668: t15.2023.12.08 val PER: 0.2683
+2026-01-31 02:12:10,669: t15.2023.12.10 val PER: 0.2392
+2026-01-31 02:12:10,669: t15.2023.12.17 val PER: 0.3410
+2026-01-31 02:12:10,669: t15.2023.12.29 val PER: 0.3329
+2026-01-31 02:12:10,669: t15.2024.02.25 val PER: 0.2753
+2026-01-31 02:12:10,669: t15.2024.03.08 val PER: 0.4310
+2026-01-31 02:12:10,669: t15.2024.03.15 val PER: 0.3602
+2026-01-31 02:12:10,669: t15.2024.03.17 val PER: 0.3131
+2026-01-31 02:12:10,669: t15.2024.05.10 val PER: 0.3239
+2026-01-31 02:12:10,669: t15.2024.06.14 val PER: 0.3517
+2026-01-31 02:12:10,669: t15.2024.07.19 val PER: 0.4370
+2026-01-31 02:12:10,669: t15.2024.07.21 val PER: 0.2834
+2026-01-31 02:12:10,669: t15.2024.07.28 val PER: 0.3176
+2026-01-31 02:12:10,670: t15.2025.01.10 val PER: 0.4642
+2026-01-31 02:12:10,670: t15.2025.01.12 val PER: 0.3587
+2026-01-31 02:12:10,670: t15.2025.03.14 val PER: 0.4749
+2026-01-31 02:12:10,670: t15.2025.03.16 val PER: 0.3652
+2026-01-31 02:12:10,670: t15.2025.03.30 val PER: 0.4701
+2026-01-31 02:12:10,670: t15.2025.04.13 val PER: 0.3823
+2026-01-31 02:12:58,266: Train batch 48200: loss: 22.39 time: 0.099
+2026-01-31 02:13:48,575: Train batch 48400: loss: 21.98 time: 0.043
+2026-01-31 02:14:42,673: Train batch 48600: loss: 24.24 time: 0.051
+2026-01-31 02:15:34,880: Train batch 48800: loss: 20.48 time: 0.113
+2026-01-31 02:16:21,651: Train batch 49000: loss: 14.98 time: 0.052
+2026-01-31 02:17:13,770: Train batch 49200: loss: 21.77 time: 0.042
+2026-01-31 02:18:03,805: Train batch 49400: loss: 17.92 time: 0.049
+2026-01-31 02:18:48,111: Train batch 49600: loss: 21.21 time: 0.065
+2026-01-31 02:19:37,596: Train batch 49800: loss: 23.61 time: 0.037
+2026-01-31 02:20:28,738: Train batch 50000: loss: 20.86 time: 0.043
+2026-01-31 02:20:28,738: Running test after training batch: 50000
+2026-01-31 02:21:53,294: Val batch 50000: PER (avg): 0.3041 CTC Loss (avg): 30.2442 time: 84.555
+2026-01-31 02:21:53,294: t15.2023.08.13 val PER: 0.2869
+2026-01-31 02:21:53,294: t15.2023.08.18 val PER: 0.2666
+2026-01-31 02:21:53,295: t15.2023.08.20 val PER: 0.2701
+2026-01-31 02:21:53,295: t15.2023.08.25 val PER: 0.2304
+2026-01-31 02:21:53,295: t15.2023.08.27 val PER: 0.3199
+2026-01-31 02:21:53,295: t15.2023.09.01 val PER: 0.2062
+2026-01-31 02:21:53,295: t15.2023.09.03 val PER: 0.3112
+2026-01-31 02:21:53,295: t15.2023.09.24 val PER: 0.2464
+2026-01-31 02:21:53,295: t15.2023.09.29 val PER: 0.2476
+2026-01-31 02:21:53,295: t15.2023.10.01 val PER: 0.2847
+2026-01-31 02:21:53,295: t15.2023.10.06 val PER: 0.2131
+2026-01-31 02:21:53,295: t15.2023.10.08 val PER: 0.3288
+2026-01-31 02:21:53,295: t15.2023.10.13 val PER: 0.3235
+2026-01-31 02:21:53,295: t15.2023.10.15 val PER: 0.2709
+2026-01-31 02:21:53,296: t15.2023.10.20 val PER: 0.3087
+2026-01-31 02:21:53,296: t15.2023.10.22 val PER: 0.2327
+2026-01-31 02:21:53,296: t15.2023.11.03 val PER: 0.3005
+2026-01-31 02:21:53,296: t15.2023.11.04 val PER: 0.1195
+2026-01-31 02:21:53,296: t15.2023.11.17 val PER: 0.1649
+2026-01-31 02:21:53,296: t15.2023.11.19 val PER: 0.1337
+2026-01-31 02:21:53,296: t15.2023.11.26 val PER: 0.3232
+2026-01-31 02:21:53,296: t15.2023.12.03 val PER: 0.2679
+2026-01-31 02:21:53,296: t15.2023.12.08 val PER: 0.2870
+2026-01-31 02:21:53,296: t15.2023.12.10 val PER: 0.2484
+2026-01-31 02:21:53,296: t15.2023.12.17 val PER: 0.3347
+2026-01-31 02:21:53,296: t15.2023.12.29 val PER: 0.3356
+2026-01-31 02:21:53,296: t15.2024.02.25 val PER: 0.2472
+2026-01-31 02:21:53,297: t15.2024.03.08 val PER: 0.4011
+2026-01-31 02:21:53,297: t15.2024.03.15 val PER: 0.3508
+2026-01-31 02:21:53,297: t15.2024.03.17 val PER: 0.2922
+2026-01-31 02:21:53,297: t15.2024.05.10 val PER: 0.3195
+2026-01-31 02:21:53,297: t15.2024.06.14 val PER: 0.3470
+2026-01-31 02:21:53,297: t15.2024.07.19 val PER: 0.4140
+2026-01-31 02:21:53,297: t15.2024.07.21 val PER: 0.2766
+2026-01-31 02:21:53,297: t15.2024.07.28 val PER: 0.2963
+2026-01-31 02:21:53,297: t15.2025.01.10 val PER: 0.4766
+2026-01-31 02:21:53,297: t15.2025.01.12 val PER: 0.3564
+2026-01-31 02:21:53,297: t15.2025.03.14 val PER: 0.4719
+2026-01-31 02:21:53,297: t15.2025.03.16 val PER: 0.3639
+2026-01-31 02:21:53,298: t15.2025.03.30 val PER: 0.4782
+2026-01-31 02:21:53,298: t15.2025.04.13 val PER: 0.4066
+2026-01-31 02:22:42,630: Train batch 50200: loss: 14.72 time: 0.083
+2026-01-31 02:23:30,318: Train batch 50400: loss: 21.02 time: 0.073
+2026-01-31 02:24:22,885: Train batch 50600: loss: 23.59 time: 0.105
+2026-01-31 02:25:14,178: Train batch 50800: loss: 22.03 time: 0.093
+2026-01-31 02:26:03,738: Train batch 51000: loss: 22.31 time: 0.049
+2026-01-31 02:26:57,898: Train batch 51200: loss: 23.38 time: 0.132
+2026-01-31 02:27:51,941: Train batch 51400: loss: 20.31 time: 0.063
+2026-01-31 02:28:40,512: Train batch 51600: loss: 20.79 time: 0.044
+2026-01-31 02:29:30,460: Train batch 51800: loss: 22.64 time: 0.036
+2026-01-31 02:30:27,224: Train batch 52000: loss: 23.23 time: 0.045
+2026-01-31 02:30:27,224: Running test after training batch: 52000
+2026-01-31 02:32:02,913: Val batch 52000: PER (avg): 0.3059 CTC Loss (avg): 30.3267 time: 95.689
+2026-01-31 02:32:02,914: t15.2023.08.13 val PER: 0.2942
+2026-01-31 02:32:02,914: t15.2023.08.18 val PER: 0.2674
+2026-01-31 02:32:02,914: t15.2023.08.20 val PER: 0.2621
+2026-01-31 02:32:02,914: t15.2023.08.25 val PER: 0.2244
+2026-01-31 02:32:02,914: t15.2023.08.27 val PER: 0.3248
+2026-01-31 02:32:02,914: t15.2023.09.01 val PER: 0.1972
+2026-01-31 02:32:02,914: t15.2023.09.03 val PER: 0.3052
+2026-01-31 02:32:02,914: t15.2023.09.24 val PER: 0.2512
+2026-01-31 02:32:02,914: t15.2023.09.29 val PER: 0.2444
+2026-01-31 02:32:02,914: t15.2023.10.01 val PER: 0.2807
+2026-01-31 02:32:02,914: t15.2023.10.06 val PER: 0.2131
+2026-01-31 02:32:02,914: t15.2023.10.08 val PER: 0.3302
+2026-01-31 02:32:02,915: t15.2023.10.13 val PER: 0.3150
+2026-01-31 02:32:02,915: t15.2023.10.15 val PER: 0.2907
+2026-01-31 02:32:02,915: t15.2023.10.20 val PER: 0.2919
+2026-01-31 02:32:02,915: t15.2023.10.22 val PER: 0.2506
+2026-01-31 02:32:02,915: t15.2023.11.03 val PER: 0.3080
+2026-01-31 02:32:02,915: t15.2023.11.04 val PER: 0.1433
+2026-01-31 02:32:02,915: t15.2023.11.17 val PER: 0.1680
+2026-01-31 02:32:02,915: t15.2023.11.19 val PER: 0.1357
+2026-01-31 02:32:02,915: t15.2023.11.26 val PER: 0.3159
+2026-01-31 02:32:02,915: t15.2023.12.03 val PER: 0.2626
+2026-01-31 02:32:02,915: t15.2023.12.08 val PER: 0.2723
+2026-01-31 02:32:02,915: t15.2023.12.10 val PER: 0.2365
+2026-01-31 02:32:02,915: t15.2023.12.17 val PER: 0.3233
+2026-01-31 02:32:02,916: t15.2023.12.29 val PER: 0.3349
+2026-01-31 02:32:02,916: t15.2024.02.25 val PER: 0.2640
+2026-01-31 02:32:02,916: t15.2024.03.08 val PER: 0.4154
+2026-01-31 02:32:02,916: t15.2024.03.15 val PER: 0.3640
+2026-01-31 02:32:02,916: t15.2024.03.17 val PER: 0.3166
+2026-01-31 02:32:02,916: t15.2024.05.10 val PER: 0.3299
+2026-01-31 02:32:02,916: t15.2024.06.14 val PER: 0.3644
+2026-01-31 02:32:02,916: t15.2024.07.19 val PER: 0.4291
+2026-01-31 02:32:02,916: t15.2024.07.21 val PER: 0.2862
+2026-01-31 02:32:02,916: t15.2024.07.28 val PER: 0.3007
+2026-01-31 02:32:02,916: t15.2025.01.10 val PER: 0.4738
+2026-01-31 02:32:02,916: t15.2025.01.12 val PER: 0.3564
+2026-01-31 02:32:02,917: t15.2025.03.14 val PER: 0.4571
+2026-01-31 02:32:02,917: t15.2025.03.16 val PER: 0.3743
+2026-01-31 02:32:02,917: t15.2025.03.30 val PER: 0.4621
+2026-01-31 02:32:02,917: t15.2025.04.13 val PER: 0.3852
+2026-01-31 02:32:53,013: Train batch 52200: loss: 21.66 time: 0.098
+2026-01-31 02:33:43,498: Train batch 52400: loss: 27.29 time: 0.038
+2026-01-31 02:34:35,217: Train batch 52600: loss: 15.61 time: 0.098
+2026-01-31 02:35:24,890: Train batch 52800: loss: 19.85 time: 0.058
+2026-01-31 02:36:14,127: Train batch 53000: loss: 19.03 time: 0.055
+2026-01-31 02:37:05,008: Train batch 53200: loss: 15.88 time: 0.042
+2026-01-31 02:37:55,820: Train batch 53400: loss: 20.47 time: 0.056
+2026-01-31 02:38:46,301: Train batch 53600: loss: 17.73 time: 0.062
+2026-01-31 02:39:37,890: Train batch 53800: loss: 23.02 time: 0.065
+2026-01-31 02:40:33,029: Train batch 54000: loss: 17.24 time: 0.043
+2026-01-31 02:40:33,029: Running test after training batch: 54000
+2026-01-31 02:42:12,709: Val batch 54000: PER (avg): 0.3081 CTC Loss (avg): 30.7766 time: 99.680
+2026-01-31 02:42:12,709: t15.2023.08.13 val PER: 0.2723
+2026-01-31 02:42:12,709: t15.2023.08.18 val PER: 0.2741
+2026-01-31 02:42:12,709: t15.2023.08.20 val PER: 0.2708
+2026-01-31 02:42:12,709: t15.2023.08.25 val PER: 0.2214
+2026-01-31 02:42:12,709: t15.2023.08.27 val PER: 0.3199
+2026-01-31 02:42:12,710: t15.2023.09.01 val PER: 0.2045
+2026-01-31 02:42:12,710: t15.2023.09.03 val PER: 0.2981
+2026-01-31 02:42:12,710: t15.2023.09.24 val PER: 0.2658
+2026-01-31 02:42:12,710: t15.2023.09.29 val PER: 0.2527
+2026-01-31 02:42:12,710: t15.2023.10.01 val PER: 0.2906
+2026-01-31 02:42:12,710: t15.2023.10.06 val PER: 0.2142
+2026-01-31 02:42:12,710: t15.2023.10.08 val PER: 0.3302
+2026-01-31 02:42:12,710: t15.2023.10.13 val PER: 0.3320
+2026-01-31 02:42:12,710: t15.2023.10.15 val PER: 0.2900
+2026-01-31 02:42:12,710: t15.2023.10.20 val PER: 0.3255
+2026-01-31 02:42:12,710: t15.2023.10.22 val PER: 0.2339
+2026-01-31 02:42:12,710: t15.2023.11.03 val PER: 0.3134
+2026-01-31 02:42:12,710: t15.2023.11.04 val PER: 0.1195
+2026-01-31 02:42:12,711: t15.2023.11.17 val PER: 0.1773
+2026-01-31 02:42:12,711: t15.2023.11.19 val PER: 0.1637
+2026-01-31 02:42:12,711: t15.2023.11.26 val PER: 0.3217
+2026-01-31 02:42:12,711: t15.2023.12.03 val PER: 0.2605
+2026-01-31 02:42:12,711: t15.2023.12.08 val PER: 0.2703
+2026-01-31 02:42:12,711: t15.2023.12.10 val PER: 0.2510
+2026-01-31 02:42:12,711: t15.2023.12.17 val PER: 0.3222
+2026-01-31 02:42:12,711: t15.2023.12.29 val PER: 0.3274
+2026-01-31 02:42:12,711: t15.2024.02.25 val PER: 0.2654
+2026-01-31 02:42:12,711: t15.2024.03.08 val PER: 0.3997
+2026-01-31 02:42:12,711: t15.2024.03.15 val PER: 0.3565
+2026-01-31 02:42:12,711: t15.2024.03.17 val PER: 0.3208
+2026-01-31 02:42:12,712: t15.2024.05.10 val PER: 0.3328
+2026-01-31 02:42:12,712: t15.2024.06.14 val PER: 0.3580
+2026-01-31 02:42:12,712: t15.2024.07.19 val PER: 0.4258
+2026-01-31 02:42:12,712: t15.2024.07.21 val PER: 0.2883
+2026-01-31 02:42:12,712: t15.2024.07.28 val PER: 0.3022
+2026-01-31 02:42:12,712: t15.2025.01.10 val PER: 0.4890
+2026-01-31 02:42:12,712: t15.2025.01.12 val PER: 0.3549
+2026-01-31 02:42:12,712: t15.2025.03.14 val PER: 0.4704
+2026-01-31 02:42:12,712: t15.2025.03.16 val PER: 0.3665
+2026-01-31 02:42:12,712: t15.2025.03.30 val PER: 0.4713
+2026-01-31 02:42:12,712: t15.2025.04.13 val PER: 0.4009
+2026-01-31 02:43:03,757: Train batch 54200: loss: 19.00 time: 0.053
+2026-01-31 02:43:57,966: Train batch 54400: loss: 24.37 time: 0.085
+2026-01-31 02:44:53,880: Train batch 54600: loss: 17.62 time: 0.055
+2026-01-31 02:45:51,060: Train batch 54800: loss: 15.63 time: 0.037
+2026-01-31 02:46:42,774: Train batch 55000: loss: 18.57 time: 0.069
+2026-01-31 02:47:33,529: Train batch 55200: loss: 22.09 time: 0.059
+2026-01-31 02:48:19,949: Train batch 55400: loss: 20.73 time: 0.055
+2026-01-31 02:49:09,656: Train batch 55600: loss: 16.17 time: 0.070
+2026-01-31 02:50:00,407: Train batch 55800: loss: 19.29 time: 0.058
+2026-01-31 02:50:54,556: Train batch 56000: loss: 22.93 time: 0.066
+2026-01-31 02:50:54,557: Running test after training batch: 56000
+2026-01-31 02:52:20,590: Val batch 56000: PER (avg): 0.3176 CTC Loss (avg): 31.8099 time: 86.033
+2026-01-31 02:52:20,590: t15.2023.08.13 val PER: 0.2838
+2026-01-31 02:52:20,590: t15.2023.08.18 val PER: 0.2842
+2026-01-31 02:52:20,590: t15.2023.08.20 val PER: 0.2732
+2026-01-31 02:52:20,591: t15.2023.08.25 val PER: 0.2319
+2026-01-31 02:52:20,591: t15.2023.08.27 val PER: 0.3312
+2026-01-31 02:52:20,591: t15.2023.09.01 val PER: 0.2159
+2026-01-31 02:52:20,591: t15.2023.09.03 val PER: 0.3064
+2026-01-31 02:52:20,591: t15.2023.09.24 val PER: 0.2561
+2026-01-31 02:52:20,591: t15.2023.09.29 val PER: 0.2546
+2026-01-31 02:52:20,591: t15.2023.10.01 val PER: 0.2913
+2026-01-31 02:52:20,591: t15.2023.10.06 val PER: 0.2131
+2026-01-31 02:52:20,591: t15.2023.10.08 val PER: 0.3329
+2026-01-31 02:52:20,591: t15.2023.10.13 val PER: 0.3266
+2026-01-31 02:52:20,591: t15.2023.10.15 val PER: 0.2887
+2026-01-31 02:52:20,591: t15.2023.10.20 val PER: 0.3054
+2026-01-31 02:52:20,591: t15.2023.10.22 val PER: 0.2584
+2026-01-31 02:52:20,592: t15.2023.11.03 val PER: 0.3318
+2026-01-31 02:52:20,592: t15.2023.11.04 val PER: 0.1399
+2026-01-31 02:52:20,592: t15.2023.11.17 val PER: 0.2053
+2026-01-31 02:52:20,592: t15.2023.11.19 val PER: 0.1597
+2026-01-31 02:52:20,592: t15.2023.11.26 val PER: 0.3304
+2026-01-31 02:52:20,592: t15.2023.12.03 val PER: 0.2805
+2026-01-31 02:52:20,592: t15.2023.12.08 val PER: 0.2843
+2026-01-31 02:52:20,592: t15.2023.12.10 val PER: 0.2694
+2026-01-31 02:52:20,592: t15.2023.12.17 val PER: 0.3441
+2026-01-31 02:52:20,592: t15.2023.12.29 val PER: 0.3439
+2026-01-31 02:52:20,592: t15.2024.02.25 val PER: 0.2753
+2026-01-31 02:52:20,592: t15.2024.03.08 val PER: 0.4211
+2026-01-31 02:52:20,593: t15.2024.03.15 val PER: 0.3809
+2026-01-31 02:52:20,593: t15.2024.03.17 val PER: 0.3278
+2026-01-31 02:52:20,593: t15.2024.05.10 val PER: 0.3358
+2026-01-31 02:52:20,593: t15.2024.06.14 val PER: 0.3644
+2026-01-31 02:52:20,593: t15.2024.07.19 val PER: 0.4298
+2026-01-31 02:52:20,593: t15.2024.07.21 val PER: 0.3090
+2026-01-31 02:52:20,593: t15.2024.07.28 val PER: 0.3279
+2026-01-31 02:52:20,593: t15.2025.01.10 val PER: 0.4959
+2026-01-31 02:52:20,593: t15.2025.01.12 val PER: 0.3657
+2026-01-31 02:52:20,593: t15.2025.03.14 val PER: 0.4704
+2026-01-31 02:52:20,593: t15.2025.03.16 val PER: 0.3573
+2026-01-31 02:52:20,593: t15.2025.03.30 val PER: 0.4862
+2026-01-31 02:52:20,594: t15.2025.04.13 val PER: 0.3937
+2026-01-31 02:53:11,738: Train batch 56200: loss: 19.56 time: 0.073
+2026-01-31 02:54:00,343: Train batch 56400: loss: 17.26 time: 0.057
+2026-01-31 02:54:57,966: Train batch 56600: loss: 23.37 time: 0.063
+2026-01-31 02:55:53,527: Train batch 56800: loss: 25.89 time: 0.070
+2026-01-31 02:56:45,417: Train batch 57000: loss: 18.23 time: 0.039
+2026-01-31 02:57:36,662: Train batch 57200: loss: 24.76 time: 0.133
+2026-01-31 02:58:26,970: Train batch 57400: loss: 17.46 time: 0.047
+2026-01-31 02:59:14,954: Train batch 57600: loss: 27.47 time: 0.072
+2026-01-31 03:00:01,852: Train batch 57800: loss: 17.98 time: 0.061
+2026-01-31 03:00:45,646: Train batch 58000: loss: 23.77 time: 0.071
+2026-01-31 03:00:45,646: Running test after training batch: 58000
+2026-01-31 03:02:08,596: Val batch 58000: PER (avg): 0.3196 CTC Loss (avg): 32.1404 time: 82.950
+2026-01-31 03:02:08,596: t15.2023.08.13 val PER: 0.2859
+2026-01-31 03:02:08,596: t15.2023.08.18 val PER: 0.2900
+2026-01-31 03:02:08,596: t15.2023.08.20 val PER: 0.2708
+2026-01-31 03:02:08,597: t15.2023.08.25 val PER: 0.2274
+2026-01-31 03:02:08,597: t15.2023.08.27 val PER: 0.3344
+2026-01-31 03:02:08,597: t15.2023.09.01 val PER: 0.2200
+2026-01-31 03:02:08,597: t15.2023.09.03 val PER: 0.3135
+2026-01-31 03:02:08,597: t15.2023.09.24 val PER: 0.2658
+2026-01-31 03:02:08,597: t15.2023.09.29 val PER: 0.2604
+2026-01-31 03:02:08,597: t15.2023.10.01 val PER: 0.2972
+2026-01-31 03:02:08,597: t15.2023.10.06 val PER: 0.2314
+2026-01-31 03:02:08,597: t15.2023.10.08 val PER: 0.3437
+2026-01-31 03:02:08,597: t15.2023.10.13 val PER: 0.3390
+2026-01-31 03:02:08,597: t15.2023.10.15 val PER: 0.2874
+2026-01-31 03:02:08,598: t15.2023.10.20 val PER: 0.3356
+2026-01-31 03:02:08,598: t15.2023.10.22 val PER: 0.2584
+2026-01-31 03:02:08,598: t15.2023.11.03 val PER: 0.3168
+2026-01-31 03:02:08,598: t15.2023.11.04 val PER: 0.1468
+2026-01-31 03:02:08,598: t15.2023.11.17 val PER: 0.2162
+2026-01-31 03:02:08,598: t15.2023.11.19 val PER: 0.1796
+2026-01-31 03:02:08,598: t15.2023.11.26 val PER: 0.3304
+2026-01-31 03:02:08,598: t15.2023.12.03 val PER: 0.2899
+2026-01-31 03:02:08,598: t15.2023.12.08 val PER: 0.2956
+2026-01-31 03:02:08,598: t15.2023.12.10 val PER: 0.2431
+2026-01-31 03:02:08,598: t15.2023.12.17 val PER: 0.3472
+2026-01-31 03:02:08,598: t15.2023.12.29 val PER: 0.3363
+2026-01-31 03:02:08,598: t15.2024.02.25 val PER: 0.2893
+2026-01-31 03:02:08,599: t15.2024.03.08 val PER: 0.4211
+2026-01-31 03:02:08,599: t15.2024.03.15 val PER: 0.3652
+2026-01-31 03:02:08,599: t15.2024.03.17 val PER: 0.3208
+2026-01-31 03:02:08,599: t15.2024.05.10 val PER: 0.3536
+2026-01-31 03:02:08,599: t15.2024.06.14 val PER: 0.3722
+2026-01-31 03:02:08,599: t15.2024.07.19 val PER: 0.4364
+2026-01-31 03:02:08,599: t15.2024.07.21 val PER: 0.3166
+2026-01-31 03:02:08,599: t15.2024.07.28 val PER: 0.3346
+2026-01-31 03:02:08,599: t15.2025.01.10 val PER: 0.4628
+2026-01-31 03:02:08,613: t15.2025.01.12 val PER: 0.3610
+2026-01-31 03:02:08,613: t15.2025.03.14 val PER: 0.4601
+2026-01-31 03:02:08,613: t15.2025.03.16 val PER: 0.3704
+2026-01-31 03:02:08,613: t15.2025.03.30 val PER: 0.4690
+2026-01-31 03:02:08,613: t15.2025.04.13 val PER: 0.4194
+2026-01-31 03:02:59,312: Train batch 58200: loss: 23.07 time: 0.059
+2026-01-31 03:03:49,820: Train batch 58400: loss: 18.01 time: 0.103
+2026-01-31 03:04:43,394: Train batch 58600: loss: 20.65 time: 0.072
+2026-01-31 03:05:37,384: Train batch 58800: loss: 27.13 time: 0.050
+2026-01-31 03:06:29,240: Train batch 59000: loss: 21.42 time: 0.038
+2026-01-31 03:07:24,640: Train batch 59200: loss: 23.23 time: 0.047
+2026-01-31 03:08:15,637: Train batch 59400: loss: 25.28 time: 0.074
+2026-01-31 03:09:05,174: Train batch 59600: loss: 23.81 time: 0.046
+2026-01-31 03:09:57,141: Train batch 59800: loss: 22.36 time: 0.051
+2026-01-31 03:10:52,862: Running test after training batch: 59999
+2026-01-31 03:12:20,323: Val batch 59999: PER (avg): 0.3395 CTC Loss (avg): 33.9320 time: 87.461
+2026-01-31 03:12:20,324: t15.2023.08.13 val PER: 0.3170
+2026-01-31 03:12:20,324: t15.2023.08.18 val PER: 0.2951
+2026-01-31 03:12:20,324: t15.2023.08.20 val PER: 0.3010
+2026-01-31 03:12:20,324: t15.2023.08.25 val PER: 0.2334
+2026-01-31 03:12:20,324: t15.2023.08.27 val PER: 0.3473
+2026-01-31 03:12:20,324: t15.2023.09.01 val PER: 0.2313
+2026-01-31 03:12:20,324: t15.2023.09.03 val PER: 0.3207
+2026-01-31 03:12:20,324: t15.2023.09.24 val PER: 0.2876
+2026-01-31 03:12:20,325: t15.2023.09.29 val PER: 0.2789
+2026-01-31 03:12:20,325: t15.2023.10.01 val PER: 0.3111
+2026-01-31 03:12:20,325: t15.2023.10.06 val PER: 0.2325
+2026-01-31 03:12:20,325: t15.2023.10.08 val PER: 0.3613
+2026-01-31 03:12:20,325: t15.2023.10.13 val PER: 0.3600
+2026-01-31 03:12:20,325: t15.2023.10.15 val PER: 0.3131
+2026-01-31 03:12:20,325: t15.2023.10.20 val PER: 0.3557
+2026-01-31 03:12:20,325: t15.2023.10.22 val PER: 0.2884
+2026-01-31 03:12:20,325: t15.2023.11.03 val PER: 0.3697
+2026-01-31 03:12:20,325: t15.2023.11.04 val PER: 0.1536
+2026-01-31 03:12:20,333: t15.2023.11.17 val PER: 0.2379
+2026-01-31 03:12:20,334: t15.2023.11.19 val PER: 0.1916
+2026-01-31 03:12:20,334: t15.2023.11.26 val PER: 0.3587
+2026-01-31 03:12:20,334: t15.2023.12.03 val PER: 0.3036
+2026-01-31 03:12:20,334: t15.2023.12.08 val PER: 0.3162
+2026-01-31 03:12:20,334: t15.2023.12.10 val PER: 0.2668
+2026-01-31 03:12:20,334: t15.2023.12.17 val PER: 0.3690
+2026-01-31 03:12:20,334: t15.2023.12.29 val PER: 0.3590
+2026-01-31 03:12:20,334: t15.2024.02.25 val PER: 0.3202
+2026-01-31 03:12:20,334: t15.2024.03.08 val PER: 0.4211
+2026-01-31 03:12:20,334: t15.2024.03.15 val PER: 0.4034
+2026-01-31 03:12:20,334: t15.2024.03.17 val PER: 0.3326
+2026-01-31 03:12:20,334: t15.2024.05.10 val PER: 0.3477
+2026-01-31 03:12:20,334: t15.2024.06.14 val PER: 0.3927
+2026-01-31 03:12:20,335: t15.2024.07.19 val PER: 0.4463
+2026-01-31 03:12:20,335: t15.2024.07.21 val PER: 0.3338
+2026-01-31 03:12:20,335: t15.2024.07.28 val PER: 0.3537
+2026-01-31 03:12:20,335: t15.2025.01.10 val PER: 0.5014
+2026-01-31 03:12:20,335: t15.2025.01.12 val PER: 0.3788
+2026-01-31 03:12:20,335: t15.2025.03.14 val PER: 0.4896
+2026-01-31 03:12:20,335: t15.2025.03.16 val PER: 0.3966
+2026-01-31 03:12:20,335: t15.2025.03.30 val PER: 0.4828
+2026-01-31 03:12:20,335: t15.2025.04.13 val PER: 0.4280
+2026-01-31 03:12:20,456: Best avg val PER achieved: 0.29612
+2026-01-31 03:12:20,456: Total training time: 323.16 minutes
