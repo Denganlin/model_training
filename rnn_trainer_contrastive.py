@@ -241,7 +241,7 @@ class BrainToTextDecoder_contrastive_Trainer:
         else:
             raise ValueError(f"Invalid learning rate scheduler type: {self.args['lr_scheduler_type']}")
         
-        self.ctc_loss = torch.nn.CTCLoss(blank = 0, reduction = 'none', zero_infinity = False)
+        self.ctc_loss = torch.nn.CTCLoss(blank = 0, reduction = 'none', zero_infinity = True)
 
         # If a checkpoint is provided, then load from checkpoint
         if self.args['init_from_checkpoint']:
@@ -252,7 +252,7 @@ class BrainToTextDecoder_contrastive_Trainer:
             if not self.args['model']['rnn_trainable'] and 'gru' in name:
                 param.requires_grad = False
 
-            elif not self.args['model']['input_network']['input_trainable'] and 'day' in name:
+            elif not self.args['model']['input_network']['input_trainable'] and ('day' in name or 'shared_input' in name or 'input_activation' in name):
                 param.requires_grad = False
 
         # Send model to device 
@@ -266,21 +266,22 @@ class BrainToTextDecoder_contrastive_Trainer:
 
         Day weights should have a separate learning rate
         '''
-        bias_params = [p for name, p in self.model.named_parameters() if 'gru.bias' in name or 'out.bias' in name]
-        day_params = [p for name, p in self.model.named_parameters() if 'day_' in name]
-        other_params = [p for name, p in self.model.named_parameters() if 'day_' not in name and 'gru.bias' not in name and 'out.bias' not in name]
+        no_decay_params = []
+        decay_params = []
 
-        if len(day_params) != 0:
-            param_groups = [
-                    {'params' : bias_params, 'weight_decay' : 0, 'group_type' : 'bias'},
-                    {'params' : day_params, 'lr' : self.args['lr_max_day'], 'weight_decay' : self.args['weight_decay_day'], 'group_type' : 'day_layer'},
-                    {'params' : other_params, 'group_type' : 'other'}
-                ]
-        else: 
-            param_groups = [
-                    {'params' : bias_params, 'weight_decay' : 0, 'group_type' : 'bias'},
-                    {'params' : other_params, 'group_type' : 'other'}
-                ]
+        for name, param in self.model.named_parameters():
+            if not param.requires_grad:
+                continue
+
+            if name.endswith('bias') or 'norm' in name.lower():
+                no_decay_params.append(param)
+            else:
+                decay_params.append(param)
+
+        param_groups = [
+            {'params' : no_decay_params, 'weight_decay' : 0.0, 'group_type' : 'no_decay'},
+            {'params' : decay_params, 'group_type' : 'decay'}
+        ]
             
         optim = torch.optim.AdamW(
             param_groups,
@@ -489,57 +490,48 @@ class BrainToTextDecoder_contrastive_Trainer:
             
         
         return features, n_time_steps
+    
+    def compute_adjusted_lens(self, n_time_steps):
+        if self.args['model']['patch_size'] <= 0:
+            return n_time_steps.to(torch.int32)
 
-    def compute_contrastive_loss(self, features, transcriptions, temperature=0.1):
-        device = features.device
-        batch_size = features.shape[0]
+        adjusted_lens = torch.div(
+            n_time_steps - self.args['model']['patch_size'],
+            self.args['model']['patch_stride'],
+            rounding_mode='floor'
+        ) + 1
 
-        # 1. 归一化 (防止 dot product 结果过大)
-        features = torch.nn.functional.normalize(features, p=2, dim=1)
+        return adjusted_lens.clamp_min(1).to(torch.int32)
 
-        # 2. 计算相似度矩阵 [B, B]
-        logits = torch.matmul(features, features.T) / temperature
+    def compute_contrastive_loss(self, features, sentence_ids, temperature=None):
+        if temperature is None:
+            temperature = self.args.get('contrastive_temperature', 0.2)
 
-        # 3. 构造 Mask
-        # 将 transcriptions 展开成 [B, 1] 和 [1, B] 进行比较，得到 [B, B] 的 bool 矩阵
-        # 假设 transcriptions 已经 padding 到了相同长度
-        mask = (transcriptions.unsqueeze(1) == transcriptions.unsqueeze(0)).all(dim=2).float()
-        
-        # 排除自身 (Diagonal elements)
-        logits_mask = torch.scatter(
-            torch.ones_like(mask),
-            1,
-            torch.arange(batch_size, device=device).view(-1, 1),
-            0
-        )
-        mask = mask * logits_mask # 最终的正例 mask
+        features = torch.nn.functional.normalize(features.float(), p=2, dim=1)
+        sentence_ids = sentence_ids.view(-1)
 
-        # 4. 计算 Log-Sum-Exp 
-        # 为了数值稳定，排除自身
-        logits_max, _ = torch.max(logits * logits_mask, dim=1, keepdim=True)
-        logits = logits - logits_max.detach()
-        print(f"DEBUG: Logits Max: {logits.max().item()}, Min: {logits.min().item()}")
-
-        # 只对非自身的项求和
-        exp_logits = torch.exp(logits) * logits_mask
-        log_prob = logits - torch.log(exp_logits.sum(1, keepdim=True) + 1e-9)
-
-        # 5. 计算均值损失
-        mask_pos_count = mask.sum(1)
-        
-        # 处理没有正例的情况：如果某一行没有正例，该行的 loss 贡献为 0
-        # 使用 torch.where 避免除以 0
-        mean_log_prob_pos = (mask * log_prob).sum(1) / torch.where(mask_pos_count > 0, mask_pos_count, torch.ones_like(mask_pos_count))
-        
-        # 只平均那些有正例的样本
-        active_samples = (mask_pos_count > 0).float()
-        loss = - (mean_log_prob_pos * active_samples).sum() / (active_samples.sum() + 1e-9)
-
-        # 兜底：如果整个 Batch 一个对子都没有，返回一个带梯度的 0
-        if active_samples.sum() == 0:
+        valid_mask = sentence_ids >= 0
+        if valid_mask.sum() < 2:
             return features.sum() * 0
 
-        return loss
+        features = features[valid_mask]
+        sentence_ids = sentence_ids[valid_mask]
+
+        logits = torch.matmul(features, features.T) / temperature
+        logits_mask = torch.ones_like(logits) - torch.eye(logits.size(0), device=logits.device)
+        positive_mask = (sentence_ids.unsqueeze(1) == sentence_ids.unsqueeze(0)).float() * logits_mask
+
+        positive_counts = positive_mask.sum(dim=1)
+        active_rows = positive_counts > 0
+        if not active_rows.any():
+            return features.sum() * 0
+
+        logits = logits - logits.max(dim=1, keepdim=True).values.detach()
+        exp_logits = torch.exp(logits) * logits_mask
+        log_prob = logits - torch.log(exp_logits.sum(dim=1, keepdim=True).clamp_min(1e-12))
+
+        loss = -((positive_mask * log_prob).sum(dim=1) / positive_counts.clamp_min(1.0))
+        return loss[active_rows].mean()
 
     def train(self):
         '''
@@ -565,6 +557,8 @@ class BrainToTextDecoder_contrastive_Trainer:
 
         # 从配置中读取对比学习权重，默认为 0.1
         contrastive_weight = self.args.get('contrastive_weight', 0.1)
+        contrastive_warmup_steps = max(1, self.args.get('contrastive_warmup_steps', 1000))
+        contrastive_start_step = max(0, self.args.get('contrastive_start_step', 2000))
 
         train_start_time = time.time()
 
@@ -588,13 +582,13 @@ class BrainToTextDecoder_contrastive_Trainer:
             n_time_steps = batch['n_time_steps'].to(self.device)
             phone_seq_lens = batch['phone_seq_lens'].to(self.device)
             day_indicies = batch['day_indicies'].to(self.device)
-            # 注意：不再将 day_indicies 传给模型，但保留用于可能的日志记录
-            transcriptions = batch['transcriptions'].to(self.device)
+            sentence_ids = batch['sentence_ids'].to(self.device)
             print("feature shape", features.shape)
             print("label shape", labels.shape)
             print("n_time_steps shape", n_time_steps.shape)
             print("phoneme sequence length shape", phone_seq_lens.shape)
             print("day indicies shape", day_indicies.shape)
+            print("sentence indicies shape", sentence_ids.shape)
             print("--------------------------------------------------------------------")
 
 
@@ -610,7 +604,7 @@ class BrainToTextDecoder_contrastive_Trainer:
                 adjusted_lens = ((n_time_steps - self.args['model']['patch_size']) / self.args['model']['patch_stride'] + 1).to(torch.int32)
 
                 # Get phoneme predictions 
-                logits, proj_features = self.model(features, day_indicies)
+                logits, proj_features = self.model(features, day_indicies, input_lens=adjusted_lens,)
                 # Calculate CTC Loss
                 loss_ctc = self.ctc_loss(
                     log_probs = torch.permute(logits.log_softmax(2), [1, 0, 2]),
@@ -621,21 +615,27 @@ class BrainToTextDecoder_contrastive_Trainer:
                     
                 loss_ctc = torch.mean(loss_ctc) # take mean loss over batches
 
-                # 2. 计算对比损失 (Contrastive Loss)
-                # 调用我们在类中定义的私有方法（见下文）
-                loss_contrast = self.compute_contrastive_loss(proj_features, transcriptions)
+                loss_contrast = self.compute_contrastive_loss(proj_features, sentence_ids)
                 
-                # 3. 总损失加权
-                loss = loss_ctc + (contrastive_weight * loss_contrast)
-                # loss = loss_contrast
+                if (i + 1) <= contrastive_start_step:
+                    current_contrastive_weight = 0.0
+                else:
+                    current_contrastive_weight = contrastive_weight * min(
+                        1.0,
+                        float(i + 1 - contrastive_start_step) / float(contrastive_warmup_steps)
+                    )
+                loss = loss_ctc + (current_contrastive_weight * loss_contrast)
+
+                if not torch.isfinite(loss):
+                    self.logger.warning(
+                        f"Skipping batch {i} due to non-finite loss. "
+                        f"ctc={loss_ctc.detach().item():.4f}, "
+                        f"contrast={loss_contrast.detach().item():.4f}"
+                    )
+                    continue
             
             loss.backward()
 
-            # ---------------------------------------------
-            for name, param in self.model.named_parameters():
-                if param.grad is not None:
-                    if not torch.isfinite(param.grad).all():
-                        print(f"检测到梯度爆炸的层: {name}")
 
             # Clip gradient
             if self.args['grad_norm_clip_value'] > 0: 
@@ -654,11 +654,15 @@ class BrainToTextDecoder_contrastive_Trainer:
 
             # Incrementally log training progress
             if i % self.args['batches_per_train_log'] == 0:
-                self.logger.info(f'Train batch {i}: ' +
-                        f'loss: {(loss.detach().item()):.2f} ' +
-                        f'Contrast Loss: {(loss_contrast.detach().item()):.2f} ' +
-                        f'grad norm: {grad_norm:.2f} '
-                        f'time: {train_step_duration:.3f}')
+                self.logger.info(
+                    f"Train batch {i}: " + 
+                    f"loss={loss.detach().item():.4f} " + 
+                    f"ctc={loss_ctc.detach().item():.4f} " + 
+                    f"contrast={loss_contrast.detach().item():.4f} " + 
+                    f"contrast_w={current_contrastive_weight:.4f} " + 
+                    f"grad_norm={float(grad_norm):.4f} " + 
+                    f"time={train_step_duration:.3f}"
+                )
 
             # Incrementally run a test step
             if i % self.args['batches_per_val_step'] == 0 or i == ((self.args['num_training_batches'] - 1)):
@@ -722,7 +726,7 @@ class BrainToTextDecoder_contrastive_Trainer:
 
                 # Optionally save this validation checkpoint, regardless of performance
                 if self.args['save_all_val_steps']:
-                    self.save_model_checkpoint(f'{self.args["checkpoint_dir"]}/checkpoint_batch_{i}', val_metrics['avg_PER'])
+                    self.save_model_checkpoint(f'{self.args["checkpoint_dir"]}/checkpoint_batch_{i}', val_metrics['avg_PER'], val_metrics['avg_loss'])
 
                 # Early stopping 
                 if early_stopping and (val_steps_since_improvement >= early_stopping_val_steps):
@@ -738,7 +742,7 @@ class BrainToTextDecoder_contrastive_Trainer:
 
         # Save final model 
         if self.args['save_final_model']:
-            self.save_model_checkpoint(f'{self.args["checkpoint_dir"]}/final_checkpoint_batch_{i}', val_PERs[-1])
+            self.save_model_checkpoint(f'{self.args["checkpoint_dir"]}/final_checkpoint_batch_{i}', val_PERs[-1], val_losses[-1])
 
         train_stats = {}
         train_stats['train_losses'] = train_losses
@@ -804,13 +808,11 @@ class BrainToTextDecoder_contrastive_Trainer:
 
                     adjusted_lens = ((n_time_steps - self.args['model']['patch_size']) / self.args['model']['patch_stride'] + 1).to(torch.int32)
 
-                    logits = self.model(features, day_indicies)
-
-                    if isinstance(logits, tuple):
-                        logits = logits[0]
+                    model_output = self.model(features, day_indicies, input_lens=adjusted_lens)
+                    logits = model_output[0] if isinstance(model_output, tuple) else model_output
     
                     loss = self.ctc_loss(
-                        torch.permute(logits.log_softmax(2), [1, 0, 2]),
+                        torch.permute(logits.float().log_softmax(2), [1, 0, 2]),
                         labels,
                         adjusted_lens,
                         phone_seq_lens,
@@ -835,8 +837,6 @@ class BrainToTextDecoder_contrastive_Trainer:
                     batch_edit_distance += F.edit_distance(decoded_seq, trueSeq)
 
                     decoded_seqs.append(decoded_seq)
-
-            day = batch['day_indicies'][0].item()
                 
             day_per[day]['total_edit_distance'] += batch_edit_distance
             day_per[day]['total_seq_length'] += torch.sum(phone_seq_lens).item()

@@ -44,24 +44,15 @@ class GRUDecoder(nn.Module):
         self.patch_size = patch_size
         self.patch_stride = patch_stride
 
-        # # Parameters for the day-specific input layers
-        # self.day_layer_activation = nn.Softsign() # basically a shallower tanh 
+        self.shared_input_layer = nn.Linear(neural_dim, neural_dim)
+        nn.init.eye_(self.shared_input_layer.weight)
+        nn.init.zeros_(self.shared_input_layer.bias)
 
-        # # Set weights for day layers to be identity matrices so the model can learn its own day-specific transformations
-        # self.day_weights = nn.ParameterList(
-        #     [nn.Parameter(torch.eye(self.neural_dim)) for _ in range(self.n_days)]
-        # )
-        # self.day_biases = nn.ParameterList(
-        #     [nn.Parameter(torch.zeros(1, self.neural_dim)) for _ in range(self.n_days)]
-        # )
-
-        # self.day_layer_dropout = nn.Dropout(input_dropout)
-
-        self.shared_input_layer = nn.Linear(neural_dim, n_units)
+        self.shared_input_norm = nn.LayerNorm(neural_dim)
+        self.input_activation = nn.Softsign()
         self.input_dropout = nn.Dropout(input_dropout)
         
-        self.input_size = self.n_units
-
+        self.input_size = self.neural_dim
         # If we are using "strided inputs", then the input size of the first recurrent layer will actually be in_size * patch_size
         if self.patch_size > 0:
             self.input_size *= self.patch_size
@@ -81,67 +72,64 @@ class GRUDecoder(nn.Module):
                 nn.init.orthogonal_(param)
             if "weight_ih" in name:
                 nn.init.xavier_uniform_(param)
+            if "bias" in name:
+                nn.init.zeros_(param)
 
-        # 增加对比学习投影头 (Projection Head)
-        # 对比学习通常不直接在 GRU 输出上做，而是经过一个小 MLP
         self.contrastive_proj = nn.Sequential(
             nn.Linear(n_units, n_units),
             nn.ReLU(),
             nn.Linear(n_units, proj_dim)
         )
+        for module in self.contrastive_proj:
+            if isinstance(module, nn.Linear):
+                nn.init.xavier_uniform_(module.weight)
+                nn.init.zeros_(module.bias)
 
         # Prediciton head. Weight init to xavier
         self.out = nn.Linear(self.n_units, self.n_classes)
         nn.init.xavier_uniform_(self.out.weight)
+        nn.init.zeros_(self.out.bias)
 
         # Learnable initial hidden states
         # self.h0 = nn.Parameter(nn.init.xavier_uniform_(torch.zeros(1, 1, self.n_units)))
         h0 = nn.init.xavier_uniform_(torch.zeros(1, 1, self.n_units))
         self.register_buffer('h0', h0)
 
-    def forward(self, x, day_idx, states = None, return_state = False, return_latent=False):
+    def _apply_patch_extraction(self, x):
+        if self.patch_size <= 0:
+            return x
+
+        x = x.unsqueeze(1)
+        x = x.permute(0, 3, 1, 2)
+        x_unfold = x.unfold(3, self.patch_size, self.patch_stride)
+        x_unfold = x_unfold.squeeze(2)
+        x_unfold = x_unfold.permute(0, 2, 3, 1)
+        return x_unfold.reshape(x_unfold.size(0), x_unfold.size(1), -1)
+
+    def _pool_valid_steps(self, output, input_lens):
+        if input_lens is None:
+            return output.mean(dim=1)
+
+        input_lens = input_lens.clamp(min=1, max=output.size(1))
+        step_ids = torch.arange(output.size(1), device=output.device).unsqueeze(0)
+        mask = (step_ids < input_lens.unsqueeze(1)).unsqueeze(-1)
+        pooled = (output * mask).sum(dim=1)
+        denom = mask.sum(dim=1).clamp_min(1)
+        return pooled / denom
+
+    def forward(self, x, day_idx, states = None, return_state = False, return_latent=True, input_lens=None):
         '''
         x        (tensor)  - batch of examples (trials) of shape: (batch_size, time_series_length, neural_dim)
         day_idx  (tensor)  - tensor which is a list of day indexs corresponding to the day of each example in the batch x. 
         '''
 
-        # # Apply day-specific layer to (hopefully) project neural data from the different days to the same latent space
-        # day_weights = torch.stack([self.day_weights[i] for i in day_idx], dim=0)
-        # day_biases = torch.cat([self.day_biases[i] for i in day_idx], dim=0).unsqueeze(1)
+        del day_idx
 
-        # print("day weights shape", day_weights.shape)
-        # print("day biases shape", day_biases.shape)
-
-        # x = torch.einsum("btd,bdk->btk", x, day_weights) + day_biases
-        # x = self.day_layer_activation(x)
-        # print("x shape after day layer", x.shape)
-
-        # # Apply dropout to the ouput of the day specific layer
-        # if self.input_dropout > 0:
-        #     x = self.day_layer_dropout(x)
-
-        # 直接通过共享层
         x = self.shared_input_layer(x)
+        x = self.shared_input_norm(x)
+        x = self.input_activation(x)
         x = self.input_dropout(x)
-
-        # (Optionally) Perform input concat operation
-        if self.patch_size > 0: 
-  
-            x = x.unsqueeze(1)                      # [batches, 1, timesteps, feature_dim]
-            # print("x shape after unsqueeze", x.shape)
-            x = x.permute(0, 3, 1, 2)               # [batches, feature_dim, 1, timesteps]
-            # print("x shape after permute", x.shape)
-            # Extract patches using unfold (sliding window)
-            x_unfold = x.unfold(3, self.patch_size, self.patch_stride)  # [batches, feature_dim, 1, num_patches, patch_size]
-            # print("x shape after unfold", x_unfold.shape)
-            # Remove dummy height dimension and rearrange dimensions
-            x_unfold = x_unfold.squeeze(2)           # [batches, feature_dum, num_patches, patch_size]
-            # print("x shape after squeeze", x_unfold.shape)
-            x_unfold = x_unfold.permute(0, 2, 3, 1)  # [batches, num_patches, patch_size, feature_dim]
-            # print("x shape after permute", x_unfold.shape)
-            # Flatten last two dimensions (patch_size and features)
-            x = x_unfold.reshape(x.size(0), x_unfold.size(1), -1) 
-            # print("x shape after reshape", x.shape)
+        x = self._apply_patch_extraction(x)
         
         # Determine initial hidden states
         if states is None:
@@ -156,16 +144,17 @@ class GRUDecoder(nn.Module):
         # Compute logits
         logits = self.out(output)
 
-        # 用于对比学习的特征 (取 GRU 最后一个时间步或者平均池化)
-        # 这里建议使用平均池化来代表整句话的特征
-        sentence_emb = torch.mean(output, dim=1) 
-        proj_feat = self.contrastive_proj(sentence_emb)
-        proj_feat = nn.functional.normalize(proj_feat, p=2, dim=1) # 归一化，方便计算余弦相似度
+        sentence_emb = self._pool_valid_steps(output, input_lens)
+        proj_feat = nn.functional.normalize(self.contrastive_proj(sentence_emb), p=2, dim=1)
         
         print("logits shape", logits.shape)
-        # if return_state:
-        #     return logits, hidden_states
         print("--------------------------------------------------------------------")
-        return logits, proj_feat
+        if return_state and return_latent:
+            return logits, hidden_states, proj_feat
+        if return_state:
+            return logits, hidden_states
+        if return_latent:
+            return logits, proj_feat
+        return logits
         
 
